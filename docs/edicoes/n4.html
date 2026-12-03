@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MigShow nº 4</title>
+<meta name="description" content="Guia cultural semanal do Rio de Janeiro, com curadoria e humor. Sai toda quinta.">
+<meta name="theme-color" content="#0f1b2d">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../icones/icone-192.png" type="image/png">
+<link rel="apple-touch-icon" href="../icones/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="MigShow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta property="og:title" content="MigShow nº 4">
+<meta property="og:description" content="Agenda de 3 a 6 de dezembro de 2026: o que vale a pena (e o que vale ficar em casa) no Rio.">
+<meta property="og:image" content="https://miguelbconde.github.io/migshow/icones/icone-512.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&family=Pacifico&family=Satisfy&display=swap">
+<style>
+/* Hub semanal para o celular: capa com onda do calçadão, texto de abertura, filtros por retranca e a semana dia a dia. */
+:root{
+  --paper:#f3f5f6; --card:#ffffff; --ink:#0f1b2d; --muted:#54627a; --line:#d8dee5;
+  --band:#0f1b2d; --band-fg:#f3f5f6; --sun:#ffc83d; --sun-ink:#0f1b2d;
+  --sea:#0a6c8f; --sea-soft:#dbeef5; --kid:#fff0c2; --kid-ink:#6b4a00; --link:#0a5f80;
+  --font-head:"Bricolage Grotesque","Inter",system-ui,sans-serif;
+  --font-body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#0c1522; --card:#142033; --ink:#eef2f6; --muted:#9fb0c6; --line:#243349;
+  --band:#08101b; --band-fg:#eef2f6; --sun:#ffc83d; --sun-ink:#0f1b2d;
+  --sea:#62c6e6; --sea-soft:#14384a; --kid:#3d3210; --kid-ink:#ffd668; --link:#7fd0ec; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --paper:#0c1522; --card:#142033; --ink:#eef2f6; --muted:#9fb0c6; --line:#243349;
+  --band:#08101b; --band-fg:#eef2f6; --sun:#ffc83d; --sun-ink:#0f1b2d;
+  --sea:#62c6e6; --sea-soft:#14384a; --kid:#3d3210; --kid-ink:#ffd668; --link:#7fd0ec; color-scheme:dark}
+body{background:var(--paper);color:var(--ink);font-family:var(--font-body);line-height:1.5;padding:0}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--paper);z-index:10}
+.wrap{max-width:640px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--font-head);margin:0;text-wrap:balance}
+.mast{background:var(--band);color:var(--band-fg);padding-block:28px 22px}
+.mast .kicker{font-size:.75rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;opacity:.75;margin:0 0 6px}
+.mast h1{font-size:clamp(3rem,16vw,4.6rem);font-weight:800;line-height:.95;letter-spacing:-.02em}
+.mast h1 span{color:var(--sun)}
+.mast .week{margin:12px 0 0;font-size:1.05rem;font-weight:500}
+/* onda do calçadão de Copacabana, em máscara para acompanhar o tema */
+.wave{height:16px;background:var(--band);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='16' viewBox='0 0 40 16'%3E%3Cpath d='M0 0H40V8Q30 16 20 8T0 8Z'/%3E%3C/svg%3E") repeat-x top/40px 16px;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='16' viewBox='0 0 40 16'%3E%3Cpath d='M0 0H40V8Q30 16 20 8T0 8Z'/%3E%3C/svg%3E") repeat-x top/40px 16px}
+.lede{font-size:1.06rem;line-height:1.6;margin:22px 0 0}
+.filters{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--paper);border-bottom:1px solid var(--line);margin-top:18px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-block:10px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;font:600 .8rem var(--font-body);color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 13px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.chip:focus-visible,.go:focus-visible{outline:2px solid var(--sea);outline-offset:2px}
+main{padding-block:12px 36px;display:flex;flex-direction:column;gap:30px}
+.day-sec{display:flex;flex-direction:column;min-width:0}
+.day-sec>h2{font-size:1.35rem;font-weight:800;padding-bottom:6px;border-bottom:3px solid var(--sun);margin-bottom:4px;letter-spacing:-.01em}
+.day-sec>h2 small{font-family:var(--font-body);font-weight:500;font-size:.8rem;color:var(--muted);letter-spacing:0;margin-left:8px}
+.ev{display:grid;grid-template-columns:4.2rem 1fr;gap:12px;padding:13px 0;border-bottom:1px solid var(--line);min-width:0}
+.ev.hl{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:13px 12px;margin-block:6px}
+.t{font-weight:700;font-size:.85rem;font-variant-numeric:tabular-nums;line-height:1.35}
+.t small{display:block;font-weight:500;color:var(--muted);font-size:.74rem}
+.b{min-width:0}
+.k{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 3px;font-size:.7rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--sea)}
+.k .hlt{background:var(--sun);color:var(--sun-ink);border-radius:4px;padding:1px 7px;letter-spacing:.06em}
+.k .free{background:var(--sea-soft);color:var(--sea);border-radius:4px;padding:1px 7px}
+.k .kid{background:var(--kid);color:var(--kid-ink);border-radius:4px;padding:1px 7px}
+.b h3{font-size:1.08rem;font-weight:800;line-height:1.22}
+.w{font-size:.88rem;color:var(--muted);margin:2px 0 0}
+.s{font-size:.9rem;font-style:italic;margin:5px 0 0}
+.apoc{margin:18px 0 0;padding:22px 16px 14px;color:#fff8c4;border:5px ridge #f2c94c;border-radius:6px;background:linear-gradient(160deg,#5b2a86 0%,#2b3a9e 52%,#14808c 100%);box-shadow:5px 5px 0 rgba(0,0,0,.35);position:relative}
+.apoc::before{content:"\2726 \2605 \2726 \2605 \2726";position:absolute;top:2px;left:0;right:0;text-align:center;font-size:.7rem;letter-spacing:.4em;color:#f2c94c;line-height:1}
+.apoc blockquote{margin:0;min-width:0}
+.apoc p{margin:0;font-family:"Satisfy","Pacifico","Brush Script MT",cursive;font-size:1.5rem;font-weight:400;line-height:1.35;text-wrap:balance}
+.apoc cite{display:block;margin-top:8px;font:normal 1rem "Pacifico","Brush Script MT",cursive;color:#f2c94c;text-align:right}
+.apoc cite::before{content:"\2014 "}
+.go{display:inline-block;margin-top:6px;font-size:.84rem;font-weight:600;color:var(--link);text-decoration:underline;text-underline-offset:3px}
+.days{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:18px 0 4px}
+.days span{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-right:4px}
+.days a{font-size:.85rem;font-weight:700;padding:6px 11px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none}
+.day-sec{scroll-margin-top:12px}
+.day-sec>h2 .up{float:right;font-family:var(--font-body);font-size:.75rem;font-weight:600;color:var(--link);text-decoration:none;margin-top:6px}
+.hls{margin:18px 0 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.hls-t{margin:0 0 6px;font-family:var(--font-head);font-weight:800;font-size:1rem}
+.hls ol{list-style:none;margin:0;padding:0}
+.hls li{border-top:1px solid var(--line)}
+.hls li:first-child{border-top:0}
+.hls a{display:block;padding:8px 0;color:var(--ink);text-decoration:none;font-weight:600;font-size:.92rem;line-height:1.35}
+.hls a span{display:block;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--sea,var(--link))}
+.ev{scroll-margin-top:12px}
+.subs{margin:18px 0 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.subs-t{margin:0;font-family:var(--font-head);font-weight:800;font-size:1rem}
+.subs .acts{margin-top:8px}
+.subs-n{margin:8px 0 0;font-size:.78rem;line-height:1.45;color:var(--muted)}
+.subs-n a{color:var(--link);font-weight:600}
+.subs-h{margin:14px 0 0;font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.acts a{display:inline-block;font-size:.8rem;font-weight:600;line-height:1.2;padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none}
+.acts a.cal{background:var(--sun);border-color:var(--sun);color:var(--sun-ink)}
+.empty{display:none;color:var(--muted);padding:20px 0}
+.src{font-size:.82rem;color:var(--muted);display:flex;flex-direction:column;gap:6px;padding-top:6px;border-top:1px solid var(--line)}
+.src h2{font-size:1.05rem;color:var(--ink)}
+.src p{margin:0}
+footer{padding-block:6px 30px;font-size:.8rem;color:var(--muted)}
+footer b{font-family:var(--font-head);color:var(--ink)}
+.hls li.gh{border-top:0;padding:10px 0 0;font-size:.74rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--sea,var(--link))}.hls li.gh:first-child{padding-top:2px}.hls li.gh+li a{padding-top:1px}.hls a{padding:3px 0;line-height:1.2;font-size:.9rem}.hls li.gh{padding:7px 0 0}.hls .hv{font-weight:500;color:var(--muted,#54617a);font-size:.8rem}.hls-t{margin-bottom:2px}.hls li:not(.gh){border-top:0}.hls li.gh~li.gh{border-top:1px solid var(--line);margin-top:6px}.hls a span{display:inline;margin-right:6px;text-transform:none;letter-spacing:0;font-size:.8rem}.zap{margin:18px 0 0}.zap-t{display:flex;align-items:center;gap:7px;margin:0 0 8px;font-family:var(--font-head);font-weight:800;font-size:1rem}.zap .zb{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--sea);border-radius:14px 14px 14px 4px;padding:10px 13px;margin:0 0 8px;font-size:.92rem;line-height:1.45}.zap .zb b{font-family:var(--font-head);font-weight:800}
+.inst{margin:18px 0 0;padding:12px 14px;border:1px dashed var(--sea);border-radius:14px;font-size:.9rem;line-height:1.45;background:var(--sea-soft)}
+.inst b{font-family:var(--font-head)}.inst[hidden]{display:none}.inst button{font:inherit;font-weight:600;margin-left:6px;border:0;background:var(--sea);color:#fff;border-radius:999px;padding:6px 12px;cursor:pointer}
+</style>
+</head>
+<body>
+<header class="mast">
+  <div class="wrap">
+    <p class="kicker">Guia cultural do Rio · Edição nº 4</p>
+    <h1><span>Mig</span>Show</h1>
+    <p class="week">Agenda de 3 a 6 de dezembro de 2026</p>
+  </div>
+</header>
+<div class="wave" aria-hidden="true"></div>
+
+<div class="wrap">
+  <p class="lede">Dezembro está entre nós: o amigo-oculto da firma já tem grupo no zap, sorteio e um teto de cinquenta reais que ninguém vai respeitar. Antes de confirmar sua presença em mais uma confraternização de fim de ano, cheque a agenda. Hoje, Clayton Nascimento faz sozinho, por três horas e meia, Macacos, peça sobre o racismo e o apagamento da memória negra, e, na Casa do Choro, Saulo Ligo e André Bertini cantam o Brasil profundo em Abênça. Na sexta, Zé Ibarra leva ao Circo Voador o show do disco Afim, e a Casa Brasil abre uma exposição com curadoria de Ailton Krenak. Sábado e domingo pedem verde: mais de 70 artistas ocupam os jardins do Parque Lage, com feira de impressos grátis, e as crianças ganham teatro de sombras no Flamengo e contação de histórias no Pontal. Domingo, o Casuarina comemora 25 anos no Quintal da Clementina, no Centro.</p>
+  <figure class="apoc" style="margin-inline:0">
+    <blockquote>
+    <p>"O presente é até cinquenta reais, gente."</p>
+    <cite>Cecília Meireles</cite>
+    </blockquote>
+  </figure>
+<aside class="inst" id="inst"><span id="inst-txt"><b>Tenha o MigShow como app.</b> No Android, abra no Chrome, toque no menu ⋮ e depois em “Instalar app” ou “Adicionar à tela inicial”. No iPhone, abra no Safari, toque em Compartilhar (o quadrado com a seta) e depois em “Adicionar à Tela de Início”.</span><button type="button" id="inst-btn" hidden>Instalar</button></aside>
+<section class="subs" aria-label="Assinar a agenda do MigShow"><p class="subs-t">Na sua agenda, toda semana</p><p class="subs-n">Assine uma vez e os eventos de cada nova edição entram sozinhos no seu Google Agenda, no computador e no celular. O Google só deixa assinar pelo computador: abra este guia no computador, clique num botão abaixo e depois em “Adicionar”. Se os eventos não aparecerem no celular, abra o menu ☰ do app e marque “MigShow”.</p><p class="acts"><a class="cal" href="https://calendar.google.com/calendar/u/0?cid=YjE4NTczYjAwYzUxYTJhMmI0ZDYzMGNjYTU5ZDZkNGY2MTQxZmI4ZWRkOGU2OGE3ZGNhMDlhYjVkYTYxOTQyMUBncm91cC5jYWxlbmRhci5nb29nbGUuY29t" target="_blank" rel="noopener">+ Destaques</a><a class="cal" href="https://calendar.google.com/calendar/u/0?cid=ODBlNDBiMTdjNjhhOTU4ODE3MTE5NWU0NTA2YjQxZjRlNzJiZWJkNjM4MTM0ZTMyZmIzYjhiMGI2OTdjN2NjZkBncm91cC5jYWxlbmRhci5nb29nbGUuY29t" target="_blank" rel="noopener">+ Tudo</a></p></section>
+  <nav class="hls" aria-label="Destaques da semana"><p class="hls-t">Destaques da semana</p><ol><li class="gh">Quinta 3</li><li><a href="#dest-1"><span>19h</span>Macacos, com Clayton Nascimento <small class="hv">· Teatro Riachuelo, Centro</small></a></li><li><a href="#dest-2"><span>19h</span>Saulo Ligo e André Bertini: Abênça <small class="hv">· Casa do Choro, Centro</small></a></li><li class="gh">Sexta 4</li><li><a href="#dest-3"><span>17h</span>Você já escutou a Terra? <small class="hv">· Casa Brasil, Centro</small></a></li><li><a href="#dest-4"><span>22h30</span>Zé Ibarra: Afim <small class="hv">· Circo Voador, Lapa</small></a></li><li class="gh">Sábado 5</li><li><a href="#dest-5"><span>10h</span>Ar Livre: Artes Visuais, no Parque Lage <small class="hv">· Parque Lage</small></a></li><li><a href="#dest-6"><span>20h</span>Kiko Dinucci e Marcelo Cabral <small class="hv">· Circo Voador, Lapa</small></a></li><li class="gh">Domingo 6</li><li><a href="#dest-7"><span>11h30</span>Big Bang: teatro de sombras sobre a criação do Universo <small class="hv">· Petrobras Futuros, Flamengo</small></a></li><li><a href="#dest-8"><span>16h</span>Casuarina 25 anos, com João Cavalcanti e Moyseis Marques <small class="hv">· Quintal da Clementina, Centro</small></a></li><li class="gh">Em cartaz</li><li><a href="#dest-9">Para Vigo Me Voy! <small class="hv">· Estação Gávea e Rio</small></a></li><li><a href="#dest-10">6ª Mostra de Cinema Árabe Feminino <small class="hv">· CCBB Rio</small></a></li><li><a href="#dest-11">Minotauro <small class="hv">· Estação Gávea e Rio, Belas Artes</small></a></li><li><a href="#dest-12">Os Demônios <small class="hv">· Cine Odeon e Estação Rio</small></a></li></ol></nav><nav class="days" id="dias" aria-label="Pular para o dia"><span>Pular para</span><a href="#d-03-12">Qui 3</a><a href="#d-04-12">Sex 4</a><a href="#d-05-12">Sáb 5</a><a href="#d-06-12">Dom 6</a><a href="#d-cartaz">Em cartaz</a></nav><div class="filters"><div class="chips" id="chips" role="group" aria-label="Filtrar por tipo de evento"></div></div>
+
+<main id="days">
+<section class="day-sec" id="d-03-12"><h2>Quinta 03/12<small>hoje</small><a class="up" href="#dias" aria-label="Voltar aos dias">↑ dias</a></h2>
+  <article class="ev" data-cat="Cinema" data-free="1"><div class="t">17h30</div><div class="b">
+    <p class="k">Cinema · Sessão especial <span class="free">grátis</span></p>
+    <h3>Dia do Cinema Polonês: O Interrogatório</h3>
+    <p class="w">CCBB Rio, Rua Primeiro de Março 66, Centro · hoje, 17h30 · grátis · 18 anos · 118 min</p>
+    <p class="s">Sessão única do drama de Ryszard Bugajski, de 1982, com legendas em português e curadoria do consulado da Polônia.</p>
+    <a class="go" href="https://ccbb.com.br/rio-de-janeiro/programacao/dia-do-cinema-polones/" target="_blank" rel="noopener">Página do CCBB ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Dia+do+Cinema+Polon%C3%AAs:+O+Interrogat%C3%B3rio&amp;dates=20261203T173000/20261203T193000&amp;ctz=America/Sao_Paulo&amp;location=CCBB+Rio%2C+Rua+Primeiro+de+Mar%C3%A7o+66%2C+Centro&amp;details=Dia+do+Cinema+Polon%C3%AAs:+O+Interrogat%C3%B3rio%0ACCBB+Rio%2C+Rua+Primeiro+de+Mar%C3%A7o+66%2C+Centro+%C2%B7+hoje%2C+17h30+%C2%B7+gr%C3%A1tis+%C2%B7+18+anos+%C2%B7+118+min%0A%0AMais+informa%C3%A7%C3%B5es:+https://ccbb.com.br/rio-de-janeiro/programacao/dia-do-cinema-polones/%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Dia%20do%20Cinema%20Polon%C3%AAs:%20O%20Interrogat%C3%B3rio%20%C2%B7%20CCBB%20Rio%2C%20Rua%20Primeiro%20de%20Mar%C3%A7o%2066%2C%20Centro%20%C2%B7%2003/12%2C%2017h30%20%C2%B7%20https://ccbb.com.br/rio-de-janeiro/programacao/dia-do-cinema-polones/%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev hl" id="dest-1" data-cat="Teatro"><div class="t">19h</div><div class="b">
+    <p class="k">Teatro <span class="hlt">Destaque</span></p>
+    <h3>Macacos, com Clayton Nascimento</h3>
+    <p class="w">Teatro Riachuelo Rio, Rua do Passeio 38, Centro · hoje, 19h · R$ 50 a R$ 180 · 14 anos · 3h30</p>
+    <p class="s">Clayton Nascimento escreve, dirige e atua sozinho, pela Cia do Sal, numa peça sobre como o racismo se estruturou no país e apagou memórias e ancestralidades negras. Apresentação única no Rio nesta semana.</p>
+    <a class="go" href="https://www.ingresso.com/espetaculos/macacos2026macacos" target="_blank" rel="noopener">Ingressos ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Macacos%2C+com+Clayton+Nascimento&amp;dates=20261203T190000/20261203T223000&amp;ctz=America/Sao_Paulo&amp;location=Teatro+Riachuelo+Rio%2C+Rua+do+Passeio+38%2C+Centro&amp;details=Macacos%2C+com+Clayton+Nascimento%0ATeatro+Riachuelo+Rio%2C+Rua+do+Passeio+38%2C+Centro+%C2%B7+hoje%2C+19h+%C2%B7+R%24+50+a+R%24+180+%C2%B7+14+anos+%C2%B7+3h30%0A%0AMais+informa%C3%A7%C3%B5es:+https://www.ingresso.com/espetaculos/macacos2026macacos%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Macacos%2C%20com%20Clayton%20Nascimento%20%C2%B7%20Teatro%20Riachuelo%20Rio%2C%20Rua%20do%20Passeio%2038%2C%20Centro%20%C2%B7%2003/12%2C%2019h%20%C2%B7%20https://www.ingresso.com/espetaculos/macacos2026macacos%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev hl" id="dest-2" data-cat="Música"><div class="t">19h</div><div class="b">
+    <p class="k">Música · Choro e canção <span class="hlt">Destaque</span></p>
+    <h3>Saulo Ligo e André Bertini: Abênça</h3>
+    <p class="w">Casa do Choro, Rua da Carioca 38, Centro · hoje, 19h · preço: confirme</p>
+    <p class="s">Canções autorais sobre o Brasil profundo, do disco Abênça, com samba, choro e matrizes caboclas. Saulo Ligo é professor da Escola Portátil, então a casa é dele.</p>
+    <a class="go" href="https://www.sympla.com.br/evento/saulo-ligo-e-andre-bertini-abenca-casa-do-choro/3633697" target="_blank" rel="noopener">Ingressos ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Saulo+Ligo+e+Andr%C3%A9+Bertini:+Ab%C3%AAn%C3%A7a&amp;dates=20261203T190000/20261203T200000&amp;ctz=America/Sao_Paulo&amp;location=Casa+do+Choro%2C+Rua+da+Carioca+38%2C+Centro&amp;details=Saulo+Ligo+e+Andr%C3%A9+Bertini:+Ab%C3%AAn%C3%A7a%0ACasa+do+Choro%2C+Rua+da+Carioca+38%2C+Centro+%C2%B7+hoje%2C+19h+%C2%B7+pre%C3%A7o:+confirme%0A%0AMais+informa%C3%A7%C3%B5es:+https://www.sympla.com.br/evento/saulo-ligo-e-andre-bertini-abenca-casa-do-choro/3633697%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Saulo%20Ligo%20e%20Andr%C3%A9%20Bertini:%20Ab%C3%AAn%C3%A7a%20%C2%B7%20Casa%20do%20Choro%2C%20Rua%20da%20Carioca%2038%2C%20Centro%20%C2%B7%2003/12%2C%2019h%20%C2%B7%20https://www.sympla.com.br/evento/saulo-ligo-e-andre-bertini-abenca-casa-do-choro/3633697%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev" data-cat="Música"><div class="t">19h</div><div class="b">
+    <p class="k">Música · Jazz</p>
+    <h3>Laura Valle canta Cole Porter</h3>
+    <p class="w">Sala Cecília Meireles, Largo da Lapa 47, Lapa · hoje, 19h · R$ 40</p>
+    <p class="s">Série Sala Jazz, com os standards de Cole Porter. Anything goes, inclusive numa quinta-feira.</p>
+    <a class="go" href="https://www.concerto.com.br/roteiros/2026-12-03" target="_blank" rel="noopener">Página do concerto ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Laura+Valle+canta+Cole+Porter&amp;dates=20261203T190000/20261203T203000&amp;ctz=America/Sao_Paulo&amp;location=Sala+Cec%C3%ADlia+Meireles%2C+Largo+da+Lapa+47%2C+Lapa&amp;details=Laura+Valle+canta+Cole+Porter%0ASala+Cec%C3%ADlia+Meireles%2C+Largo+da+Lapa+47%2C+Lapa+%C2%B7+hoje%2C+19h+%C2%B7+R%24+40%0A%0AMais+informa%C3%A7%C3%B5es:+https://www.concerto.com.br/roteiros/2026-12-03%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Laura%20Valle%20canta%20Cole%20Porter%20%C2%B7%20Sala%20Cec%C3%ADlia%20Meireles%2C%20Largo%20da%20Lapa%2047%2C%20Lapa%20%C2%B7%2003/12%2C%2019h%20%C2%B7%20https://www.concerto.com.br/roteiros/2026-12-03%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev" data-cat="Música"><div class="t">20h30</div><div class="b">
+    <p class="k">Música · Instrumental</p>
+    <h3>Leo Gandelman lança Cosmos</h3>
+    <p class="w">Teatro Axia Casa Grande, Av. Afrânio de Melo Franco 290, Leblon · hoje, 20h30 · preço: confirme · 14 anos</p>
+    <p class="s">Primeiro disco de inéditas do saxofonista desde Vip Vop, de 2012, com Eduardo Farias, André Vasconcellos e Vitor Vieira no palco. Instrumental contemplativo: o cosmos cabe no Leblon.</p>
+    <a class="go" href="https://www.teatroaxiacasagrande.com.br/programacao/detalhes/leo-gandelman-cosmos/" target="_blank" rel="noopener">Página do show ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Leo+Gandelman+lan%C3%A7a+Cosmos&amp;dates=20261203T203000/20261203T220000&amp;ctz=America/Sao_Paulo&amp;location=Teatro+Axia+Casa+Grande%2C+Av.+Afr%C3%A2nio+de+Melo+Franco+290%2C+Leblon&amp;details=Leo+Gandelman+lan%C3%A7a+Cosmos%0ATeatro+Axia+Casa+Grande%2C+Av.+Afr%C3%A2nio+de+Melo+Franco+290%2C+Leblon+%C2%B7+hoje%2C+20h30+%C2%B7+pre%C3%A7o:+confirme+%C2%B7+14+anos%0A%0AMais+informa%C3%A7%C3%B5es:+https://www.teatroaxiacasagrande.com.br/programacao/detalhes/leo-gandelman-cosmos/%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Leo%20Gandelman%20lan%C3%A7a%20Cosmos%20%C2%B7%20Teatro%20Axia%20Casa%20Grande%2C%20Av.%20Afr%C3%A2nio%20de%20Melo%20Franco%20290%2C%20Leblon%20%C2%B7%2003/12%2C%2020h30%20%C2%B7%20https://www.teatroaxiacasagrande.com.br/programacao/detalhes/leo-gandelman-cosmos/%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+</section>
+
+<section class="day-sec" id="d-04-12"><h2>Sexta 04/12<a class="up" href="#dias" aria-label="Voltar aos dias">↑ dias</a></h2>
+  <article class="ev hl" id="dest-3" data-cat="Exposição"><div class="t">17h<small>abertura, até 21h</small></div><div class="b">
+    <p class="k">Exposição · Abertura <span class="hlt">Destaque</span></p>
+    <h3>Você já escutou a Terra?</h3>
+    <p class="w">Casa Brasil, Rua Visconde de Itaboraí 78, Centro · sexta, das 17h às 21h · preço: confirme (ingresso pelo Sympla)</p>
+    <p class="s">Exposição do Museu da Pessoa com curadoria de Ailton Krenak e Karen Worcman: saberes tradicionais e histórias de vida em comunidade para pensar a emergência climática.</p>
+    <a class="go" href="https://www.sympla.com.br/evento/abertura-da-exposicao-voce-ja-escutou-a-terra-com-curadoria-de-ailton-krenak-e-karen-worcman/3665478" target="_blank" rel="noopener">Página da abertura ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Voc%C3%AA+j%C3%A1+escutou+a+Terra%3F&amp;dates=20261204T170000/20261204T210000&amp;ctz=America/Sao_Paulo&amp;location=Casa+Brasil%2C+Rua+Visconde+de+Itabora%C3%AD+78%2C+Centro&amp;details=Voc%C3%AA+j%C3%A1+escutou+a+Terra%3F%0ACasa+Brasil%2C+Rua+Visconde+de+Itabora%C3%AD+78%2C+Centro+%C2%B7+sexta%2C+das+17h+%C3%A0s+21h+%C2%B7+pre%C3%A7o:+confirme+%28ingresso+pelo+Sympla%29%0A%0AMais+informa%C3%A7%C3%B5es:+https://www.sympla.com.br/evento/abertura-da-exposicao-voce-ja-escutou-a-terra-com-curadoria-de-ailton-krenak-e-karen-worcman/3665478%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Voc%C3%AA%20j%C3%A1%20escutou%20a%20Terra%3F%20%C2%B7%20Casa%20Brasil%2C%20Rua%20Visconde%20de%20Itabora%C3%AD%2078%2C%20Centro%20%C2%B7%2004/12%2C%2017h%20%C2%B7%20https://www.sympla.com.br/evento/abertura-da-exposicao-voce-ja-escutou-a-terra-com-curadoria-de-ailton-krenak-e-karen-worcman/3665478%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev" data-cat="Cinema"><div class="t">19h</div><div class="b">
+    <p class="k">Cinema · Documentário</p>
+    <h3>Flora &amp; Airto: o som revolucionário</h3>
+    <p class="w">Cinemateca do MAM, Av. Infante Dom Henrique 85, Parque do Flamengo · sexta, 19h · preço: confirme · 10 anos · 86 min</p>
+    <p class="s">O documentário de Jom Tob Azulay sobre Flora Purim e Airto Moreira, de 2016, fecha o Encontro ABC Rio 26.</p>
+    <a class="go" href="https://mam.rio/cinemateca/agenda/este-mes/" target="_blank" rel="noopener">Agenda da Cinemateca ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Flora+%26+Airto:+o+som+revolucion%C3%A1rio&amp;dates=20261204T190000/20261204T203000&amp;ctz=America/Sao_Paulo&amp;location=Cinemateca+do+MAM%2C+Av.+Infante+Dom+Henrique+85%2C+Parque+do+Flamengo&amp;details=Flora+%26+Airto:+o+som+revolucion%C3%A1rio%0ACinemateca+do+MAM%2C+Av.+Infante+Dom+Henrique+85%2C+Parque+do+Flamengo+%C2%B7+sexta%2C+19h+%C2%B7+pre%C3%A7o:+confirme+%C2%B7+10+anos+%C2%B7+86+min%0A%0AMais+informa%C3%A7%C3%B5es:+https://mam.rio/cinemateca/agenda/este-mes/%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Flora%20%26%20Airto:%20o%20som%20revolucion%C3%A1rio%20%C2%B7%20Cinemateca%20do%20MAM%2C%20Av.%20Infante%20Dom%20Henrique%2085%2C%20Parque%20do%20Flamengo%20%C2%B7%2004/12%2C%2019h%20%C2%B7%20https://mam.rio/cinemateca/agenda/este-mes/%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev" data-cat="Teatro"><div class="t">20h<small>também sáb e dom, 20h</small></div><div class="b">
+    <p class="k">Teatro · Cabaré</p>
+    <h3>Berlin Kabarett, da Companhia Ensaio Aberto</h3>
+    <p class="w">Armazém da Utopia, Cais do Porto, Gamboa · sexta a domingo, 20h (bar com música ao vivo a partir das 19h15) · preço: confirme</p>
+    <p class="s">Textos de Brecht e canções de Kurt Weill, com dramaturgia e direção de Luiz Fernando Lobo, no cabaré que abre o repertório dos 35 anos da companhia e o Ano Brecht +70.</p>
+    <a class="go" href="https://www.sympla.com.br/evento/berlin-kabarett-da-companhia-ensaio-aberto-domingo-06-de-dezembro/3642426" target="_blank" rel="noopener">Ingressos ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Berlin+Kabarett%2C+da+Companhia+Ensaio+Aberto&amp;dates=20261204T200000/20261204T213000&amp;ctz=America/Sao_Paulo&amp;location=Armaz%C3%A9m+da+Utopia%2C+Cais+do+Porto%2C+Gamboa&amp;details=Berlin+Kabarett%2C+da+Companhia+Ensaio+Aberto%0AArmaz%C3%A9m+da+Utopia%2C+Cais+do+Porto%2C+Gamboa+%C2%B7+sexta+a+domingo%2C+20h+%28bar+com+m%C3%BAsica+ao+vivo+a+partir+das+19h15%29+%C2%B7+pre%C3%A7o:+confirme%0A%0AMais+informa%C3%A7%C3%B5es:+https://www.sympla.com.br/evento/berlin-kabarett-da-companhia-ensaio-aberto-domingo-06-de-dezembro/3642426%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Berlin%20Kabarett%2C%20da%20Companhia%20Ensaio%20Aberto%20%C2%B7%20Armaz%C3%A9m%20da%20Utopia%2C%20Cais%20do%20Porto%2C%20Gamboa%20%C2%B7%2004/12%2C%2020h%20%C2%B7%20https://www.sympla.com.br/evento/berlin-kabarett-da-companhia-ensaio-aberto-domingo-06-de-dezembro/3642426%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev hl" id="dest-4" data-cat="Música"><div class="t">22h30<small>portões às 20h</small></div><div class="b">
+    <p class="k">Música · MPB <span class="hlt">Destaque</span></p>
+    <h3>Zé Ibarra: Afim</h3>
+    <p class="w">Circo Voador, Rua dos Arcos s/n, Lapa · sexta, portões às 20h, show às 22h30 (abertura de Ítallo França às 21h) · lote atual R$ 90 (meia ou solidário) e R$ 180</p>
+    <p class="s">Segundo disco solo, entre MPB, rock progressivo, jazz e pop, com participações de Dora Morelenbaum, Maria Beraldo, Tom Veloso, Dada Joãozinho e Ítallo França. Dois lotes já esgotaram.</p>
+    <a class="go" href="https://www.circovoador.com.br/evento/2026-12-04-ze-ibarra" target="_blank" rel="noopener">Página do Circo ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Z%C3%A9+Ibarra:+Afim&amp;dates=20261204T223000/20261204T000000&amp;ctz=America/Sao_Paulo&amp;location=Circo+Voador%2C+Rua+dos+Arcos+s/n%2C+Lapa&amp;details=Z%C3%A9+Ibarra:+Afim%0ACirco+Voador%2C+Rua+dos+Arcos+s/n%2C+Lapa+%C2%B7+sexta%2C+port%C3%B5es+%C3%A0s+20h%2C+show+%C3%A0s+22h30+%28abertura+de+%C3%8Dtallo+Fran%C3%A7a+%C3%A0s+21h%29+%C2%B7+lote+atual+R%24+90+%28meia+ou+solid%C3%A1rio%29+e+R%24+180%0A%0AMais+informa%C3%A7%C3%B5es:+https://www.circovoador.com.br/evento/2026-12-04-ze-ibarra%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Z%C3%A9%20Ibarra:%20Afim%20%C2%B7%20Circo%20Voador%2C%20Rua%20dos%20Arcos%20s/n%2C%20Lapa%20%C2%B7%2004/12%2C%2022h30%20%C2%B7%20https://www.circovoador.com.br/evento/2026-12-04-ze-ibarra%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+</section>
+
+<section class="day-sec" id="d-05-12"><h2>Sábado 05/12<a class="up" href="#dias" aria-label="Voltar aos dias">↑ dias</a></h2>
+  <article class="ev hl" id="dest-5" data-cat="Exposição"><div class="t">10h<small>abertura; até 14/2</small></div><div class="b">
+    <p class="k">Exposição · Ao ar livre <span class="hlt">Destaque</span></p>
+    <h3>Ar Livre: Artes Visuais, no Parque Lage</h3>
+    <p class="w">EAV Parque Lage, Rua Jardim Botânico 414, Jardim Botânico · abre sábado, 10h, com performances no sábado e no domingo · entrada: confirme</p>
+    <p class="s">Mais de 70 artistas, de Ernesto Neto e Laura Lima a Lia do Rio e Cesar Oiticica, espalham obras pelo parque, em diálogo com a arquitetura e a Floresta da Tijuca. Idealização de Xico Chaves.</p>
+    <a class="go" href="https://eavparquelage.rj.gov.br/acontece/ar-livre-artes-visuais" target="_blank" rel="noopener">Página da exposição ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Ar+Livre:+Artes+Visuais%2C+no+Parque+Lage&amp;dates=20261205T100000/20261205T170000&amp;ctz=America/Sao_Paulo&amp;location=EAV+Parque+Lage%2C+Rua+Jardim+Bot%C3%A2nico+414%2C+Jardim+Bot%C3%A2nico&amp;details=Ar+Livre:+Artes+Visuais%2C+no+Parque+Lage%0AEAV+Parque+Lage%2C+Rua+Jardim+Bot%C3%A2nico+414%2C+Jardim+Bot%C3%A2nico+%C2%B7+abre+s%C3%A1bado%2C+10h%2C+com+performances+no+s%C3%A1bado+e+no+domingo+%C2%B7+entrada:+confirme%0A%0AMais+informa%C3%A7%C3%B5es:+https://eavparquelage.rj.gov.br/acontece/ar-livre-artes-visuais%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Ar%20Livre:%20Artes%20Visuais%2C%20no%20Parque%20Lage%20%C2%B7%20EAV%20Parque%20Lage%2C%20Rua%20Jardim%20Bot%C3%A2nico%20414%2C%20Jardim%20Bot%C3%A2nico%20%C2%B7%2005/12%2C%2010h%20%C2%B7%20https://eavparquelage.rj.gov.br/acontece/ar-livre-artes-visuais%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev" data-cat="Rua" data-free="1"><div class="t">10h<small>também dom, 10h às 17h</small></div><div class="b">
+    <p class="k">Rua · Feira <span class="free">grátis</span></p>
+    <h3>Feira de Impressos e Feira Crespa</h3>
+    <p class="w">EAV Parque Lage, Rua Jardim Botânico 414, Jardim Botânico · sábado e domingo, 10h às 17h · grátis</p>
+    <p class="s">Zines, gravuras, fotografias e cartazes de alunos da EAV e convidados, mais comida afro-brasileira de empreendedores negros. Presente de amigo-oculto abaixo do teto.</p>
+    <a class="go" href="https://eavparquelage.rj.gov.br/acontece/feira-de-impressos-feira-crespa-2" target="_blank" rel="noopener">Página da feira ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Feira+de+Impressos+e+Feira+Crespa&amp;dates=20261205T100000/20261205T170000&amp;ctz=America/Sao_Paulo&amp;location=EAV+Parque+Lage%2C+Rua+Jardim+Bot%C3%A2nico+414%2C+Jardim+Bot%C3%A2nico&amp;details=Feira+de+Impressos+e+Feira+Crespa%0AEAV+Parque+Lage%2C+Rua+Jardim+Bot%C3%A2nico+414%2C+Jardim+Bot%C3%A2nico+%C2%B7+s%C3%A1bado+e+domingo%2C+10h+%C3%A0s+17h+%C2%B7+gr%C3%A1tis%0A%0AMais+informa%C3%A7%C3%B5es:+https://eavparquelage.rj.gov.br/acontece/feira-de-impressos-feira-crespa-2%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Feira%20de%20Impressos%20e%20Feira%20Crespa%20%C2%B7%20EAV%20Parque%20Lage%2C%20Rua%20Jardim%20Bot%C3%A2nico%20414%2C%20Jardim%20Bot%C3%A2nico%20%C2%B7%2005/12%2C%2010h%20%C2%B7%20https://eavparquelage.rj.gov.br/acontece/feira-de-impressos-feira-crespa-2%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev" data-cat="Rua"><div class="t">12h<small>até 19h</small></div><div class="b">
+    <p class="k">Rua · Música</p>
+    <h3>Super Sábado do MAM</h3>
+    <p class="w">MAM Rio, Av. Infante Dom Henrique 85, Parque do Flamengo · todo sábado; neste, das 12h às 19h · preço: confirme</p>
+    <p class="s">Neste, com a performance A educação pela pedra, de Anna Bella Geiger (14h30, lotação limitada), Digitaldubs com Dada Yute (16h às 19h) e feira nos jardins.</p>
+    <a class="go" href="https://mam.rio/programacao/super-sabados-no-mam-petrobras" target="_blank" rel="noopener">Página do MAM ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Super+S%C3%A1bado+do+MAM&amp;dates=20261205T120000/20261205T190000&amp;ctz=America/Sao_Paulo&amp;location=MAM+Rio%2C+Av.+Infante+Dom+Henrique+85%2C+Parque+do+Flamengo&amp;details=Super+S%C3%A1bado+do+MAM%0AMAM+Rio%2C+Av.+Infante+Dom+Henrique+85%2C+Parque+do+Flamengo+%C2%B7+todo+s%C3%A1bado%3B+neste%2C+das+12h+%C3%A0s+19h+%C2%B7+pre%C3%A7o:+confirme%0A%0AMais+informa%C3%A7%C3%B5es:+https://mam.rio/programacao/super-sabados-no-mam-petrobras%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Super%20S%C3%A1bado%20do%20MAM%20%C2%B7%20MAM%20Rio%2C%20Av.%20Infante%20Dom%20Henrique%2085%2C%20Parque%20do%20Flamengo%20%C2%B7%2005/12%2C%2012h%20%C2%B7%20https://mam.rio/programacao/super-sabados-no-mam-petrobras%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev" data-cat="Infantil" data-free="1" data-kid="1"><div class="t">16h</div><div class="b">
+    <p class="k">Infantil · Oficina <span class="free">grátis</span> <span class="kid">com criança</span></p>
+    <h3>Xilogravura na ecobag, no Museu do Pontal</h3>
+    <p class="w">Museu do Pontal, Av. Célia Ribeiro da Silva Mendes 3300, Barra da Tijuca · sábado, 16h · grátis</p>
+    <p class="s">O artista D'julia Gangary ajuda crianças e famílias a estampar sacolas de pano com imagens das folias de reis, das pastorinhas e do reisado. Abre a programação de Natal do museu.</p>
+    <a class="go" href="https://museudopontal.org.br/programacao/xilogravura-ecobag-5-dezembro-16h/" target="_blank" rel="noopener">Página da oficina ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Xilogravura+na+ecobag%2C+no+Museu+do+Pontal&amp;dates=20261205T160000/20261205T173000&amp;ctz=America/Sao_Paulo&amp;location=Museu+do+Pontal%2C+Av.+C%C3%A9lia+Ribeiro+da+Silva+Mendes+3300%2C+Barra+da+Tijuca&amp;details=Xilogravura+na+ecobag%2C+no+Museu+do+Pontal%0AMuseu+do+Pontal%2C+Av.+C%C3%A9lia+Ribeiro+da+Silva+Mendes+3300%2C+Barra+da+Tijuca+%C2%B7+s%C3%A1bado%2C+16h+%C2%B7+gr%C3%A1tis%0A%0AMais+informa%C3%A7%C3%B5es:+https://museudopontal.org.br/programacao/xilogravura-ecobag-5-dezembro-16h/%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Xilogravura%20na%20ecobag%2C%20no%20Museu%20do%20Pontal%20%C2%B7%20Museu%20do%20Pontal%2C%20Av.%20C%C3%A9lia%20Ribeiro%20da%20Silva%20Mendes%203300%2C%20Barra%20da%20Tijuca%20%C2%B7%2005/12%2C%2016h%20%C2%B7%20https://museudopontal.org.br/programacao/xilogravura-ecobag-5-dezembro-16h/%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev" data-cat="Debate" data-free="1"><div class="t">16h</div><div class="b">
+    <p class="k">Debate · Moda e comportamento <span class="free">grátis</span></p>
+    <h3>Babado Forte, com Erika Palomino</h3>
+    <p class="w">Casa Museu Eva Klabin, Av. Epitácio Pessoa 2480, Lagoa · sábado, 16h · grátis</p>
+    <p class="s">A jornalista conta 35 anos de pesquisa sobre moda, música e cultura jovem no Brasil, de 1989 até hoje. Dá para descobrir em que década você parou.</p>
+    <a class="go" href="https://www.evaklabin.org.br/programacao/oficina/erika-palomino" target="_blank" rel="noopener">Página da palestra ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Babado+Forte%2C+com+Erika+Palomino&amp;dates=20261205T160000/20261205T173000&amp;ctz=America/Sao_Paulo&amp;location=Casa+Museu+Eva+Klabin%2C+Av.+Epit%C3%A1cio+Pessoa+2480%2C+Lagoa&amp;details=Babado+Forte%2C+com+Erika+Palomino%0ACasa+Museu+Eva+Klabin%2C+Av.+Epit%C3%A1cio+Pessoa+2480%2C+Lagoa+%C2%B7+s%C3%A1bado%2C+16h+%C2%B7+gr%C3%A1tis%0A%0AMais+informa%C3%A7%C3%B5es:+https://www.evaklabin.org.br/programacao/oficina/erika-palomino%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Babado%20Forte%2C%20com%20Erika%20Palomino%20%C2%B7%20Casa%20Museu%20Eva%20Klabin%2C%20Av.%20Epit%C3%A1cio%20Pessoa%202480%2C%20Lagoa%20%C2%B7%2005/12%2C%2016h%20%C2%B7%20https://www.evaklabin.org.br/programacao/oficina/erika-palomino%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev" data-cat="Rua"><div class="t">17h30</div><div class="b">
+    <p class="k">Rua · Samba</p>
+    <h3>Samba da Sil no Chapéu Mangueira</h3>
+    <p class="w">Quadra do Chapéu Mangueira, Leme · sábado, a partir das 17h30 · R$ 15 a R$ 20</p>
+    <p class="s">A roda da cantora e percussionista Silvia Duffrayer, que nasceu no Mirante da Babilônia, abre a temporada de verão em casa nova.</p>
+    <a class="go" href="https://www.sympla.com.br/evento/samba-da-sil-temporada-de-verao-edicao-dezembro/3668128" target="_blank" rel="noopener">Ingressos ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Samba+da+Sil+no+Chap%C3%A9u+Mangueira&amp;dates=20261205T173000/20261205T230000&amp;ctz=America/Sao_Paulo&amp;location=Quadra+do+Chap%C3%A9u+Mangueira%2C+Leme&amp;details=Samba+da+Sil+no+Chap%C3%A9u+Mangueira%0AQuadra+do+Chap%C3%A9u+Mangueira%2C+Leme+%C2%B7+s%C3%A1bado%2C+a+partir+das+17h30+%C2%B7+R%24+15+a+R%24+20%0A%0AMais+informa%C3%A7%C3%B5es:+https://www.sympla.com.br/evento/samba-da-sil-temporada-de-verao-edicao-dezembro/3668128%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Samba%20da%20Sil%20no%20Chap%C3%A9u%20Mangueira%20%C2%B7%20Quadra%20do%20Chap%C3%A9u%20Mangueira%2C%20Leme%20%C2%B7%2005/12%2C%2017h30%20%C2%B7%20https://www.sympla.com.br/evento/samba-da-sil-temporada-de-verao-edicao-dezembro/3668128%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev" data-cat="Cinema"><div class="t">17h30</div><div class="b">
+    <p class="k">Cinema · Documentário</p>
+    <h3>Anistia 79, com conversa com Anita Leandro</h3>
+    <p class="w">Cinemateca do MAM, Av. Infante Dom Henrique 85, Parque do Flamengo · sábado, 17h30 · preço: confirme · 12 anos · 104 min</p>
+    <p class="s">Documentário de 2026 da diretora, que conversa com o público depois da sessão.</p>
+    <a class="go" href="https://mam.rio/cinemateca/agenda/este-mes/" target="_blank" rel="noopener">Agenda da Cinemateca ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Anistia+79%2C+com+conversa+com+Anita+Leandro&amp;dates=20261205T173000/20261205T200000&amp;ctz=America/Sao_Paulo&amp;location=Cinemateca+do+MAM%2C+Av.+Infante+Dom+Henrique+85%2C+Parque+do+Flamengo&amp;details=Anistia+79%2C+com+conversa+com+Anita+Leandro%0ACinemateca+do+MAM%2C+Av.+Infante+Dom+Henrique+85%2C+Parque+do+Flamengo+%C2%B7+s%C3%A1bado%2C+17h30+%C2%B7+pre%C3%A7o:+confirme+%C2%B7+12+anos+%C2%B7+104+min%0A%0AMais+informa%C3%A7%C3%B5es:+https://mam.rio/cinemateca/agenda/este-mes/%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Anistia%2079%2C%20com%20conversa%20com%20Anita%20Leandro%20%C2%B7%20Cinemateca%20do%20MAM%2C%20Av.%20Infante%20Dom%20Henrique%2085%2C%20Parque%20do%20Flamengo%20%C2%B7%2005/12%2C%2017h30%20%C2%B7%20https://mam.rio/cinemateca/agenda/este-mes/%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev" data-cat="Rua"><div class="t">18h<small>até 4h</small></div><div class="b">
+    <p class="k">Rua · Jazz</p>
+    <h3>Jazz Proibidão no CCBB</h3>
+    <p class="w">Área externa do CCBB Rio, Rua Primeiro de Março 66, Centro · sábado, das 18h às 4h · preço: confirme (lote extra às 9h do dia) · 16 anos</p>
+    <p class="s">O jazz misturado ao funk, com Josiel Konrad, Bonde das Maravilhas, AfroJazz e AfroFunk Rio, mais Carol Dall Farra e Leo Gandelman de convidados. Para quem achou o lançamento de quinta comportado demais.</p>
+    <a class="go" href="https://ccbb.com.br/rio-de-janeiro/programacao/jazz-proibidao-no-ccbb/" target="_blank" rel="noopener">Página do CCBB ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Jazz+Proibid%C3%A3o+no+CCBB&amp;dates=20261205T180000/20261205T235900&amp;ctz=America/Sao_Paulo&amp;location=CCBB+Rio%2C+Rua+Primeiro+de+Mar%C3%A7o+66%2C+Centro&amp;details=Jazz+Proibid%C3%A3o+no+CCBB%0A%C3%81rea+externa+do+CCBB+Rio%2C+Rua+Primeiro+de+Mar%C3%A7o+66%2C+Centro+%C2%B7+s%C3%A1bado%2C+das+18h+%C3%A0s+4h+%C2%B7+pre%C3%A7o:+confirme+%28lote+extra+%C3%A0s+9h+do+dia%29+%C2%B7+16+anos%0A%0AMais+informa%C3%A7%C3%B5es:+https://ccbb.com.br/rio-de-janeiro/programacao/jazz-proibidao-no-ccbb/%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Jazz%20Proibid%C3%A3o%20no%20CCBB%20%C2%B7%20CCBB%20Rio%2C%20Rua%20Primeiro%20de%20Mar%C3%A7o%2066%2C%20Centro%20%C2%B7%2005/12%2C%2018h%20%C2%B7%20https://ccbb.com.br/rio-de-janeiro/programacao/jazz-proibidao-no-ccbb/%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev" data-cat="Teatro"><div class="t">18h<small>também dom, 18h, e seg, 19h</small></div><div class="b">
+    <p class="k">Teatro · Musical</p>
+    <h3>Fernando Brant e tudo que a gente sonhou</h3>
+    <p class="w">CCBB Rio, Teatro I, Rua Primeiro de Março 66, Centro · estreia sábado, 18h · R$ 30 (meia R$ 15) · 12 anos</p>
+    <p class="s">O grupo mineiro Ponto de Partida canta a obra do letrista do Clube da Esquina, com direção e dramaturgia de Regina Bertola e músicos ao vivo.</p>
+    <a class="go" href="https://ccbb.com.br/rio-de-janeiro/programacao/duas-vezes-ponto-de-partida-fernando-brant-e-tudo-que-a-gente-sonhou/" target="_blank" rel="noopener">Página do CCBB ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Fernando+Brant+e+tudo+que+a+gente+sonhou&amp;dates=20261205T180000/20261205T193000&amp;ctz=America/Sao_Paulo&amp;location=CCBB+Rio%2C+Rua+Primeiro+de+Mar%C3%A7o+66%2C+Centro&amp;details=Fernando+Brant+e+tudo+que+a+gente+sonhou%0ACCBB+Rio%2C+Teatro+I%2C+Rua+Primeiro+de+Mar%C3%A7o+66%2C+Centro+%C2%B7+estreia+s%C3%A1bado%2C+18h+%C2%B7+R%24+30+%28meia+R%24+15%29+%C2%B7+12+anos%0A%0AMais+informa%C3%A7%C3%B5es:+https://ccbb.com.br/rio-de-janeiro/programacao/duas-vezes-ponto-de-partida-fernando-brant-e-tudo-que-a-gente-sonhou/%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Fernando%20Brant%20e%20tudo%20que%20a%20gente%20sonhou%20%C2%B7%20CCBB%20Rio%2C%20Rua%20Primeiro%20de%20Mar%C3%A7o%2066%2C%20Centro%20%C2%B7%2005/12%2C%2018h%20%C2%B7%20https://ccbb.com.br/rio-de-janeiro/programacao/duas-vezes-ponto-de-partida-fernando-brant-e-tudo-que-a-gente-sonhou/%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev hl" id="dest-6" data-cat="Música"><div class="t">20h<small>abertura dos portões</small></div><div class="b">
+    <p class="k">Música <span class="hlt">Destaque</span></p>
+    <h3>Kiko Dinucci e Marcelo Cabral</h3>
+    <p class="w">Circo Voador, Rua dos Arcos s/n, Lapa · sábado, portões às 20h · R$ 80 a R$ 100 (meia ou solidário) e R$ 160 a R$ 200, conforme o lote</p>
+    <p class="s">Dois shows inteiros na mesma noite: Kiko Dinucci apresenta Medusa e Marcelo Cabral, Ramal. Abertura de LCUAS e DJ Pedro Montenegro.</p>
+    <a class="go" href="https://www.circovoador.com.br/evento/2026-12-05-kiko-dinucci-marcelo-cabral" target="_blank" rel="noopener">Página do Circo ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Kiko+Dinucci+e+Marcelo+Cabral&amp;dates=20261205T200000/20261205T000000&amp;ctz=America/Sao_Paulo&amp;location=Circo+Voador%2C+Rua+dos+Arcos+s/n%2C+Lapa&amp;details=Kiko+Dinucci+e+Marcelo+Cabral%0ACirco+Voador%2C+Rua+dos+Arcos+s/n%2C+Lapa+%C2%B7+s%C3%A1bado%2C+port%C3%B5es+%C3%A0s+20h+%C2%B7+R%24+80+a+R%24+100+%28meia+ou+solid%C3%A1rio%29+e+R%24+160+a+R%24+200%2C+conforme+o+lote%0A%0AMais+informa%C3%A7%C3%B5es:+https://www.circovoador.com.br/evento/2026-12-05-kiko-dinucci-marcelo-cabral%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Kiko%20Dinucci%20e%20Marcelo%20Cabral%20%C2%B7%20Circo%20Voador%2C%20Rua%20dos%20Arcos%20s/n%2C%20Lapa%20%C2%B7%2005/12%2C%2020h%20%C2%B7%20https://www.circovoador.com.br/evento/2026-12-05-kiko-dinucci-marcelo-cabral%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+</section>
+
+<section class="day-sec" id="d-06-12"><h2>Domingo 06/12<a class="up" href="#dias" aria-label="Voltar aos dias">↑ dias</a></h2>
+  <article class="ev hl" id="dest-7" data-cat="Infantil" data-free="1" data-kid="1"><div class="t">11h30<small>também 16h; e sáb, nos mesmos horários</small></div><div class="b">
+    <p class="k">Infantil <span class="free">grátis</span> <span class="kid">com criança</span> <span class="hlt">Destaque</span></p>
+    <h3>Big Bang: teatro de sombras sobre a criação do Universo</h3>
+    <p class="w">Petrobras Futuros, Rua Dois de Dezembro 63, Flamengo · sábado e domingo, 11h30 e 16h · grátis, retirada pelo Sympla · livre, a partir de 8 anos · 70 min</p>
+    <p class="s">Estreia com Pri Helena e Thiago Andrade, texto e direção de Tairone Vale: humor, projeções, origami e sombras para falar da origem do mundo e do que fazemos com ele. Até o dia 20.</p>
+    <a class="go" href="https://petrobrasfuturos.com.br/programacao/espetaculo-infantil-big-bang/" target="_blank" rel="noopener">Página do espetáculo ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Big+Bang:+teatro+de+sombras+sobre+a+cria%C3%A7%C3%A3o+do+Universo&amp;dates=20261206T113000/20261206T124000&amp;ctz=America/Sao_Paulo&amp;location=Petrobras+Futuros%2C+Rua+Dois+de+Dezembro+63%2C+Flamengo&amp;details=Big+Bang:+teatro+de+sombras+sobre+a+cria%C3%A7%C3%A3o+do+Universo%0APetrobras+Futuros%2C+Rua+Dois+de+Dezembro+63%2C+Flamengo+%C2%B7+s%C3%A1bado+e+domingo%2C+11h30+e+16h+%C2%B7+gr%C3%A1tis%2C+retirada+pelo+Sympla+%C2%B7+livre%2C+a+partir+de+8+anos+%C2%B7+70+min%0A%0AMais+informa%C3%A7%C3%B5es:+https://petrobrasfuturos.com.br/programacao/espetaculo-infantil-big-bang/%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Big%20Bang:%20teatro%20de%20sombras%20sobre%20a%20cria%C3%A7%C3%A3o%20do%20Universo%20%C2%B7%20Petrobras%20Futuros%2C%20Rua%20Dois%20de%20Dezembro%2063%2C%20Flamengo%20%C2%B7%2006/12%2C%2011h30%20%C2%B7%20https://petrobrasfuturos.com.br/programacao/espetaculo-infantil-big-bang/%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev hl" id="dest-8" data-cat="Música"><div class="t">16h<small>Casuarina às 20h</small></div><div class="b">
+    <p class="k">Música · Samba <span class="hlt">Destaque</span></p>
+    <h3>Casuarina 25 anos, com João Cavalcanti e Moyseis Marques</h3>
+    <p class="w">Quintal da Clementina, Rua do Senado 20, Centro · domingo, a partir das 16h; Casuarina às 20h · R$ 25 a R$ 35, conforme o lote</p>
+    <p class="s">O grupo abre a temporada de aniversário reunido com dois nomes da formação original. Antes, o Samba D'Boa esquenta a casa a partir das 17h.</p>
+    <a class="go" href="https://www.sympla.com.br/evento/casuarina-25-anos-joao-cavalcanti-e-moyseis-marques-no-quintal-da-clementina-06-12-domingo/3662766" target="_blank" rel="noopener">Ingressos ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Casuarina+25+anos%2C+com+Jo%C3%A3o+Cavalcanti+e+Moyseis+Marques&amp;dates=20261206T160000/20261206T230000&amp;ctz=America/Sao_Paulo&amp;location=Quintal+da+Clementina%2C+Rua+do+Senado+20%2C+Centro&amp;details=Casuarina+25+anos%2C+com+Jo%C3%A3o+Cavalcanti+e+Moyseis+Marques%0AQuintal+da+Clementina%2C+Rua+do+Senado+20%2C+Centro+%C2%B7+domingo%2C+a+partir+das+16h%3B+Casuarina+%C3%A0s+20h+%C2%B7+R%24+25+a+R%24+35%2C+conforme+o+lote%0A%0AMais+informa%C3%A7%C3%B5es:+https://www.sympla.com.br/evento/casuarina-25-anos-joao-cavalcanti-e-moyseis-marques-no-quintal-da-clementina-06-12-domingo/3662766%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Casuarina%2025%20anos%2C%20com%20Jo%C3%A3o%20Cavalcanti%20e%20Moyseis%20Marques%20%C2%B7%20Quintal%20da%20Clementina%2C%20Rua%20do%20Senado%2020%2C%20Centro%20%C2%B7%2006/12%2C%2016h%20%C2%B7%20https://www.sympla.com.br/evento/casuarina-25-anos-joao-cavalcanti-e-moyseis-marques-no-quintal-da-clementina-06-12-domingo/3662766%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev" data-cat="Infantil" data-free="1" data-kid="1"><div class="t">16h</div><div class="b">
+    <p class="k">Infantil · Contação <span class="free">grátis</span> <span class="kid">com criança</span></p>
+    <h3>Sob os Céus de Dezembro, no Museu do Pontal</h3>
+    <p class="w">Museu do Pontal, Av. Célia Ribeiro da Silva Mendes 3300, Barra da Tijuca · domingo, 16h · grátis</p>
+    <p class="s">Luciana Zule conta como culturas diferentes usaram os nascimentos para falar da relação entre a Terra e o Sol. Combina com o Big Bang da manhã, para quem tem fôlego de Barra a Flamengo.</p>
+    <a class="go" href="https://museudopontal.org.br/programacao/sob-os-ceus-de-dezembro-6-dezembro-16h/" target="_blank" rel="noopener">Página da atividade ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Sob+os+C%C3%A9us+de+Dezembro%2C+no+Museu+do+Pontal&amp;dates=20261206T160000/20261206T170000&amp;ctz=America/Sao_Paulo&amp;location=Museu+do+Pontal%2C+Av.+C%C3%A9lia+Ribeiro+da+Silva+Mendes+3300%2C+Barra+da+Tijuca&amp;details=Sob+os+C%C3%A9us+de+Dezembro%2C+no+Museu+do+Pontal%0AMuseu+do+Pontal%2C+Av.+C%C3%A9lia+Ribeiro+da+Silva+Mendes+3300%2C+Barra+da+Tijuca+%C2%B7+domingo%2C+16h+%C2%B7+gr%C3%A1tis%0A%0AMais+informa%C3%A7%C3%B5es:+https://museudopontal.org.br/programacao/sob-os-ceus-de-dezembro-6-dezembro-16h/%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Sob%20os%20C%C3%A9us%20de%20Dezembro%2C%20no%20Museu%20do%20Pontal%20%C2%B7%20Museu%20do%20Pontal%2C%20Av.%20C%C3%A9lia%20Ribeiro%20da%20Silva%20Mendes%203300%2C%20Barra%20da%20Tijuca%20%C2%B7%2006/12%2C%2016h%20%C2%B7%20https://museudopontal.org.br/programacao/sob-os-ceus-de-dezembro-6-dezembro-16h/%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev" data-cat="Cinema"><div class="t">18h<small>curtas às 16h10</small></div><div class="b">
+    <p class="k">Cinema · Clássico</p>
+    <h3>Centenário Jacques Rozier: Adeus Philippine</h3>
+    <p class="w">Cinemateca do MAM, Av. Infante Dom Henrique 85, Parque do Flamengo · domingo, 18h; às 16h10, os curtas Volta às aulas e Blue jeans · preço: confirme · 110 min</p>
+    <p class="s">O longa de 1962 do diretor da nouvelle vague que fez cem anos, em cópia digital com legendas. Os dois curtas dos anos 1950 abrem a tarde.</p>
+    <a class="go" href="https://mam.rio/cinemateca/agenda/este-mes/" target="_blank" rel="noopener">Agenda da Cinemateca ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Centen%C3%A1rio+Jacques+Rozier:+Adeus+Philippine&amp;dates=20261206T180000/20261206T200000&amp;ctz=America/Sao_Paulo&amp;location=Cinemateca+do+MAM%2C+Av.+Infante+Dom+Henrique+85%2C+Parque+do+Flamengo&amp;details=Centen%C3%A1rio+Jacques+Rozier:+Adeus+Philippine%0ACinemateca+do+MAM%2C+Av.+Infante+Dom+Henrique+85%2C+Parque+do+Flamengo+%C2%B7+domingo%2C+18h%3B+%C3%A0s+16h10%2C+os+curtas+Volta+%C3%A0s+aulas+e+Blue+jeans+%C2%B7+pre%C3%A7o:+confirme+%C2%B7+110+min%0A%0AMais+informa%C3%A7%C3%B5es:+https://mam.rio/cinemateca/agenda/este-mes/%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Centen%C3%A1rio%20Jacques%20Rozier:%20Adeus%20Philippine%20%C2%B7%20Cinemateca%20do%20MAM%2C%20Av.%20Infante%20Dom%20Henrique%2085%2C%20Parque%20do%20Flamengo%20%C2%B7%2006/12%2C%2018h%20%C2%B7%20https://mam.rio/cinemateca/agenda/este-mes/%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+</section>
+
+<section class="day-sec" id="d-cartaz"><h2>Em cartaz a semana toda<a class="up" href="#dias" aria-label="Voltar aos dias">↑ dias</a></h2>
+  <article class="ev" data-cat="Exposição" data-free="1" data-kid="1"><div class="t">Qua a seg<small>9h às 20h</small></div><div class="b">
+    <p class="k">Exposição <span class="free">grátis</span> <span class="kid">com criança</span></p>
+    <h3>Yokai Parade: seres sobrenaturais do Japão</h3>
+    <p class="w">CCBB Rio, 4º andar, Rua Primeiro de Março 66, Centro · quarta a segunda, 9h às 20h · grátis · livre · até 3/1</p>
+    <p class="s">Pergaminhos, pinturas, esculturas, cartas e animações, 84 obras ao todo, sobre os seres do folclore japonês. Curadoria da Fundação Japão. Bom para criança que já cansou de dinossauro.</p>
+    <a class="go" href="https://ccbb.com.br/rio-de-janeiro/programacao/yokai-parade-seres-sobrenaturais-do-japao/" target="_blank" rel="noopener">Página da exposição ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Yokai+Parade:+seres+sobrenaturais+do+Jap%C3%A3o&amp;dates=20261203T100000/20261203T120000&amp;ctz=America/Sao_Paulo&amp;location=CCBB+Rio%2C+Rua+Primeiro+de+Mar%C3%A7o+66%2C+Centro&amp;details=Yokai+Parade:+seres+sobrenaturais+do+Jap%C3%A3o%0ACCBB+Rio%2C+4%C2%BA+andar%2C+Rua+Primeiro+de+Mar%C3%A7o+66%2C+Centro+%C2%B7+quarta+a+segunda%2C+9h+%C3%A0s+20h+%C2%B7+gr%C3%A1tis+%C2%B7+livre+%C2%B7+at%C3%A9+3/1%0A%0AMais+informa%C3%A7%C3%B5es:+https://ccbb.com.br/rio-de-janeiro/programacao/yokai-parade-seres-sobrenaturais-do-japao/%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Yokai%20Parade:%20seres%20sobrenaturais%20do%20Jap%C3%A3o%20%C2%B7%20CCBB%20Rio%2C%20Rua%20Primeiro%20de%20Mar%C3%A7o%2066%2C%20Centro%20%C2%B7%20em%20cartaz%20%C2%B7%20https://ccbb.com.br/rio-de-janeiro/programacao/yokai-parade-seres-sobrenaturais-do-japao/%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev" data-cat="Exposição" data-free="1"><div class="t">Ter a dom<small>10h às 18h ou 20h</small></div><div class="b">
+    <p class="k">Exposição · Design <span class="free">grátis</span></p>
+    <h3>Hugo França e Max Lamb, na FGV Arte</h3>
+    <p class="w">FGV Arte, Praia de Botafogo 190, Botafogo · ter a sex, 10h às 20h; sáb e dom, 10h às 18h · grátis · até 21/2</p>
+    <p class="s">O escultor brasileiro e o designer britânico fazem móveis e esculturas de troncos caídos de pequi-vinagreiro, árvore ameaçada, e de canoas indígenas aposentadas, em Trancoso.</p>
+    <a class="go" href="https://arte.fgv.br/exposicao/hugo-franca-max-lamb" target="_blank" rel="noopener">Página da exposição ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Hugo+Fran%C3%A7a+e+Max+Lamb%2C+na+FGV+Arte&amp;dates=20261203T100000/20261203T180000&amp;ctz=America/Sao_Paulo&amp;location=FGV+Arte%2C+Praia+de+Botafogo+190%2C+Botafogo&amp;details=Hugo+Fran%C3%A7a+e+Max+Lamb%2C+na+FGV+Arte%0AFGV+Arte%2C+Praia+de+Botafogo+190%2C+Botafogo+%C2%B7+ter+a+sex%2C+10h+%C3%A0s+20h%3B+s%C3%A1b+e+dom%2C+10h+%C3%A0s+18h+%C2%B7+gr%C3%A1tis+%C2%B7+at%C3%A9+21/2%0A%0AMais+informa%C3%A7%C3%B5es:+https://arte.fgv.br/exposicao/hugo-franca-max-lamb%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Hugo%20Fran%C3%A7a%20e%20Max%20Lamb%2C%20na%20FGV%20Arte%20%C2%B7%20FGV%20Arte%2C%20Praia%20de%20Botafogo%20190%2C%20Botafogo%20%C2%B7%20em%20cartaz%20%C2%B7%20https://arte.fgv.br/exposicao/hugo-franca-max-lamb%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev" data-cat="Exposição" data-free="1"><div class="t">Qua a dom<small>11h às 20h</small></div><div class="b">
+    <p class="k">Exposição · Fotografia <span class="free">grátis</span></p>
+    <h3>Escrevendo com a Luz: Zumví Arquivo Afro Fotográfico</h3>
+    <p class="w">Petrobras Futuros, Rua Dois de Dezembro 63, Flamengo · quarta a domingo, 11h às 20h · grátis · até 20/12</p>
+    <p class="s">Parte de 35 anos do arquivo baiano fundado por Lázaro Roberto, que assina a curadoria com Luedji Luna: corpos, territórios e o cotidiano negro. Fica no mesmo prédio do Big Bang.</p>
+    <a class="go" href="https://petrobrasfuturos.com.br/programacao/exposicao-escrevendo-com-a-luz-zumvi/" target="_blank" rel="noopener">Página da exposição ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Escrevendo+com+a+Luz:+Zumv%C3%AD+Arquivo+Afro+Fotogr%C3%A1fico&amp;dates=20261203T110000/20261203T200000&amp;ctz=America/Sao_Paulo&amp;location=Petrobras+Futuros%2C+Rua+Dois+de+Dezembro+63%2C+Flamengo&amp;details=Escrevendo+com+a+Luz:+Zumv%C3%AD+Arquivo+Afro+Fotogr%C3%A1fico%0APetrobras+Futuros%2C+Rua+Dois+de+Dezembro+63%2C+Flamengo+%C2%B7+quarta+a+domingo%2C+11h+%C3%A0s+20h+%C2%B7+gr%C3%A1tis+%C2%B7+at%C3%A9+20/12%0A%0AMais+informa%C3%A7%C3%B5es:+https://petrobrasfuturos.com.br/programacao/exposicao-escrevendo-com-a-luz-zumvi/%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Escrevendo%20com%20a%20Luz:%20Zumv%C3%AD%20Arquivo%20Afro%20Fotogr%C3%A1fico%20%C2%B7%20Petrobras%20Futuros%2C%20Rua%20Dois%20de%20Dezembro%2063%2C%20Flamengo%20%C2%B7%20em%20cartaz%20%C2%B7%20https://petrobrasfuturos.com.br/programacao/exposicao-escrevendo-com-a-luz-zumvi/%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev" data-cat="Cinema" data-free="1"><div class="t">Qui a dom<small>grátis</small></div><div class="b">
+    <p class="k">Cinema · Mostra <span class="free">grátis</span></p>
+    <h3>Uma trajetória para o cinema feminino brasileiro</h3>
+    <p class="w">CCBB Rio, Rua Primeiro de Março 66, Centro · qui e sex, 17h; sáb e dom, 14h, 16h e 18h · grátis, retirada às 9h do dia · até 12/12</p>
+    <p class="s">A Cinemateca do MAM leva ao CCBB documentários de mulheres dos anos 1970 e 1980, de Helena Solberg, Norma Bengell e Tetê Moraes, entre outras. Domingo, 16h: Terra para Rose.</p>
+    <a class="go" href="https://mam.rio/cinemateca/cinemateca-no-ccbbrj/" target="_blank" rel="noopener">Programação da mostra ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Uma+trajet%C3%B3ria+para+o+cinema+feminino+brasileiro&amp;dates=20261203T170000/20261203T183000&amp;ctz=America/Sao_Paulo&amp;location=CCBB+Rio%2C+Rua+Primeiro+de+Mar%C3%A7o+66%2C+Centro&amp;details=Uma+trajet%C3%B3ria+para+o+cinema+feminino+brasileiro%0ACCBB+Rio%2C+Rua+Primeiro+de+Mar%C3%A7o+66%2C+Centro+%C2%B7+qui+e+sex%2C+17h%3B+s%C3%A1b+e+dom%2C+14h%2C+16h+e+18h+%C2%B7+gr%C3%A1tis%2C+retirada+%C3%A0s+9h+do+dia+%C2%B7+at%C3%A9+12/12%0A%0AMais+informa%C3%A7%C3%B5es:+https://mam.rio/cinemateca/cinemateca-no-ccbbrj/%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Uma%20trajet%C3%B3ria%20para%20o%20cinema%20feminino%20brasileiro%20%C2%B7%20CCBB%20Rio%2C%20Rua%20Primeiro%20de%20Mar%C3%A7o%2066%2C%20Centro%20%C2%B7%20em%20cartaz%20%C2%B7%20https://mam.rio/cinemateca/cinemateca-no-ccbbrj/%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev hl" id="dest-9" data-cat="Cinema"><div class="t">Qui a dom</div><div class="b">
+    <p class="k">Cinema · Documentário <span class="hlt">Destaque</span></p>
+    <h3>Para Vigo Me Voy!</h3>
+    <p class="w">Estação Claro Gávea (17h25) · Estação Claro Rio, Botafogo (17h05) · qui a dom · R$ 54 a R$ 80 · 12 anos · 97 min</p>
+    <p class="s">Lírio Ferreira e Karen Harley atravessam os filmes e a vida de Cacá Diegues, que filmou o Brasil desde 1961. Sessão única por dia: Cacá merecia mais horários.</p>
+    <a class="go" href="https://www.ingresso.com/filme/para-vigo-me-voy?city=rio-de-janeiro" target="_blank" rel="noopener">Sessões e ingressos ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Para+Vigo+Me+Voy%21&amp;dates=20261203T172500/20261203T190500&amp;ctz=America/Sao_Paulo&amp;location=Esta%C3%A7%C3%A3o+Claro+G%C3%A1vea%2C+Rua+Marqu%C3%AAs+de+S%C3%A3o+Vicente+52%2C+G%C3%A1vea&amp;details=Para+Vigo+Me+Voy%21%0AEsta%C3%A7%C3%A3o+Claro+G%C3%A1vea+%2817h25%29+%C2%B7+Esta%C3%A7%C3%A3o+Claro+Rio%2C+Botafogo+%2817h05%29+%C2%B7+qui+a+dom+%C2%B7+R%24+54+a+R%24+80+%C2%B7+12+anos+%C2%B7+97+min%0A%0AMais+informa%C3%A7%C3%B5es:+https://www.ingresso.com/filme/para-vigo-me-voy%3Fcity%3Drio-de-janeiro%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Para%20Vigo%20Me%20Voy%21%20%C2%B7%20Esta%C3%A7%C3%A3o%20Claro%20G%C3%A1vea%2C%20Rua%20Marqu%C3%AAs%20de%20S%C3%A3o%20Vicente%2052%2C%20G%C3%A1vea%20%C2%B7%20em%20cartaz%20%C2%B7%20https://www.ingresso.com/filme/para-vigo-me-voy%3Fcity%3Drio-de-janeiro%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev hl" id="dest-10" data-cat="Cinema" data-free="1"><div class="t">Sex a dom<small>grátis</small></div><div class="b">
+    <p class="k">Cinema · Mostra <span class="free">grátis</span> <span class="hlt">Destaque</span></p>
+    <h3>6ª Mostra de Cinema Árabe Feminino</h3>
+    <p class="w">CCBB Rio, Cinema I, Rua Primeiro de Março 66, Centro · de sexta a segunda 7/12 · grátis, retirada a partir das 9h do dia</p>
+    <p class="s">Sexta, 18h: Meu Pai e Gaddafi, da líbia Jihan, sobre o pai que partiu para o Cairo e não voltou. Sábado, 18h30: Do You Love Me, do Líbano, feito só com imagens de arquivo.</p>
+    <a class="go" href="https://ccbb.com.br/rio-de-janeiro/programacao/6a-mostra-de-cinema-arabe-feminino/" target="_blank" rel="noopener">Programação no CCBB ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=6%C2%AA+Mostra+de+Cinema+%C3%81rabe+Feminino&amp;dates=20261203T180000/20261203T193000&amp;ctz=America/Sao_Paulo&amp;location=CCBB+Rio%2C+Rua+Primeiro+de+Mar%C3%A7o+66%2C+Centro&amp;details=6%C2%AA+Mostra+de+Cinema+%C3%81rabe+Feminino%0ACCBB+Rio%2C+Cinema+I%2C+Rua+Primeiro+de+Mar%C3%A7o+66%2C+Centro+%C2%B7+de+sexta+a+segunda+7/12+%C2%B7+gr%C3%A1tis%2C+retirada+a+partir+das+9h+do+dia%0A%0AMais+informa%C3%A7%C3%B5es:+https://ccbb.com.br/rio-de-janeiro/programacao/6a-mostra-de-cinema-arabe-feminino/%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=6%C2%AA%20Mostra%20de%20Cinema%20%C3%81rabe%20Feminino%20%C2%B7%20CCBB%20Rio%2C%20Rua%20Primeiro%20de%20Mar%C3%A7o%2066%2C%20Centro%20%C2%B7%20em%20cartaz%20%C2%B7%20https://ccbb.com.br/rio-de-janeiro/programacao/6a-mostra-de-cinema-arabe-feminino/%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev hl" id="dest-11" data-cat="Cinema"><div class="t">Qui a dom<small>na quinta, horários variam</small></div><div class="b">
+    <p class="k">Cinema <span class="hlt">Destaque</span></p>
+    <h3>Minotauro</h3>
+    <p class="w">Estação Claro Gávea (15h50, 18h15, 21h) · Estação Claro Rio, Botafogo (13h40, 18h15, 21h) · Cinesystem Belas Artes Botafogo (13h10, 15h50, 18h30, 21h10) · qui a dom · R$ 54 a R$ 80 · 14 anos · 135 min</p>
+    <p class="s">Andrey Zvyagintsev acompanha Gleb, diretor de empresa cuja vida organizada desaba, sob pressão corporativa e num mundo instável, até chegar à violência.</p>
+    <a class="go" href="https://www.ingresso.com/filme/minotauro?city=rio-de-janeiro" target="_blank" rel="noopener">Sessões e ingressos ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Minotauro&amp;dates=20261203T181500/20261203T203000&amp;ctz=America/Sao_Paulo&amp;location=Esta%C3%A7%C3%A3o+Claro+G%C3%A1vea%2C+Rua+Marqu%C3%AAs+de+S%C3%A3o+Vicente+52%2C+G%C3%A1vea&amp;details=Minotauro%0AEsta%C3%A7%C3%A3o+Claro+G%C3%A1vea+%2815h50%2C+18h15%2C+21h%29+%C2%B7+Esta%C3%A7%C3%A3o+Claro+Rio%2C+Botafogo+%2813h40%2C+18h15%2C+21h%29+%C2%B7+Cinesystem+Belas+Artes+Botafogo+%2813h10%2C+15h50%2C+18h30%2C+21h10%29+%C2%B7+qui+a+dom+%C2%B7+R%24+54+a+R%24+80+%C2%B7+14+anos+%C2%B7+135+min%0A%0AMais+informa%C3%A7%C3%B5es:+https://www.ingresso.com/filme/minotauro%3Fcity%3Drio-de-janeiro%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Minotauro%20%C2%B7%20Esta%C3%A7%C3%A3o%20Claro%20G%C3%A1vea%2C%20Rua%20Marqu%C3%AAs%20de%20S%C3%A3o%20Vicente%2052%2C%20G%C3%A1vea%20%C2%B7%20em%20cartaz%20%C2%B7%20https://www.ingresso.com/filme/minotauro%3Fcity%3Drio-de-janeiro%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev hl" id="dest-12" data-cat="Cinema"><div class="t">Sex a dom</div><div class="b">
+    <p class="k">Cinema · Relançamento <span class="hlt">Destaque</span></p>
+    <h3>Os Demônios</h3>
+    <p class="w">Cine Odeon, Cinelândia (sex e sáb, 20h; dom, 19h30) · Estação Claro Rio, Botafogo (sex a dom, 20h50; sex, também 23h59) · R$ 23 a R$ 54 · 18 anos · 111 min</p>
+    <p class="s">Ken Russell, 1971: num convento da França de 1631, uma madre superiora atribui ao demônio o desejo pelo padre Grandier, e a Inquisição entra em cena. Com Oliver Reed e Vanessa Redgrave.</p>
+    <a class="go" href="https://www.ingresso.com/filme/os-demonios-relancamento?city=rio-de-janeiro" target="_blank" rel="noopener">Sessões e ingressos ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Os+Dem%C3%B4nios&amp;dates=20261203T200000/20261203T220000&amp;ctz=America/Sao_Paulo&amp;location=Cine+Odeon%2C+Pra%C3%A7a+Floriano+7%2C+Cinel%C3%A2ndia&amp;details=Os+Dem%C3%B4nios%0ACine+Odeon%2C+Cinel%C3%A2ndia+%28sex+e+s%C3%A1b%2C+20h%3B+dom%2C+19h30%29+%C2%B7+Esta%C3%A7%C3%A3o+Claro+Rio%2C+Botafogo+%28sex+a+dom%2C+20h50%3B+sex%2C+tamb%C3%A9m+23h59%29+%C2%B7+R%24+23+a+R%24+54+%C2%B7+18+anos+%C2%B7+111+min%0A%0AMais+informa%C3%A7%C3%B5es:+https://www.ingresso.com/filme/os-demonios-relancamento%3Fcity%3Drio-de-janeiro%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Os%20Dem%C3%B4nios%20%C2%B7%20Cine%20Odeon%2C%20Pra%C3%A7a%20Floriano%207%2C%20Cinel%C3%A2ndia%20%C2%B7%20em%20cartaz%20%C2%B7%20https://www.ingresso.com/filme/os-demonios-relancamento%3Fcity%3Drio-de-janeiro%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+</section>
+
+<p class="empty" id="empty">Nenhum evento com esse filtro nesta semana.</p>
+
+<section class="src">
+  <h2>Para conferir</h2>
+  <p>Preço não confirmado: Leo Gandelman, Saulo Ligo e André Bertini, Berlin Kabarett, Jazz Proibidão, a abertura de Você já escutou a Terra?, Ar Livre no Parque Lage, o Super Sábado do MAM e as sessões da Cinemateca do MAM. A classificação do show de Zé Ibarra não aparece na página do Circo. Confirme antes de ir.</p>
+  <p>Big Bang é de graça, com retirada no Sympla, mas a entrada é por ordem de chegada e a sala tem 63 lugares: o ingresso não garante assento. A estreia de Fernando Brant e tudo que a gente sonhou, no CCBB, foi adiada para sábado.</p>
+</section>
+
+</main>
+</div>
+<footer>
+  <div class="wrap"><b>MigShow</b> é um guia pessoal de programação cultural do Rio, montado toda quinta-feira. Confira horários e preços com cada casa antes de sair. E lembre: ficar em casa segue em cartaz o ano inteiro, com entrada franca e estacionamento garantido.<p style="margin:10px 0 0"><a class="go" href="../edicoes.html">Edições anteriores</a></p></div>
+</footer>
+
+<script>
+(function(){
+  var evs=[].slice.call(document.querySelectorAll('.ev'));
+  var days=[].slice.call(document.querySelectorAll('.day-sec'));
+  var chips=document.getElementById('chips');
+  var empty=document.getElementById('empty');
+  if(!chips)return;
+  var cats=[];
+  evs.forEach(function(e){var c=e.getAttribute('data-cat');if(c&&cats.indexOf(c)<0)cats.push(c)});
+  var opts=[{l:'Tudo',f:function(){return true}},
+             {l:'Destaques',f:function(e){return e.classList.contains('hl')}}]
+    .concat(cats.map(function(c){return {l:c,f:function(e){return e.getAttribute('data-cat')===c}}}))
+    .concat([{l:'Grátis',f:function(e){return e.getAttribute('data-free')==='1'}},
+             {l:'Com criança',f:function(e){return e.getAttribute('data-kid')==='1'}}]);
+  var btns=opts.map(function(o,i){
+    var b=document.createElement('button');b.type='button';b.className='chip';b.textContent=o.l;
+    b.setAttribute('aria-pressed',i===0?'true':'false');
+    b.addEventListener('click',function(){apply(i)});
+    chips.appendChild(b);return b;
+  });
+  function apply(i){
+    btns.forEach(function(b,j){b.setAttribute('aria-pressed',j===i?'true':'false')});
+    var shown=0;
+    evs.forEach(function(e){var ok=opts[i].f(e);e.hidden=!ok;if(ok)shown++});
+    days.forEach(function(d){d.hidden=!d.querySelector('.ev:not([hidden])')});
+    empty.style.display=shown?'none':'block';
+  }
+})();
+</script>
+<script>
+(function(){
+  if('serviceWorker' in navigator){navigator.serviceWorker.register('../sw.js').catch(function(){});}
+  var box=document.getElementById('inst');if(!box)return;
+  var standalone=window.matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+  if(standalone){box.hidden=true;return;}
+  var ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+  var txt=document.getElementById('inst-txt');var btn=document.getElementById('inst-btn');var ev=null;
+  window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();ev=e;btn.hidden=false;});
+  btn.addEventListener('click',function(){if(!ev)return;ev.prompt();ev.userChoice.then(function(){btn.hidden=true;ev=null;});});
+})();
+</script>
+</body>
+</html>

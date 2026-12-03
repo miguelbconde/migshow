@@ -1,0 +1,653 @@
+{
+  "numero": 4,
+  "inicio": "2026-12-03",
+  "fim": "2026-12-06",
+  "semana": "Agenda de 3 a 6 de dezembro de 2026",
+  "abertura": "Dezembro está entre nós: o amigo-oculto da firma já tem grupo no zap, sorteio e um teto de cinquenta reais que ninguém vai respeitar. Antes de confirmar sua presença em mais uma confraternização de fim de ano, cheque a agenda. Hoje, Clayton Nascimento faz sozinho, por três horas e meia, Macacos, peça sobre o racismo e o apagamento da memória negra, e, na Casa do Choro, Saulo Ligo e André Bertini cantam o Brasil profundo em Abênça. Na sexta, Zé Ibarra leva ao Circo Voador o show do disco Afim, e a Casa Brasil abre uma exposição com curadoria de Ailton Krenak. Sábado e domingo pedem verde: mais de 70 artistas ocupam os jardins do Parque Lage, com feira de impressos grátis, e as crianças ganham teatro de sombras no Flamengo e contação de histórias no Pontal. Domingo, o Casuarina comemora 25 anos no Quintal da Clementina, no Centro.",
+  "frase": {
+    "texto": "\"O presente é até cinquenta reais, gente.\"",
+    "autor": "Cecília Meireles"
+  },
+  "leitores": [],
+  "para_conferir": [
+    "Preço não confirmado: Leo Gandelman, Saulo Ligo e André Bertini, Berlin Kabarett, Jazz Proibidão, a abertura de Você já escutou a Terra?, Ar Livre no Parque Lage, o Super Sábado do MAM e as sessões da Cinemateca do MAM. A classificação do show de Zé Ibarra não aparece na página do Circo. Confirme antes de ir.",
+    "Big Bang é de graça, com retirada no Sympla, mas a entrada é por ordem de chegada e a sala tem 63 lugares: o ingresso não garante assento. A estreia de Fernando Brant e tudo que a gente sonhou, no CCBB, foi adiada para sábado."
+  ],
+  "notas_dia": {
+    "2026-12-03": "hoje"
+  },
+  "eventos": [
+    {
+      "dia": "2026-12-03",
+      "categoria": "Teatro",
+      "hora": "19h",
+      "hora_nota": "",
+      "retranca": "Teatro",
+      "gratis": false,
+      "crianca": false,
+      "destaque": true,
+      "titulo": "Macacos, com Clayton Nascimento",
+      "onde": "Teatro Riachuelo Rio, Rua do Passeio 38, Centro · hoje, 19h · R$ 50 a R$ 180 · 14 anos · 3h30",
+      "texto": "Clayton Nascimento escreve, dirige e atua sozinho, pela Cia do Sal, numa peça sobre como o racismo se estruturou no país e apagou memórias e ancestralidades negras. Apresentação única no Rio nesta semana.",
+      "inicio": "19:00",
+      "fim": "22:30",
+      "local": "Teatro Riachuelo Rio, Rua do Passeio 38, Centro",
+      "fonte": {
+        "url": "https://www.ingresso.com/espetaculos/macacos2026macacos"
+      },
+      "link_rotulo": "Ingressos",
+      "local_destaque": "Teatro Riachuelo, Centro"
+    },
+    {
+      "dia": "2026-12-03",
+      "categoria": "Música",
+      "hora": "20h30",
+      "hora_nota": "",
+      "retranca": "Música · Instrumental",
+      "gratis": false,
+      "crianca": false,
+      "destaque": false,
+      "titulo": "Leo Gandelman lança Cosmos",
+      "onde": "Teatro Axia Casa Grande, Av. Afrânio de Melo Franco 290, Leblon · hoje, 20h30 · preço: confirme · 14 anos",
+      "texto": "Primeiro disco de inéditas do saxofonista desde Vip Vop, de 2012, com Eduardo Farias, André Vasconcellos e Vitor Vieira no palco. Instrumental contemplativo: o cosmos cabe no Leblon.",
+      "inicio": "20:30",
+      "fim": "22:00",
+      "local": "Teatro Axia Casa Grande, Av. Afrânio de Melo Franco 290, Leblon",
+      "fonte": {
+        "url": "https://www.teatroaxiacasagrande.com.br/programacao/detalhes/leo-gandelman-cosmos/"
+      },
+      "link_rotulo": "Página do show"
+    },
+    {
+      "dia": "2026-12-03",
+      "categoria": "Música",
+      "hora": "19h",
+      "hora_nota": "",
+      "retranca": "Música · Choro e canção",
+      "gratis": false,
+      "crianca": false,
+      "destaque": true,
+      "titulo": "Saulo Ligo e André Bertini: Abênça",
+      "onde": "Casa do Choro, Rua da Carioca 38, Centro · hoje, 19h · preço: confirme",
+      "texto": "Canções autorais sobre o Brasil profundo, do disco Abênça, com samba, choro e matrizes caboclas. Saulo Ligo é professor da Escola Portátil, então a casa é dele.",
+      "inicio": "19:00",
+      "fim": "20:00",
+      "local": "Casa do Choro, Rua da Carioca 38, Centro",
+      "fonte": {
+        "url": "https://www.sympla.com.br/evento/saulo-ligo-e-andre-bertini-abenca-casa-do-choro/3633697"
+      },
+      "link_rotulo": "Ingressos",
+      "local_destaque": "Casa do Choro, Centro"
+    },
+    {
+      "dia": "2026-12-03",
+      "categoria": "Música",
+      "hora": "19h",
+      "hora_nota": "",
+      "retranca": "Música · Jazz",
+      "gratis": false,
+      "crianca": false,
+      "destaque": false,
+      "titulo": "Laura Valle canta Cole Porter",
+      "onde": "Sala Cecília Meireles, Largo da Lapa 47, Lapa · hoje, 19h · R$ 40",
+      "texto": "Série Sala Jazz, com os standards de Cole Porter. Anything goes, inclusive numa quinta-feira.",
+      "inicio": "19:00",
+      "fim": "20:30",
+      "local": "Sala Cecília Meireles, Largo da Lapa 47, Lapa",
+      "fonte": {
+        "url": "https://www.concerto.com.br/roteiros/2026-12-03"
+      },
+      "link_rotulo": "Página do concerto"
+    },
+    {
+      "dia": "2026-12-03",
+      "categoria": "Cinema",
+      "hora": "17h30",
+      "hora_nota": "",
+      "retranca": "Cinema · Sessão especial",
+      "gratis": true,
+      "crianca": false,
+      "destaque": false,
+      "titulo": "Dia do Cinema Polonês: O Interrogatório",
+      "onde": "CCBB Rio, Rua Primeiro de Março 66, Centro · hoje, 17h30 · grátis · 18 anos · 118 min",
+      "texto": "Sessão única do drama de Ryszard Bugajski, de 1982, com legendas em português e curadoria do consulado da Polônia.",
+      "inicio": "17:30",
+      "fim": "19:30",
+      "local": "CCBB Rio, Rua Primeiro de Março 66, Centro",
+      "fonte": {
+        "url": "https://ccbb.com.br/rio-de-janeiro/programacao/dia-do-cinema-polones/"
+      },
+      "link_rotulo": "Página do CCBB"
+    },
+    {
+      "dia": "2026-12-04",
+      "categoria": "Música",
+      "hora": "22h30",
+      "hora_nota": "portões às 20h",
+      "retranca": "Música · MPB",
+      "gratis": false,
+      "crianca": false,
+      "destaque": true,
+      "titulo": "Zé Ibarra: Afim",
+      "onde": "Circo Voador, Rua dos Arcos s/n, Lapa · sexta, portões às 20h, show às 22h30 (abertura de Ítallo França às 21h) · lote atual R$ 90 (meia ou solidário) e R$ 180",
+      "texto": "Segundo disco solo, entre MPB, rock progressivo, jazz e pop, com participações de Dora Morelenbaum, Maria Beraldo, Tom Veloso, Dada Joãozinho e Ítallo França. Dois lotes já esgotaram.",
+      "inicio": "22:30",
+      "fim": "00:00",
+      "local": "Circo Voador, Rua dos Arcos s/n, Lapa",
+      "fonte": {
+        "url": "https://www.circovoador.com.br/evento/2026-12-04-ze-ibarra"
+      },
+      "link_rotulo": "Página do Circo",
+      "local_destaque": "Circo Voador, Lapa"
+    },
+    {
+      "dia": "2026-12-04",
+      "categoria": "Exposição",
+      "hora": "17h",
+      "hora_nota": "abertura, até 21h",
+      "retranca": "Exposição · Abertura",
+      "gratis": false,
+      "crianca": false,
+      "destaque": true,
+      "titulo": "Você já escutou a Terra?",
+      "onde": "Casa Brasil, Rua Visconde de Itaboraí 78, Centro · sexta, das 17h às 21h · preço: confirme (ingresso pelo Sympla)",
+      "texto": "Exposição do Museu da Pessoa com curadoria de Ailton Krenak e Karen Worcman: saberes tradicionais e histórias de vida em comunidade para pensar a emergência climática.",
+      "inicio": "17:00",
+      "fim": "21:00",
+      "local": "Casa Brasil, Rua Visconde de Itaboraí 78, Centro",
+      "fonte": {
+        "url": "https://www.sympla.com.br/evento/abertura-da-exposicao-voce-ja-escutou-a-terra-com-curadoria-de-ailton-krenak-e-karen-worcman/3665478"
+      },
+      "link_rotulo": "Página da abertura",
+      "local_destaque": "Casa Brasil, Centro"
+    },
+    {
+      "dia": "2026-12-04",
+      "categoria": "Cinema",
+      "hora": "19h",
+      "hora_nota": "",
+      "retranca": "Cinema · Documentário",
+      "gratis": false,
+      "crianca": false,
+      "destaque": false,
+      "titulo": "Flora & Airto: o som revolucionário",
+      "onde": "Cinemateca do MAM, Av. Infante Dom Henrique 85, Parque do Flamengo · sexta, 19h · preço: confirme · 10 anos · 86 min",
+      "texto": "O documentário de Jom Tob Azulay sobre Flora Purim e Airto Moreira, de 2016, fecha o Encontro ABC Rio 26.",
+      "inicio": "19:00",
+      "fim": "20:30",
+      "local": "Cinemateca do MAM, Av. Infante Dom Henrique 85, Parque do Flamengo",
+      "fonte": {
+        "url": "https://mam.rio/cinemateca/agenda/este-mes/"
+      },
+      "link_rotulo": "Agenda da Cinemateca"
+    },
+    {
+      "dia": "2026-12-04",
+      "categoria": "Teatro",
+      "hora": "20h",
+      "hora_nota": "também sáb e dom, 20h",
+      "retranca": "Teatro · Cabaré",
+      "gratis": false,
+      "crianca": false,
+      "destaque": false,
+      "titulo": "Berlin Kabarett, da Companhia Ensaio Aberto",
+      "onde": "Armazém da Utopia, Cais do Porto, Gamboa · sexta a domingo, 20h (bar com música ao vivo a partir das 19h15) · preço: confirme",
+      "texto": "Textos de Brecht e canções de Kurt Weill, com dramaturgia e direção de Luiz Fernando Lobo, no cabaré que abre o repertório dos 35 anos da companhia e o Ano Brecht +70.",
+      "inicio": "20:00",
+      "fim": "21:30",
+      "local": "Armazém da Utopia, Cais do Porto, Gamboa",
+      "fonte": {
+        "url": "https://www.sympla.com.br/evento/berlin-kabarett-da-companhia-ensaio-aberto-domingo-06-de-dezembro/3642426"
+      },
+      "link_rotulo": "Ingressos"
+    },
+    {
+      "dia": "2026-12-05",
+      "categoria": "Exposição",
+      "hora": "10h",
+      "hora_nota": "abertura; até 14/2",
+      "retranca": "Exposição · Ao ar livre",
+      "gratis": false,
+      "crianca": false,
+      "destaque": true,
+      "titulo": "Ar Livre: Artes Visuais, no Parque Lage",
+      "onde": "EAV Parque Lage, Rua Jardim Botânico 414, Jardim Botânico · abre sábado, 10h, com performances no sábado e no domingo · entrada: confirme",
+      "texto": "Mais de 70 artistas, de Ernesto Neto e Laura Lima a Lia do Rio e Cesar Oiticica, espalham obras pelo parque, em diálogo com a arquitetura e a Floresta da Tijuca. Idealização de Xico Chaves.",
+      "inicio": "10:00",
+      "fim": "17:00",
+      "local": "EAV Parque Lage, Rua Jardim Botânico 414, Jardim Botânico",
+      "fonte": {
+        "url": "https://eavparquelage.rj.gov.br/acontece/ar-livre-artes-visuais"
+      },
+      "link_rotulo": "Página da exposição",
+      "local_destaque": "Parque Lage"
+    },
+    {
+      "dia": "2026-12-05",
+      "categoria": "Rua",
+      "hora": "10h",
+      "hora_nota": "também dom, 10h às 17h",
+      "retranca": "Rua · Feira",
+      "gratis": true,
+      "crianca": false,
+      "destaque": false,
+      "titulo": "Feira de Impressos e Feira Crespa",
+      "onde": "EAV Parque Lage, Rua Jardim Botânico 414, Jardim Botânico · sábado e domingo, 10h às 17h · grátis",
+      "texto": "Zines, gravuras, fotografias e cartazes de alunos da EAV e convidados, mais comida afro-brasileira de empreendedores negros. Presente de amigo-oculto abaixo do teto.",
+      "inicio": "10:00",
+      "fim": "17:00",
+      "local": "EAV Parque Lage, Rua Jardim Botânico 414, Jardim Botânico",
+      "fonte": {
+        "url": "https://eavparquelage.rj.gov.br/acontece/feira-de-impressos-feira-crespa-2"
+      },
+      "link_rotulo": "Página da feira"
+    },
+    {
+      "dia": "2026-12-05",
+      "categoria": "Música",
+      "hora": "20h",
+      "hora_nota": "abertura dos portões",
+      "retranca": "Música",
+      "gratis": false,
+      "crianca": false,
+      "destaque": true,
+      "titulo": "Kiko Dinucci e Marcelo Cabral",
+      "onde": "Circo Voador, Rua dos Arcos s/n, Lapa · sábado, portões às 20h · R$ 80 a R$ 100 (meia ou solidário) e R$ 160 a R$ 200, conforme o lote",
+      "texto": "Dois shows inteiros na mesma noite: Kiko Dinucci apresenta Medusa e Marcelo Cabral, Ramal. Abertura de LCUAS e DJ Pedro Montenegro.",
+      "inicio": "20:00",
+      "fim": "00:00",
+      "local": "Circo Voador, Rua dos Arcos s/n, Lapa",
+      "fonte": {
+        "url": "https://www.circovoador.com.br/evento/2026-12-05-kiko-dinucci-marcelo-cabral"
+      },
+      "link_rotulo": "Página do Circo",
+      "local_destaque": "Circo Voador, Lapa"
+    },
+    {
+      "dia": "2026-12-05",
+      "categoria": "Infantil",
+      "hora": "16h",
+      "hora_nota": "",
+      "retranca": "Infantil · Oficina",
+      "gratis": true,
+      "crianca": true,
+      "destaque": false,
+      "titulo": "Xilogravura na ecobag, no Museu do Pontal",
+      "onde": "Museu do Pontal, Av. Célia Ribeiro da Silva Mendes 3300, Barra da Tijuca · sábado, 16h · grátis",
+      "texto": "O artista D'julia Gangary ajuda crianças e famílias a estampar sacolas de pano com imagens das folias de reis, das pastorinhas e do reisado. Abre a programação de Natal do museu.",
+      "inicio": "16:00",
+      "fim": "17:30",
+      "local": "Museu do Pontal, Av. Célia Ribeiro da Silva Mendes 3300, Barra da Tijuca",
+      "fonte": {
+        "url": "https://museudopontal.org.br/programacao/xilogravura-ecobag-5-dezembro-16h/"
+      },
+      "link_rotulo": "Página da oficina"
+    },
+    {
+      "dia": "2026-12-05",
+      "categoria": "Rua",
+      "hora": "12h",
+      "hora_nota": "até 19h",
+      "retranca": "Rua · Música",
+      "gratis": false,
+      "crianca": false,
+      "destaque": false,
+      "titulo": "Super Sábado do MAM",
+      "onde": "MAM Rio, Av. Infante Dom Henrique 85, Parque do Flamengo · todo sábado; neste, das 12h às 19h · preço: confirme",
+      "texto": "Neste, com a performance A educação pela pedra, de Anna Bella Geiger (14h30, lotação limitada), Digitaldubs com Dada Yute (16h às 19h) e feira nos jardins.",
+      "inicio": "12:00",
+      "fim": "19:00",
+      "local": "MAM Rio, Av. Infante Dom Henrique 85, Parque do Flamengo",
+      "fonte": {
+        "url": "https://mam.rio/programacao/super-sabados-no-mam-petrobras"
+      },
+      "link_rotulo": "Página do MAM"
+    },
+    {
+      "dia": "2026-12-05",
+      "categoria": "Rua",
+      "hora": "18h",
+      "hora_nota": "até 4h",
+      "retranca": "Rua · Jazz",
+      "gratis": false,
+      "crianca": false,
+      "destaque": false,
+      "titulo": "Jazz Proibidão no CCBB",
+      "onde": "Área externa do CCBB Rio, Rua Primeiro de Março 66, Centro · sábado, das 18h às 4h · preço: confirme (lote extra às 9h do dia) · 16 anos",
+      "texto": "O jazz misturado ao funk, com Josiel Konrad, Bonde das Maravilhas, AfroJazz e AfroFunk Rio, mais Carol Dall Farra e Leo Gandelman de convidados. Para quem achou o lançamento de quinta comportado demais.",
+      "inicio": "18:00",
+      "fim": "23:59",
+      "local": "CCBB Rio, Rua Primeiro de Março 66, Centro",
+      "fonte": {
+        "url": "https://ccbb.com.br/rio-de-janeiro/programacao/jazz-proibidao-no-ccbb/"
+      },
+      "link_rotulo": "Página do CCBB"
+    },
+    {
+      "dia": "2026-12-05",
+      "categoria": "Rua",
+      "hora": "17h30",
+      "hora_nota": "",
+      "retranca": "Rua · Samba",
+      "gratis": false,
+      "crianca": false,
+      "destaque": false,
+      "titulo": "Samba da Sil no Chapéu Mangueira",
+      "onde": "Quadra do Chapéu Mangueira, Leme · sábado, a partir das 17h30 · R$ 15 a R$ 20",
+      "texto": "A roda da cantora e percussionista Silvia Duffrayer, que nasceu no Mirante da Babilônia, abre a temporada de verão em casa nova.",
+      "inicio": "17:30",
+      "fim": "23:00",
+      "local": "Quadra do Chapéu Mangueira, Leme",
+      "fonte": {
+        "url": "https://www.sympla.com.br/evento/samba-da-sil-temporada-de-verao-edicao-dezembro/3668128"
+      },
+      "link_rotulo": "Ingressos"
+    },
+    {
+      "dia": "2026-12-05",
+      "categoria": "Debate",
+      "hora": "16h",
+      "hora_nota": "",
+      "retranca": "Debate · Moda e comportamento",
+      "gratis": true,
+      "crianca": false,
+      "destaque": false,
+      "titulo": "Babado Forte, com Erika Palomino",
+      "onde": "Casa Museu Eva Klabin, Av. Epitácio Pessoa 2480, Lagoa · sábado, 16h · grátis",
+      "texto": "A jornalista conta 35 anos de pesquisa sobre moda, música e cultura jovem no Brasil, de 1989 até hoje. Dá para descobrir em que década você parou.",
+      "inicio": "16:00",
+      "fim": "17:30",
+      "local": "Casa Museu Eva Klabin, Av. Epitácio Pessoa 2480, Lagoa",
+      "fonte": {
+        "url": "https://www.evaklabin.org.br/programacao/oficina/erika-palomino"
+      },
+      "link_rotulo": "Página da palestra"
+    },
+    {
+      "dia": "2026-12-05",
+      "categoria": "Cinema",
+      "hora": "17h30",
+      "hora_nota": "",
+      "retranca": "Cinema · Documentário",
+      "gratis": false,
+      "crianca": false,
+      "destaque": false,
+      "titulo": "Anistia 79, com conversa com Anita Leandro",
+      "onde": "Cinemateca do MAM, Av. Infante Dom Henrique 85, Parque do Flamengo · sábado, 17h30 · preço: confirme · 12 anos · 104 min",
+      "texto": "Documentário de 2026 da diretora, que conversa com o público depois da sessão.",
+      "inicio": "17:30",
+      "fim": "20:00",
+      "local": "Cinemateca do MAM, Av. Infante Dom Henrique 85, Parque do Flamengo",
+      "fonte": {
+        "url": "https://mam.rio/cinemateca/agenda/este-mes/"
+      },
+      "link_rotulo": "Agenda da Cinemateca"
+    },
+    {
+      "dia": "2026-12-05",
+      "categoria": "Teatro",
+      "hora": "18h",
+      "hora_nota": "também dom, 18h, e seg, 19h",
+      "retranca": "Teatro · Musical",
+      "gratis": false,
+      "crianca": false,
+      "destaque": false,
+      "titulo": "Fernando Brant e tudo que a gente sonhou",
+      "onde": "CCBB Rio, Teatro I, Rua Primeiro de Março 66, Centro · estreia sábado, 18h · R$ 30 (meia R$ 15) · 12 anos",
+      "texto": "O grupo mineiro Ponto de Partida canta a obra do letrista do Clube da Esquina, com direção e dramaturgia de Regina Bertola e músicos ao vivo.",
+      "inicio": "18:00",
+      "fim": "19:30",
+      "local": "CCBB Rio, Rua Primeiro de Março 66, Centro",
+      "fonte": {
+        "url": "https://ccbb.com.br/rio-de-janeiro/programacao/duas-vezes-ponto-de-partida-fernando-brant-e-tudo-que-a-gente-sonhou/"
+      },
+      "link_rotulo": "Página do CCBB"
+    },
+    {
+      "dia": "2026-12-06",
+      "categoria": "Música",
+      "hora": "16h",
+      "hora_nota": "Casuarina às 20h",
+      "retranca": "Música · Samba",
+      "gratis": false,
+      "crianca": false,
+      "destaque": true,
+      "titulo": "Casuarina 25 anos, com João Cavalcanti e Moyseis Marques",
+      "onde": "Quintal da Clementina, Rua do Senado 20, Centro · domingo, a partir das 16h; Casuarina às 20h · R$ 25 a R$ 35, conforme o lote",
+      "texto": "O grupo abre a temporada de aniversário reunido com dois nomes da formação original. Antes, o Samba D'Boa esquenta a casa a partir das 17h.",
+      "inicio": "16:00",
+      "fim": "23:00",
+      "local": "Quintal da Clementina, Rua do Senado 20, Centro",
+      "fonte": {
+        "url": "https://www.sympla.com.br/evento/casuarina-25-anos-joao-cavalcanti-e-moyseis-marques-no-quintal-da-clementina-06-12-domingo/3662766"
+      },
+      "link_rotulo": "Ingressos",
+      "local_destaque": "Quintal da Clementina, Centro"
+    },
+    {
+      "dia": "2026-12-06",
+      "categoria": "Infantil",
+      "hora": "11h30",
+      "hora_nota": "também 16h; e sáb, nos mesmos horários",
+      "retranca": "Infantil",
+      "gratis": true,
+      "crianca": true,
+      "destaque": true,
+      "titulo": "Big Bang: teatro de sombras sobre a criação do Universo",
+      "onde": "Petrobras Futuros, Rua Dois de Dezembro 63, Flamengo · sábado e domingo, 11h30 e 16h · grátis, retirada pelo Sympla · livre, a partir de 8 anos · 70 min",
+      "texto": "Estreia com Pri Helena e Thiago Andrade, texto e direção de Tairone Vale: humor, projeções, origami e sombras para falar da origem do mundo e do que fazemos com ele. Até o dia 20.",
+      "inicio": "11:30",
+      "fim": "12:40",
+      "local": "Petrobras Futuros, Rua Dois de Dezembro 63, Flamengo",
+      "fonte": {
+        "url": "https://petrobrasfuturos.com.br/programacao/espetaculo-infantil-big-bang/"
+      },
+      "link_rotulo": "Página do espetáculo",
+      "local_destaque": "Petrobras Futuros, Flamengo"
+    },
+    {
+      "dia": "2026-12-06",
+      "categoria": "Infantil",
+      "hora": "16h",
+      "hora_nota": "",
+      "retranca": "Infantil · Contação",
+      "gratis": true,
+      "crianca": true,
+      "destaque": false,
+      "titulo": "Sob os Céus de Dezembro, no Museu do Pontal",
+      "onde": "Museu do Pontal, Av. Célia Ribeiro da Silva Mendes 3300, Barra da Tijuca · domingo, 16h · grátis",
+      "texto": "Luciana Zule conta como culturas diferentes usaram os nascimentos para falar da relação entre a Terra e o Sol. Combina com o Big Bang da manhã, para quem tem fôlego de Barra a Flamengo.",
+      "inicio": "16:00",
+      "fim": "17:00",
+      "local": "Museu do Pontal, Av. Célia Ribeiro da Silva Mendes 3300, Barra da Tijuca",
+      "fonte": {
+        "url": "https://museudopontal.org.br/programacao/sob-os-ceus-de-dezembro-6-dezembro-16h/"
+      },
+      "link_rotulo": "Página da atividade"
+    },
+    {
+      "dia": "2026-12-06",
+      "categoria": "Cinema",
+      "hora": "18h",
+      "hora_nota": "curtas às 16h10",
+      "retranca": "Cinema · Clássico",
+      "gratis": false,
+      "crianca": false,
+      "destaque": false,
+      "titulo": "Centenário Jacques Rozier: Adeus Philippine",
+      "onde": "Cinemateca do MAM, Av. Infante Dom Henrique 85, Parque do Flamengo · domingo, 18h; às 16h10, os curtas Volta às aulas e Blue jeans · preço: confirme · 110 min",
+      "texto": "O longa de 1962 do diretor da nouvelle vague que fez cem anos, em cópia digital com legendas. Os dois curtas dos anos 1950 abrem a tarde.",
+      "inicio": "18:00",
+      "fim": "20:00",
+      "local": "Cinemateca do MAM, Av. Infante Dom Henrique 85, Parque do Flamengo",
+      "fonte": {
+        "url": "https://mam.rio/cinemateca/agenda/este-mes/"
+      },
+      "link_rotulo": "Agenda da Cinemateca"
+    },
+    {
+      "dia": null,
+      "categoria": "Cinema",
+      "hora": "Qui a dom",
+      "hora_nota": "na quinta, horários variam",
+      "retranca": "Cinema",
+      "gratis": false,
+      "crianca": false,
+      "destaque": true,
+      "titulo": "Minotauro",
+      "onde": "Estação Claro Gávea (15h50, 18h15, 21h) · Estação Claro Rio, Botafogo (13h40, 18h15, 21h) · Cinesystem Belas Artes Botafogo (13h10, 15h50, 18h30, 21h10) · qui a dom · R$ 54 a R$ 80 · 14 anos · 135 min",
+      "texto": "Andrey Zvyagintsev acompanha Gleb, diretor de empresa cuja vida organizada desaba, sob pressão corporativa e num mundo instável, até chegar à violência.",
+      "inicio": "18:15",
+      "fim": "20:30",
+      "local": "Estação Claro Gávea, Rua Marquês de São Vicente 52, Gávea",
+      "fonte": {
+        "url": "https://www.ingresso.com/filme/minotauro?city=rio-de-janeiro"
+      },
+      "link_rotulo": "Sessões e ingressos",
+      "local_destaque": "Estação Gávea e Rio, Belas Artes"
+    },
+    {
+      "dia": null,
+      "categoria": "Cinema",
+      "hora": "Qui a dom",
+      "hora_nota": "",
+      "retranca": "Cinema · Documentário",
+      "gratis": false,
+      "crianca": false,
+      "destaque": true,
+      "titulo": "Para Vigo Me Voy!",
+      "onde": "Estação Claro Gávea (17h25) · Estação Claro Rio, Botafogo (17h05) · qui a dom · R$ 54 a R$ 80 · 12 anos · 97 min",
+      "texto": "Lírio Ferreira e Karen Harley atravessam os filmes e a vida de Cacá Diegues, que filmou o Brasil desde 1961. Sessão única por dia: Cacá merecia mais horários.",
+      "inicio": "17:25",
+      "fim": "19:05",
+      "local": "Estação Claro Gávea, Rua Marquês de São Vicente 52, Gávea",
+      "fonte": {
+        "url": "https://www.ingresso.com/filme/para-vigo-me-voy?city=rio-de-janeiro"
+      },
+      "link_rotulo": "Sessões e ingressos",
+      "local_destaque": "Estação Gávea e Rio"
+    },
+    {
+      "dia": null,
+      "categoria": "Cinema",
+      "hora": "Sex a dom",
+      "hora_nota": "",
+      "retranca": "Cinema · Relançamento",
+      "gratis": false,
+      "crianca": false,
+      "destaque": true,
+      "titulo": "Os Demônios",
+      "onde": "Cine Odeon, Cinelândia (sex e sáb, 20h; dom, 19h30) · Estação Claro Rio, Botafogo (sex a dom, 20h50; sex, também 23h59) · R$ 23 a R$ 54 · 18 anos · 111 min",
+      "texto": "Ken Russell, 1971: num convento da França de 1631, uma madre superiora atribui ao demônio o desejo pelo padre Grandier, e a Inquisição entra em cena. Com Oliver Reed e Vanessa Redgrave.",
+      "inicio": "20:00",
+      "fim": "22:00",
+      "local": "Cine Odeon, Praça Floriano 7, Cinelândia",
+      "fonte": {
+        "url": "https://www.ingresso.com/filme/os-demonios-relancamento?city=rio-de-janeiro"
+      },
+      "link_rotulo": "Sessões e ingressos",
+      "local_destaque": "Cine Odeon e Estação Rio"
+    },
+    {
+      "dia": null,
+      "categoria": "Cinema",
+      "hora": "Sex a dom",
+      "hora_nota": "grátis",
+      "retranca": "Cinema · Mostra",
+      "gratis": true,
+      "crianca": false,
+      "destaque": true,
+      "titulo": "6ª Mostra de Cinema Árabe Feminino",
+      "onde": "CCBB Rio, Cinema I, Rua Primeiro de Março 66, Centro · de sexta a segunda 7/12 · grátis, retirada a partir das 9h do dia",
+      "texto": "Sexta, 18h: Meu Pai e Gaddafi, da líbia Jihan, sobre o pai que partiu para o Cairo e não voltou. Sábado, 18h30: Do You Love Me, do Líbano, feito só com imagens de arquivo.",
+      "inicio": "18:00",
+      "fim": "19:30",
+      "local": "CCBB Rio, Rua Primeiro de Março 66, Centro",
+      "fonte": {
+        "url": "https://ccbb.com.br/rio-de-janeiro/programacao/6a-mostra-de-cinema-arabe-feminino/"
+      },
+      "link_rotulo": "Programação no CCBB",
+      "local_destaque": "CCBB Rio"
+    },
+    {
+      "dia": null,
+      "categoria": "Cinema",
+      "hora": "Qui a dom",
+      "hora_nota": "grátis",
+      "retranca": "Cinema · Mostra",
+      "gratis": true,
+      "crianca": false,
+      "destaque": false,
+      "titulo": "Uma trajetória para o cinema feminino brasileiro",
+      "onde": "CCBB Rio, Rua Primeiro de Março 66, Centro · qui e sex, 17h; sáb e dom, 14h, 16h e 18h · grátis, retirada às 9h do dia · até 12/12",
+      "texto": "A Cinemateca do MAM leva ao CCBB documentários de mulheres dos anos 1970 e 1980, de Helena Solberg, Norma Bengell e Tetê Moraes, entre outras. Domingo, 16h: Terra para Rose.",
+      "inicio": "17:00",
+      "fim": "18:30",
+      "local": "CCBB Rio, Rua Primeiro de Março 66, Centro",
+      "fonte": {
+        "url": "https://mam.rio/cinemateca/cinemateca-no-ccbbrj/"
+      },
+      "link_rotulo": "Programação da mostra"
+    },
+    {
+      "dia": null,
+      "categoria": "Exposição",
+      "hora": "Qua a seg",
+      "hora_nota": "9h às 20h",
+      "retranca": "Exposição",
+      "gratis": true,
+      "crianca": true,
+      "destaque": false,
+      "titulo": "Yokai Parade: seres sobrenaturais do Japão",
+      "onde": "CCBB Rio, 4º andar, Rua Primeiro de Março 66, Centro · quarta a segunda, 9h às 20h · grátis · livre · até 3/1",
+      "texto": "Pergaminhos, pinturas, esculturas, cartas e animações, 84 obras ao todo, sobre os seres do folclore japonês. Curadoria da Fundação Japão. Bom para criança que já cansou de dinossauro.",
+      "inicio": "10:00",
+      "fim": "12:00",
+      "local": "CCBB Rio, Rua Primeiro de Março 66, Centro",
+      "fonte": {
+        "url": "https://ccbb.com.br/rio-de-janeiro/programacao/yokai-parade-seres-sobrenaturais-do-japao/"
+      },
+      "link_rotulo": "Página da exposição"
+    },
+    {
+      "dia": null,
+      "categoria": "Exposição",
+      "hora": "Ter a dom",
+      "hora_nota": "10h às 18h ou 20h",
+      "retranca": "Exposição · Design",
+      "gratis": true,
+      "crianca": false,
+      "destaque": false,
+      "titulo": "Hugo França e Max Lamb, na FGV Arte",
+      "onde": "FGV Arte, Praia de Botafogo 190, Botafogo · ter a sex, 10h às 20h; sáb e dom, 10h às 18h · grátis · até 21/2",
+      "texto": "O escultor brasileiro e o designer britânico fazem móveis e esculturas de troncos caídos de pequi-vinagreiro, árvore ameaçada, e de canoas indígenas aposentadas, em Trancoso.",
+      "inicio": "10:00",
+      "fim": "18:00",
+      "local": "FGV Arte, Praia de Botafogo 190, Botafogo",
+      "fonte": {
+        "url": "https://arte.fgv.br/exposicao/hugo-franca-max-lamb"
+      },
+      "link_rotulo": "Página da exposição"
+    },
+    {
+      "dia": null,
+      "categoria": "Exposição",
+      "hora": "Qua a dom",
+      "hora_nota": "11h às 20h",
+      "retranca": "Exposição · Fotografia",
+      "gratis": true,
+      "crianca": false,
+      "destaque": false,
+      "titulo": "Escrevendo com a Luz: Zumví Arquivo Afro Fotográfico",
+      "onde": "Petrobras Futuros, Rua Dois de Dezembro 63, Flamengo · quarta a domingo, 11h às 20h · grátis · até 20/12",
+      "texto": "Parte de 35 anos do arquivo baiano fundado por Lázaro Roberto, que assina a curadoria com Luedji Luna: corpos, territórios e o cotidiano negro. Fica no mesmo prédio do Big Bang.",
+      "inicio": "11:00",
+      "fim": "20:00",
+      "local": "Petrobras Futuros, Rua Dois de Dezembro 63, Flamengo",
+      "fonte": {
+        "url": "https://petrobrasfuturos.com.br/programacao/exposicao-escrevendo-com-a-luz-zumvi/"
+      },
+      "link_rotulo": "Página da exposição"
+    }
+  ]
+}

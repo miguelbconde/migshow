@@ -217,7 +217,8 @@ def main():
                 E(f"{tag} link de site de outra cidade: {href}")
             w_txt = e.select_one(".w").get_text(" ").lower() if e.select_one(".w") else ""
             for casa, dom in DOMINIO_DA_CASA.items():
-                if casa in w_txt and dom.split("/")[0].split(".")[0] in href and dom not in href:
+                host = re.sub(r"^https?://(www\.)?", "", href).split("/")[0]
+                if casa in w_txt and dom.split("/")[0] == host and dom not in href:
                     E(f"{tag} link de '{casa}' fora do site do Rio ({dom}): {href}")
             if any(re.search(p, href) for p in GENERICOS):
                 W(f"{tag} link genérico (sem página própria): citar em 'Para conferir'")
