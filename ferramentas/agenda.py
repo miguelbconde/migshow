@@ -26,7 +26,7 @@ def main():
     sabado = next((ini + timedelta(n) for n in range((fim - ini).days + 1) if (ini + timedelta(n)).weekday() == 5), ini)
     out = []
     for e in ed["eventos"]:
-        desc = (f"{e['titulo']}\n{e['onde']}\n\n{e['texto']}\n\nMais informações: {e['fonte']['url']}\n\n"
+        desc = (f"{e['titulo']}\n{e['onde']}\n\n{e['texto'].replace('*', '')}\n\nMais informações: {e['fonte']['url']}\n\n"
                 f"Do guia MigShow: {cfg['link_leitores']}")
         if e.get("dia"):
             dia = e["dia"]

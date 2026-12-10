@@ -23,6 +23,7 @@ DIAS = ["Segunda", "Terça", "Quarta", "Quinta", "Sexta", "Sábado", "Domingo"]
 RECORRENTES = ["pedra do sal", "praça são salvador", "feira da glória", "samba do passeio",
                "música na praça", "samba da ouvidor", "feira do lavradio"]
 PROIBIDAS = ["imperdível", "espetacular", "claude", "anthropic", "artifact"]
+PERMITIDOS = ["claude chabrol", "claude debussy", "claude monet", "claude lévi-strauss"]
 GENERICOS = [r"cultura\.prefeitura\.rio/agendacultural/?$", r"circovoador\.com\.br/?$",
              r"ccbb\.com\.br/rio-de-janeiro/programacao/?$", r"mam\.rio/programacao-deste-mes/?$",
              r"google\.com/search"]
@@ -262,6 +263,9 @@ def main():
 
     # --- texto proibido e "Para conferir"
     corpo = soup.get_text(" ").lower()
+    # nomes próprios que contêm uma palavra proibida (o cineasta Claude Chabrol etc.)
+    for nome in PERMITIDOS:
+        corpo = corpo.replace(nome, "")
     for p in PROIBIDAS:
         if p in corpo:
             E(f"palavra proibida na página: {p}")

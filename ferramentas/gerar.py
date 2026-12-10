@@ -40,6 +40,11 @@ def esc(x):
     return html.escape(x or "", quote=False)
 
 
+def rico(x):
+    """Escapa o texto e converte *título de obra* em itálico (<em>)."""
+    return re.sub(r"\*([^*]+)\*", r"<em>\1</em>", esc(x))
+
+
 def attr(x):
     return html.escape(x or "", quote=True)
 
@@ -123,7 +128,7 @@ def card(e, n, ini, site):
     rot = e.get("link_rotulo") or ("Buscar informações" if e.get("sem_pagina") else "Página do evento")
     return (f'  <article class="{cls}"{idd}{at}><div class="t">{esc(e["hora"])}{sm}</div><div class="b">\n'
             f'    <p class="k">{k}</p>\n    <h3>{esc(e["titulo"])}</h3>\n'
-            f'    <p class="w">{esc(e["onde"])}</p>\n    <p class="s">{esc(e["texto"])}</p>\n'
+            f'    <p class="w">{esc(e["onde"])}</p>\n    <p class="s">{rico(e["texto"])}</p>\n'
             f'    <a class="go" href="{attr(url)}" target="_blank" rel="noopener">{esc(rot)} ↗</a>\n'
             f'    <p class="acts"><a class="cal" href="{attr(link_agenda(e, d, site))}" target="_blank" rel="noopener">+ Agenda</a>'
             f'<a class="wa" href="{attr(link_whatsapp(e, d, site))}" target="_blank" rel="noopener">WhatsApp</a></p></div></article>')
@@ -138,7 +143,7 @@ def conteudo(ed, site):
         if e.get("destaque"):
             num[i] = len(hls) + 1
             hls.append(e)
-    out = [f'  <p class="lede">{esc(ed["abertura"])}</p>\n',
+    out = [f'  <p class="lede">{rico(ed["abertura"])}</p>\n',
            '  <figure class="apoc" style="margin-inline:0">\n    <blockquote>\n'
            f'    <p>{esc(ed["frase"]["texto"])}</p>\n    <cite>{esc(ed["frase"]["autor"])}</cite>\n'
            '    </blockquote>\n  </figure>\n']

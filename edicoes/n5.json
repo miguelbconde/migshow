@@ -1,0 +1,534 @@
+{
+  "numero": 5,
+  "inicio": "2026-12-10",
+  "fim": "2026-12-13",
+  "semana": "Agenda de 10 a 13 de dezembro de 2026",
+  "abertura": "Dezembro ligou o pisca-pisca. Árvores saindo das caixas, Papais Noéis brotando nos shoppings e o ar-condicionado resfolegando como pode. No Teatro Municipal, começa hoje e vai até dia 27 a temporada do *Quebra-Nozes*, a partir de R$ 20. Na Casa do Choro, o trompetista Silvério Pontes e o sanfoneiro Marcelo Caldi lançam hoje o disco *Inventos*. Sexta, perto da Praça Onze, a Velha Guarda da Mangueira festeja 70 anos num encontro grátis. Sábado tem feijoada e show de Leci Brandão na Mangueira, a festa de rua Cidade do Encanto e, na Cinemateca do MAM, *Stroszek*, filme de Werner Herzog de 1977. Domingo, o grupo Choro na Rua toca no terraço do MIS, e a Cinemateca celebra o centenário de Jacques Rozier com *No caminho de Orouët*. Para os atrasados, ainda dá para ver *A Terra do Meu Pai*, sobre Thomas Mann e a filha Erika.",
+  "frase": {
+    "texto": "\"Ligai o ar, que a hora vem, e já chegou.\"",
+    "autor": "Evangelho segundo João"
+  },
+  "leitores": [],
+  "para_conferir": [
+    "Preço não confirmado: a Feijoada da Mangueira, as sessões da Cinemateca do MAM (Stroszek e No caminho de Orouët, com reserva pelo site) e a abertura de Esther Bonder no Museu da República. A galeria Nara Roesler não informa horário nem preço da exposição de Jonathas de Andrade. Confirme antes de ir.",
+    "Que bom te ver viva, no CCBB, é de graça, mas os ingressos saem às 9h do próprio dia, na bilheteria ou no site. A Velha Guarda da Mangueira também é grátis, com ingresso pelo Sympla. O Cidade do Encanto também é de graça, com ingresso retirado na bilheteria ou no site do CCBB; um lote extra sai sábado às 9h."
+  ],
+  "notas_dia": {
+    "2026-12-10": "hoje"
+  },
+  "eventos": [
+    {
+      "dia": "2026-12-10",
+      "categoria": "Dança",
+      "hora": "19h",
+      "hora_nota": "",
+      "retranca": "Dança · Balé",
+      "gratis": false,
+      "crianca": true,
+      "destaque": true,
+      "titulo": "O Quebra-Nozes no Theatro Municipal",
+      "onde": "Theatro Municipal, Praça Floriano, Centro · hoje, sexta e sábado, 19h; domingo, 17h · R$ 20 a R$ 100 (inteira), com meia-entrada",
+      "texto": "Estreia hoje a temporada de Natal do balé de Piotr Tchaikovsky, que vai até 27/12. Na saída, a fachada do teatro vira tela para uma projeção do mesmo *Quebra-Nozes*, de graça.",
+      "inicio": "19:00",
+      "fim": "21:00",
+      "local": "Theatro Municipal, Praça Floriano, Centro",
+      "fonte": {
+        "url": "https://feverup.com/m/637531"
+      },
+      "link_rotulo": "Ingressos",
+      "local_destaque": "Theatro Municipal, Centro"
+    },
+    {
+      "dia": "2026-12-10",
+      "categoria": "Música",
+      "hora": "19h",
+      "hora_nota": "",
+      "retranca": "Música · Instrumental",
+      "gratis": false,
+      "crianca": false,
+      "destaque": true,
+      "titulo": "Silvério Pontes e Marcelo Caldi: Inventos",
+      "onde": "Casa do Choro, Rua da Carioca 38, Centro · hoje, 19h · R$ 80",
+      "texto": "O trompetista e o sanfoneiro lançam o segundo disco de temas inéditos da dupla, entre choro, maxixe e samba. Trompete com sanfona é casamento raro: vale ser testemunha.",
+      "inicio": "19:00",
+      "fim": "20:00",
+      "local": "Casa do Choro, Rua da Carioca 38, Centro",
+      "fonte": {
+        "url": "https://www.sympla.com.br/evento/silverio-pontes-e-marcelo-caldi-casa-do-choro/3661312"
+      },
+      "link_rotulo": "Ingressos",
+      "local_destaque": "Casa do Choro, Centro"
+    },
+    {
+      "dia": "2026-12-10",
+      "categoria": "Música",
+      "hora": "19h30",
+      "hora_nota": "portas às 18h30",
+      "retranca": "Música · MPB",
+      "gratis": false,
+      "crianca": false,
+      "destaque": false,
+      "titulo": "Zé Renato: Celebração, 50 anos de música",
+      "onde": "Teatro Rival Petrobras, Rua Álvaro Alvim 33, Cinelândia · hoje, 19h30 · a partir de R$ 50",
+      "texto": "O cantor e compositor revisita momentos de meio século de carreira, com o filho, o guitarrista João Moschkovich, como convidado.",
+      "inicio": "19:30",
+      "fim": "21:00",
+      "local": "Teatro Rival Petrobras, Rua Álvaro Alvim 33, Cinelândia",
+      "fonte": {
+        "url": "https://riotur.rio/evento-calendario/ze-renato-celebracao-50-anos/"
+      },
+      "link_rotulo": "Serviço e ingressos"
+    },
+    {
+      "dia": "2026-12-11",
+      "categoria": "Música",
+      "hora": "18h",
+      "hora_nota": "",
+      "retranca": "Música · Samba",
+      "gratis": true,
+      "crianca": false,
+      "destaque": true,
+      "titulo": "Velha Guarda Musical da Mangueira: 70 anos",
+      "onde": "Circo Crescer e Viver, Rua Carmo Neto 143, Cidade Nova (metrô Praça Onze) · sexta, 18h · grátis, com ingresso pelo Sympla",
+      "texto": "Os baluartes da verde e rosa comemoram sete décadas perto da Praça Onze, onde o samba carioca nasceu; cada encontro da série homenageia uma personalidade do samba.",
+      "inicio": "18:00",
+      "fim": "21:00",
+      "local": "Circo Crescer e Viver, Rua Carmo Neto 143, Cidade Nova",
+      "fonte": {
+        "url": "https://www.sympla.com.br/evento/velha-guarda-apresenta-70-anos-da-velha-guarda-musical-da-mangueira/3643744"
+      },
+      "link_rotulo": "Ingresso grátis",
+      "local_destaque": "Circo Crescer e Viver, Cidade Nova"
+    },
+    {
+      "dia": "2026-12-11",
+      "categoria": "Exposição",
+      "hora": "18h",
+      "hora_nota": "abertura",
+      "retranca": "Exposição · Abertura",
+      "gratis": true,
+      "crianca": false,
+      "destaque": true,
+      "titulo": "Lenora de Barros: Quem é quem",
+      "onde": "Anita Schwartz Galeria, Rua José Roberto Macedo Soares 30, Gávea · sexta, abertura às 18h · grátis · até 6/3",
+      "texto": "Obras inéditas em grande formato voltam, 25 anos depois, às perguntas de *Procuro-me*: a artista usa o próprio rosto para desconfiar da identidade fixa. Selfie, mas com tese.",
+      "inicio": "18:00",
+      "fim": "21:00",
+      "local": "Anita Schwartz Galeria, Rua José Roberto Macedo Soares 30, Gávea",
+      "fonte": {
+        "url": "https://artrio.com/agenda-cultural/lenora-de-barros-quem-e-quem"
+      },
+      "link_rotulo": "Página da exposição",
+      "local_destaque": "Anita Schwartz, Gávea"
+    },
+    {
+      "dia": "2026-12-11",
+      "categoria": "Música",
+      "hora": "19h",
+      "hora_nota": "",
+      "retranca": "Música · Câmara",
+      "gratis": false,
+      "crianca": false,
+      "destaque": false,
+      "titulo": "Quarteto Radamés Gnattali toca Radamés",
+      "onde": "Casa do Choro, Rua da Carioca 38, Centro · sexta, 19h · R$ 10 (meia R$ 5)",
+      "texto": "No Festival Radamés Gnattali 120 anos, o quarteto de cordas toca três obras do homenageado: *Valsa*, *Quarteto nº 1* e *Quarteto Popular*.",
+      "inicio": "19:00",
+      "fim": "20:00",
+      "local": "Casa do Choro, Rua da Carioca 38, Centro",
+      "fonte": {
+        "url": "https://www.sympla.com.br/evento/festival-radames-gnattali-120-anos-quarteto-radames-gnattali-casa-do-choro/3664537"
+      },
+      "link_rotulo": "Ingressos"
+    },
+    {
+      "dia": "2026-12-11",
+      "categoria": "Cinema",
+      "hora": "17h",
+      "hora_nota": "",
+      "retranca": "Cinema · Mostra",
+      "gratis": true,
+      "crianca": false,
+      "destaque": false,
+      "titulo": "Que bom te ver viva, de Lúcia Murat",
+      "onde": "CCBB Rio, Rua Primeiro de Março 66, Centro · sexta, 17h · grátis, ingressos a partir das 9h do dia · 14 anos · 100 min",
+      "texto": "Versão restaurada do longa de 1989, com Irene Ravache, Criméia Schmidt Almeida e Jesse Jane, na mostra Uma trajetória para o cinema feminino brasileiro, da Cinemateca do MAM.",
+      "inicio": "17:00",
+      "fim": "18:40",
+      "local": "CCBB Rio, Rua Primeiro de Março 66, Centro",
+      "fonte": {
+        "url": "https://mam.rio/cinemateca/agenda/este-mes/"
+      },
+      "link_rotulo": "Agenda da Cinemateca"
+    },
+    {
+      "dia": "2026-12-12",
+      "categoria": "Música",
+      "hora": "13h",
+      "hora_nota": "feijoada até 16h",
+      "retranca": "Música · Samba",
+      "gratis": false,
+      "crianca": false,
+      "destaque": true,
+      "titulo": "Feijoada da Mangueira com Leci Brandão",
+      "onde": "Quadra da Mangueira, Rua Visconde de Niterói 1072, Mangueira · sábado, a partir das 13h · preço: confirme",
+      "texto": "Leci Brandão faz show completo na quadra da verde e rosa, de *Zé do Caroço* a *Isso é Fundo de Quintal*, com a bateria da escola. A feijoada acaba às 16h; o samba, não.",
+      "inicio": "13:00",
+      "fim": "19:00",
+      "local": "Quadra da Mangueira, Rua Visconde de Niterói 1072, Mangueira",
+      "fonte": {
+        "url": "https://www.sympla.com.br/evento/feijoada-da-mangueira-show-completo-leci-brandao/3662366"
+      },
+      "link_rotulo": "Ingressos",
+      "local_destaque": "Quadra da Mangueira"
+    },
+    {
+      "dia": "2026-12-12",
+      "categoria": "Rua",
+      "hora": "16h",
+      "hora_nota": "até 2h",
+      "retranca": "Rua · Festival",
+      "gratis": true,
+      "crianca": false,
+      "destaque": false,
+      "titulo": "Cidade do Encanto, no Centro Histórico",
+      "onde": "CCBB Rio e ruas do Centro, Rua Primeiro de Março 66 · sábado, das 16h às 2h · grátis, com retirada de ingresso · 18 anos",
+      "texto": "Circuito a pé com palco na área externa do CCBB, pista na Rua do Mercado e fotografia na Galeria Lado B. Às 19h30, a Gloriosa Orquestra da Guanabara toca Gilberto Gil e Jorge Ben Jor.",
+      "inicio": "16:00",
+      "fim": "23:59",
+      "local": "CCBB Rio, Rua Primeiro de Março 66, Centro",
+      "fonte": {
+        "url": "https://ccbb.com.br/rio-de-janeiro/programacao/cidade-do-encanto/"
+      },
+      "link_rotulo": "Programação e ingressos"
+    },
+    {
+      "dia": "2026-12-12",
+      "categoria": "Livros",
+      "hora": "14h",
+      "hora_nota": "",
+      "retranca": "Livros · Encontro",
+      "gratis": true,
+      "crianca": false,
+      "destaque": false,
+      "titulo": "Encontro com Ana Maria Gonçalves",
+      "onde": "Sesc Tijuca, Tijuca · sábado, 14h · grátis · 16 anos",
+      "texto": "A autora de *Um Defeito de Cor* fecha a temporada 2026 do clube de leitura do Sesc Tijuca.",
+      "inicio": "14:00",
+      "fim": "16:00",
+      "local": "Sesc Tijuca, Tijuca",
+      "fonte": {
+        "url": "https://cultura.sescrio.org.br/programacao/encontro-com-a-escritora-ana-maria-goncalves"
+      },
+      "link_rotulo": "Página do encontro"
+    },
+    {
+      "dia": "2026-12-12",
+      "categoria": "Exposição",
+      "hora": "15h",
+      "hora_nota": "aberturas, até 19h",
+      "retranca": "Exposição · Abertura",
+      "gratis": true,
+      "crianca": false,
+      "destaque": false,
+      "titulo": "Três exposições abrem no Paço Imperial",
+      "onde": "Paço Imperial, Praça XV de Novembro 48, Centro · sábado, das 15h às 19h · grátis · até 28/2",
+      "texto": "Helena Trindade mostra *Lalangue*, cerca de 60 obras sobre a letra como matéria; as Irmãs Gelli usam cera para falar de tempo de tela em *Fôlego*; Afonso Tostes apresenta *A Linha e o Tempo*.",
+      "inicio": "15:00",
+      "fim": "19:00",
+      "local": "Paço Imperial, Praça XV de Novembro 48, Centro",
+      "fonte": {
+        "url": "https://artrio.com/agenda-cultural/helena-trindade"
+      },
+      "link_rotulo": "Página da exposição"
+    },
+    {
+      "dia": "2026-12-12",
+      "categoria": "Exposição",
+      "hora": "14h",
+      "hora_nota": "abertura, até 17h",
+      "retranca": "Exposição · Abertura",
+      "gratis": false,
+      "crianca": false,
+      "destaque": false,
+      "titulo": "Esther Bonder: Sussurro da Terra",
+      "onde": "Galeria do Lago, Museu da República, Rua do Catete 153, Catete · sábado, das 14h às 17h · preço: confirme · até 28/2",
+      "texto": "Pinturas feitas a partir do jardim do Museu da República e de suas árvores mais antigas, no rosa das flores dos jambeiros. Dá para sair da galeria direto para o modelo.",
+      "inicio": "14:00",
+      "fim": "17:00",
+      "local": "Galeria do Lago, Museu da República, Rua do Catete 153, Catete",
+      "fonte": {
+        "url": "https://artrio.com/agenda-cultural/galeria-do-lago-sussurro-da-terra-de-esther-bonder"
+      },
+      "link_rotulo": "Página da exposição"
+    },
+    {
+      "dia": "2026-12-12",
+      "categoria": "Música",
+      "hora": "17h",
+      "hora_nota": "",
+      "retranca": "Música · Choro",
+      "gratis": false,
+      "crianca": false,
+      "destaque": true,
+      "titulo": "Orquestra Furiosa Portátil toca Radamés Gnattali",
+      "onde": "Sala Cecília Meireles, Largo da Lapa 47, Lapa · sábado, 17h (R$ 10) e domingo, 11h (R$ 20)",
+      "texto": "Pedro Aragão rege onze choros de Radamés, de *Papo de anjo* a *Zanzando em Copacabana*, no Festival Radamés Gnattali 120 anos. Domingo, às 11h, toca a Orquestra Petrobras Sinfônica (R$ 20).",
+      "inicio": "17:00",
+      "fim": "18:30",
+      "local": "Sala Cecília Meireles, Largo da Lapa 47, Lapa",
+      "fonte": {
+        "url": "https://salaceciliameireles.rj.gov.br/programacao/festival-radames-gnattali-120-anos/"
+      },
+      "link_rotulo": "Ingressos",
+      "local_destaque": "Sala Cecília Meireles, Lapa"
+    },
+    {
+      "dia": "2026-12-12",
+      "categoria": "Cinema",
+      "hora": "18h",
+      "hora_nota": "",
+      "retranca": "Cinema · Clássico",
+      "gratis": false,
+      "crianca": false,
+      "destaque": true,
+      "titulo": "Stroszek, de Werner Herzog",
+      "onde": "Cinemateca do MAM, Av. Infante Dom Henrique 85, Parque do Flamengo · sábado, 18h · preço: confirme (reserva pelo site) · 16 anos · 115 min",
+      "texto": "Werner Herzog, 1977, com Bruno S., Eva Mattes e Clemens Scheitz, em DCP e com legendas, na série Incontornáveis. Antes, às 16h, o retrato de Jean Vigo filmado por Jacques Rozier.",
+      "inicio": "18:00",
+      "fim": "20:00",
+      "local": "Cinemateca do MAM, Av. Infante Dom Henrique 85, Parque do Flamengo",
+      "fonte": {
+        "url": "https://mam.rio/cinemateca/agenda/este-mes/"
+      },
+      "link_rotulo": "Agenda da Cinemateca",
+      "local_destaque": "Cinemateca do MAM, Flamengo"
+    },
+    {
+      "dia": "2026-12-13",
+      "categoria": "Música",
+      "hora": "18h",
+      "hora_nota": "",
+      "retranca": "Rua · Choro",
+      "gratis": true,
+      "crianca": false,
+      "destaque": true,
+      "titulo": "Choro na Rua no terraço do MIS",
+      "onde": "Museu da Imagem e do Som, Av. Atlântica 3432, Copacabana · domingo, 18h · grátis, sujeito à lotação",
+      "texto": "O grupo do trompetista Silvério Pontes, criado em 2016 para tocar choro em praças, sobe ao terraço do museu, de frente para a praia. Quem foi à Casa do Choro na quinta, repete.",
+      "inicio": "18:00",
+      "fim": "19:30",
+      "local": "Museu da Imagem e do Som, Av. Atlântica 3432, Copacabana",
+      "fonte": {
+        "url": "https://cultura.rj.gov.br/governo-do-estado-promove-mes-de-shows-programacao-especial-e-outras-atividades-culturais-no-mis-copacabana/"
+      },
+      "link_rotulo": "Programação do MIS",
+      "local_destaque": "MIS, Copacabana"
+    },
+    {
+      "dia": "2026-12-13",
+      "categoria": "Infantil",
+      "hora": "16h",
+      "hora_nota": "e Bebês no Museu às 10h e 11h",
+      "retranca": "Infantil · Contação",
+      "gratis": true,
+      "crianca": true,
+      "destaque": true,
+      "titulo": "Histórias de Natal no Museu do Pontal",
+      "onde": "Museu do Pontal, Av. Célia Ribeiro da Silva Mendes 3300, Barra da Tijuca · domingo, 10h, 11h e 16h · grátis, sujeito à lotação",
+      "texto": "Silvia Castro conta histórias natalinas misturadas a canções populares, com intérprete de Libras. De manhã, roda de música e movimento para bebês de 6 meses a 3 anos, com um adulto.",
+      "inicio": "16:00",
+      "fim": "17:00",
+      "local": "Museu do Pontal, Av. Célia Ribeiro da Silva Mendes 3300, Barra da Tijuca",
+      "fonte": {
+        "url": "https://museudopontal.org.br/programacao/rede-carioca-de-arte-e-cultura-confira-a-programacao-de-12-e-13-de-dezembro/"
+      },
+      "link_rotulo": "Programação do fim de semana",
+      "local_destaque": "Museu do Pontal, Barra"
+    },
+    {
+      "dia": "2026-12-13",
+      "categoria": "Música",
+      "hora": "16h",
+      "hora_nota": "",
+      "retranca": "Música · Experimental",
+      "gratis": false,
+      "crianca": false,
+      "destaque": false,
+      "titulo": "Caixa de Fita, nos Concertinhos de Eva",
+      "onde": "Casa Museu Eva Klabin, Av. Epitácio Pessoa 2480, Lagoa · domingo, 16h · R$ 20 e R$ 40 · livre",
+      "texto": "Ajítẹnà Marco Scarassatti parte de uma fita cassete gravada no Recife em 1971: o bisavô narra viagens pelo sertão, entre cangaço e Coluna Prestes, sob gravações de campo e improviso.",
+      "inicio": "16:00",
+      "fim": "17:00",
+      "local": "Casa Museu Eva Klabin, Av. Epitácio Pessoa 2480, Lagoa",
+      "fonte": {
+        "url": "https://www.evaklabin.org.br/programacao/prog-musical/marcos-scarassati"
+      },
+      "link_rotulo": "Ingressos"
+    },
+    {
+      "dia": "2026-12-13",
+      "categoria": "Cinema",
+      "hora": "17h20",
+      "hora_nota": "",
+      "retranca": "Cinema · Clássico",
+      "gratis": false,
+      "crianca": false,
+      "destaque": true,
+      "titulo": "No caminho de Orouët, de Jacques Rozier",
+      "onde": "Cinemateca do MAM, Av. Infante Dom Henrique 85, Parque do Flamengo · domingo, 17h20 · preço: confirme (reserva pelo site) · 12 anos · 150 min",
+      "texto": "O centenário de Jacques Rozier segue com o filme de 1971, com Caroline Cartier, Danièle Croisy, Françoise Guégan e Bernard Menez. Antes, às 15h40, *Três bêbados ressuscitados*, de Nagisa Oshima.",
+      "inicio": "17:20",
+      "fim": "19:50",
+      "local": "Cinemateca do MAM, Av. Infante Dom Henrique 85, Parque do Flamengo",
+      "fonte": {
+        "url": "https://mam.rio/cinemateca/agenda/este-mes/"
+      },
+      "link_rotulo": "Agenda da Cinemateca",
+      "local_destaque": "Cinemateca do MAM, Flamengo"
+    },
+    {
+      "dia": null,
+      "categoria": "Cinema",
+      "hora": "Qui a dom",
+      "hora_nota": "",
+      "retranca": "Cinema · Segunda semana",
+      "gratis": false,
+      "crianca": false,
+      "destaque": true,
+      "titulo": "Minotauro",
+      "onde": "Estação Claro Rio, Botafogo (13h40, 18h15) · Estação Claro Gávea (15h55, 18h30) · Cinesystem Belas Artes Botafogo (13h10, 18h20, 20h50) · qui a dom · R$ 54 a R$ 80 · 14 anos · 135 min",
+      "texto": "Grand Prix em Cannes e candidato da França ao Oscar: Andrey Zvyagintsev leva *A Mulher Infiel*, de Claude Chabrol, para a Rússia de 2022, com um empresário traído e a guerra ao fundo.",
+      "inicio": "18:15",
+      "fim": "20:30",
+      "local": "Estação Claro Rio, Rua Voluntários da Pátria 35, Botafogo",
+      "fonte": {
+        "url": "https://www.ingresso.com/filme/minotauro?city=rio-de-janeiro"
+      },
+      "link_rotulo": "Sessões e ingressos",
+      "local_destaque": "Estação Rio e Gávea, Belas Artes"
+    },
+    {
+      "dia": null,
+      "categoria": "Cinema",
+      "hora": "Qui a dom",
+      "hora_nota": "",
+      "retranca": "Cinema",
+      "gratis": false,
+      "crianca": false,
+      "destaque": false,
+      "titulo": "O Ser Querido",
+      "onde": "Estação Claro Gávea (13h20, 15h50, 18h25, 21h; sáb e dom, também 11h) · Estação Claro Rio, Botafogo (15h10, 20h45) · Kinoplex São Luiz, Catete (qui a sáb, 18h15; dom, 17h) · R$ 23 a R$ 80 · 14 anos · 135 min",
+      "texto": "Rodrigo Sorogoyen põe Javier Bardem como um cineasta célebre, de passado violento, que chama a filha atriz, vivida por Victoria Luengo, para o novo filme; no set, velhas feridas reabrem.",
+      "inicio": "18:25",
+      "fim": "20:40",
+      "local": "Estação Claro Gávea, Rua Marquês de São Vicente 52, Gávea",
+      "fonte": {
+        "url": "https://www.ingresso.com/filme/o-ser-querido?city=rio-de-janeiro"
+      },
+      "link_rotulo": "Sessões e ingressos"
+    },
+    {
+      "dia": null,
+      "categoria": "Cinema",
+      "hora": "Qui a dom",
+      "hora_nota": "",
+      "retranca": "Cinema",
+      "gratis": false,
+      "crianca": false,
+      "destaque": true,
+      "titulo": "A Terra do Meu Pai",
+      "onde": "Estação Claro Rio, Botafogo (13h30, 19h) · Estação Claro Gávea (13h40) · qui a dom · R$ 54 a R$ 80 · 12 anos · 82 min",
+      "texto": "Paweł Pawlikowski acompanha Thomas Mann (Hanns Zischler) e a filha Erika (Sandra Hüller) num Buick preto pela Alemanha dividida de 1949, de Frankfurt a Weimar. Road movie com Nobel no banco do carona.",
+      "inicio": "19:00",
+      "fim": "20:30",
+      "local": "Estação Claro Rio, Rua Voluntários da Pátria 35, Botafogo",
+      "fonte": {
+        "url": "https://www.ingresso.com/filme/a-terra-do-meu-pai?city=rio-de-janeiro"
+      },
+      "link_rotulo": "Sessões e ingressos",
+      "local_destaque": "Estação Rio e Gávea"
+    },
+    {
+      "dia": null,
+      "categoria": "Exposição",
+      "hora": "Qua a seg",
+      "hora_nota": "9h às 20h",
+      "retranca": "Exposição · Fotografia",
+      "gratis": true,
+      "crianca": false,
+      "destaque": true,
+      "titulo": "Gordon Parks: A América Sou Eu",
+      "onde": "CCBB Rio, 2º andar, Rua Primeiro de Março 66, Centro · quarta a segunda, 9h às 20h · grátis · livre · até 8/3",
+      "texto": "Cerca de 200 fotografias, filmes e documentos do fotógrafo americano, com um núcleo sobre sua passagem pelo Rio em 1961 e imagens inéditas da cidade. Curadoria de Janaína Damasceno.",
+      "inicio": "10:00",
+      "fim": "12:00",
+      "local": "CCBB Rio, Rua Primeiro de Março 66, Centro",
+      "fonte": {
+        "url": "https://ccbb.com.br/rio-de-janeiro/programacao/gordon-parks-a-america-sou-eu/"
+      },
+      "link_rotulo": "Página da exposição",
+      "local_destaque": "CCBB, Centro"
+    },
+    {
+      "dia": null,
+      "categoria": "Rua",
+      "hora": "Todos os dias",
+      "hora_nota": "18h45 às 21h45",
+      "retranca": "Rua · Natal",
+      "gratis": true,
+      "crianca": true,
+      "destaque": false,
+      "titulo": "O Quebra-Nozes projetado na fachada do Municipal",
+      "onde": "Fachada do Theatro Municipal, Cinelândia · todos os dias, 18h45 às 21h45 · grátis · até 27/12",
+      "texto": "A fachada vira tela para uma projeção mapeada do balé; no boulevard ao lado, uma vila de Natal com instalações de luz e personagens.",
+      "inicio": "18:45",
+      "fim": "21:45",
+      "local": "Theatro Municipal, Praça Floriano, Centro",
+      "fonte": {
+        "url": "https://cultura.rj.gov.br/projecao-de-o-quebra-nozes-volta-a-iluminar-a-fachada-do-theatro-municipal-do-rio-neste-natal/"
+      },
+      "link_rotulo": "Página da projeção"
+    },
+    {
+      "dia": null,
+      "categoria": "Exposição",
+      "hora": "Qua a dom",
+      "hora_nota": "11h às 20h",
+      "retranca": "Exposição · Últimos dias",
+      "gratis": true,
+      "crianca": false,
+      "destaque": false,
+      "titulo": "Priscila Rooxo: De onde venho",
+      "onde": "Petrobras Futuros, Rua Dois de Dezembro 63, Flamengo · quarta a domingo, 11h às 20h · grátis · 6 anos · até domingo, 13/12",
+      "texto": "Pintura, vídeo e instalação sobre família, memória e as enchentes de 2026 na Baixada Fluminense, de onde vem a artista. Último fim de semana.",
+      "inicio": "11:00",
+      "fim": "13:00",
+      "local": "Petrobras Futuros, Rua Dois de Dezembro 63, Flamengo",
+      "fonte": {
+        "url": "https://petrobrasfuturos.com.br/programacao/exposicao-de-onde-venho-priscila-rooxo/"
+      },
+      "link_rotulo": "Página da exposição"
+    },
+    {
+      "dia": null,
+      "categoria": "Exposição",
+      "hora": "Horário não informado",
+      "hora_nota": "",
+      "retranca": "Exposição",
+      "gratis": false,
+      "crianca": false,
+      "destaque": false,
+      "titulo": "Jonathas de Andrade: Puro torpor de um transe de sol",
+      "onde": "Nara Roesler, Rua Redentor 241, Ipanema · horário e preço: confirme · até 13/2",
+      "texto": "Vinte e sete trabalhos recentes sobre os jangadeiros de Alagoas, com serigrafias sobre MDF e sobre velas de jangada. O verão chegou à galeria antes de chegar ao Arpoador.",
+      "inicio": "14:00",
+      "fim": "16:00",
+      "local": "Nara Roesler, Rua Redentor 241, Ipanema",
+      "fonte": {
+        "url": "https://nararoesler.art/exhibitions/321/"
+      },
+      "link_rotulo": "Página da exposição"
+    }
+  ]
+}
