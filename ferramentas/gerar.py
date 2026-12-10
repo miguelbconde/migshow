@@ -148,7 +148,7 @@ def conteudo(ed, site):
            f'    <p>{esc(ed["frase"]["texto"])}</p>\n    <cite>{esc(ed["frase"]["autor"])}</cite>\n'
            '    </blockquote>\n  </figure>\n']
     if ed.get("leitores"):
-        notas = "".join(f'<p class="zb"><b>{esc(x["titulo"])}.</b> {esc(x["texto"])}</p>' for x in ed["leitores"])
+        notas = "".join(f'<p class="zb"><b>{esc(x["titulo"])}.</b> {rico(x["texto"])}</p>' for x in ed["leitores"])
         out.append(f'<section class="zap" aria-label="Dos leitores"><p class="zap-t">{ZAP_ICONE} Dos leitores</p>{notas}</section>\n')
     out.append('<aside class="inst" id="inst"><span id="inst-txt"><b>Tenha o MigShow como app.</b> No Android, abra no Chrome, '
                'toque no menu ⋮ e depois em “Instalar app” ou “Adicionar à tela inicial”. '

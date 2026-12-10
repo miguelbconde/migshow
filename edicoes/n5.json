@@ -8,7 +8,12 @@
     "texto": "\"Ligai o ar, que a hora vem, e já chegou.\"",
     "autor": "Evangelho segundo João"
   },
-  "leitores": [],
+  "leitores": [
+    {
+      "titulo": "Dois filmes antes que saiam de cartaz",
+      "texto": "O leitor R.B. recomenda *Josephine – Fragmentos de um Crime*, de Beth de Araújo, que está quase saindo de cartaz, e *Tudo Pode Ser Visto*, de Nathan Fielder e Lance Oppenheim, documentário que é um recorde de bilheteria e que, aposta ele, pode ser o primeiro do gênero indicado ao Oscar de melhor filme. *Josephine* passa até domingo no Estação Claro Rio, em Botafogo (21h05, R$ 54), e no CineCarioca José Wilker (13h15, R$ 41); 16 anos. *Tudo Pode Ser Visto* está no Cine Odeon (hoje, 18h30; sexta e sábado, 17h; domingo, 16h30; R$ 34), no Estação Claro Gávea (17h45 e 20h30), no Belas Artes Botafogo (15h30 e 19h) e no Cine Santa Teresa (19h40); 14 anos, 174 minutos."
+    }
+  ],
   "para_conferir": [
     "Preço não confirmado: a Feijoada da Mangueira, as sessões da Cinemateca do MAM (Stroszek e No caminho de Orouët, com reserva pelo site) e a abertura de Esther Bonder no Museu da República. A galeria Nara Roesler não informa horário nem preço da exposição de Jonathas de Andrade. Confirme antes de ir.",
     "Que bom te ver viva, no CCBB, é de graça, mas os ingressos saem às 9h do próprio dia, na bilheteria ou no site. A Velha Guarda da Mangueira também é grátis, com ingresso pelo Sympla. O Cidade do Encanto também é de graça, com ingresso retirado na bilheteria ou no site do CCBB; um lote extra sai sábado às 9h."
