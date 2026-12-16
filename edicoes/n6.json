@@ -1,0 +1,690 @@
+{
+ "numero": 6,
+ "inicio": "2026-12-17",
+ "fim": "2026-12-20",
+ "semana": "Agenda de 17 a 20 de dezembro de 2026",
+ "abertura": "Calor e chuva até domingo, diz a previsão do tempo, essa ficção científica carioca. Seja qual for o enredo climático dos próximos dias, o sofá estará lá, de ar ligado e persiana fechada, fazendo propostas. Antes de aceitar, veja as contraofertas. Hoje, a Junta Local monta sua feira de Natal no CCBB, catorze cantoras homenageiam a professora Amélia Rabello na Casa do Choro e a Orquestra Sinfônica da UFRJ toca Mozart de graça numa igreja do Centro. Sexta, um show lembra os 40 anos sem Nelson Cavaquinho, e a Companhia Ensaio Aberto apresenta *Berlin Kabarett*, cabaré com textos de Bertolt Brecht e canções de Kurt Weill. Sábado, a Cinemateca do MAM exibe Buster Keaton boxeando e no Museu do Amanhã um quarteto toca Hans Zimmer à luz de mil velinhas que, por misericórdia, são elétricas. Domingo, o Grupo CRIA canta para crianças no terraço do MIS, de graça.",
+ "frase": {
+  "texto": "\"Ao vencedor, as velas de LED.\"",
+  "autor": "Machado de Assis"
+ },
+ "leitores": [],
+ "para_conferir": [
+  "Preço não confirmado: as sessões da Cinemateca do MAM, o show de Vidal Assis no Rival, Lenine no Jockey e a exposição do MAR. Confirme antes de ir.",
+  "*Berlin Kabarett* tem só 80 lugares; parte dos ingressos sai no dia, por ordem de chegada. Os shows do MIS são grátis, mas sujeitos à lotação. O Museu do Pontal fecha de 21/12 a 6/1."
+ ],
+ "notas_dia": {
+  "2026-12-17": "hoje"
+ },
+ "eventos": [
+  {
+   "dia": "2026-12-17",
+   "categoria": "Música",
+   "hora": "18h",
+   "hora_nota": "",
+   "retranca": "Música · Concerto",
+   "gratis": true,
+   "crianca": false,
+   "destaque": true,
+   "titulo": "Orquestra da UFRJ: Mozart e Ernani Aguiar",
+   "onde": "Igreja de São Francisco de Paula, Largo de São Francisco de Paula, Centro · hoje, 18h · grátis",
+   "texto": "André Cardoso rege orquestra, coros e quatro solistas nas *Vésperas solenes de um confessor*, de Mozart, e numa cantata de Natal de Ernani Aguiar. Igreja barroca, entrada franca.",
+   "inicio": "18:00",
+   "fim": "19:30",
+   "local": "Igreja de São Francisco de Paula, Centro",
+   "fonte": {
+    "url": "https://www.concerto.com.br/roteiros/2026-12-17"
+   },
+   "link_rotulo": "Programa",
+   "local_destaque": "São Francisco de Paula, Centro"
+  },
+  {
+   "dia": "2026-12-17",
+   "categoria": "Música",
+   "hora": "19h",
+   "hora_nota": "",
+   "retranca": "Música · Samba e choro",
+   "gratis": false,
+   "crianca": false,
+   "destaque": true,
+   "titulo": "Homenagem a Amélia Rabello na Casa do Choro",
+   "onde": "Casa do Choro, Rua da Carioca 38, Centro · hoje, 19h · R$ 80 (meia R$ 40), mais taxa",
+   "texto": "Catorze cantoras da primeira turma de canto da Escola Portátil de Música, aberta em 2006, celebram os 20 anos do curso e a professora Amélia Rabello, com Miguel Rabello ao violão.",
+   "inicio": "19:00",
+   "fim": "20:30",
+   "local": "Casa do Choro, Rua da Carioca 38, Centro",
+   "fonte": {
+    "url": "https://www.sympla.com.br/evento/20-anos-do-curso-de-canto-da-epm-homenagem-a-amelia-rabello-casa-do-choro/3661322"
+   },
+   "link_rotulo": "Ingressos",
+   "local_destaque": "Casa do Choro, Centro"
+  },
+  {
+   "dia": "2026-12-17",
+   "categoria": "Cinema",
+   "hora": "18h30",
+   "hora_nota": "",
+   "retranca": "Cinema · Clássico",
+   "gratis": false,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "*Agora seremos felizes*, de Vincente Minnelli",
+   "onde": "Cinemateca do MAM, Av. Infante Dom Henrique 85, Aterro do Flamengo · hoje, 18h30 · preço: confirme · livre",
+   "texto": "O musical de 1944 com Judy Garland, 113 minutos, na série Incontornáveis. Família, bonde e canção: Hollywood no auge do Technicolor.",
+   "inicio": "18:30",
+   "fim": "20:25",
+   "local": "Cinemateca do MAM, Av. Infante Dom Henrique 85, Aterro do Flamengo",
+   "fonte": {
+    "url": "https://mam.rio/cinemateca/agenda/este-mes/"
+   },
+   "link_rotulo": "Programação"
+  },
+  {
+   "dia": "2026-12-17",
+   "categoria": "Rua",
+   "hora": "12h",
+   "hora_nota": "",
+   "retranca": "Rua · Feira",
+   "gratis": true,
+   "crianca": false,
+   "destaque": true,
+   "titulo": "Junta Local de Natal no CCBB",
+   "onde": "Área externa do CCBB, Rua Primeiro de Março 66, Centro · hoje, 12h às 19h · grátis · livre",
+   "texto": "Feira de comida e presentes de quem faz, com cozinhas síria, venezuelana, nigeriana e argentina, e DJs do projeto REF Musical.",
+   "inicio": "12:00",
+   "fim": "19:00",
+   "local": "CCBB, Rua Primeiro de Março 66, Centro",
+   "fonte": {
+    "url": "https://ccbb.com.br/rio-de-janeiro/programacao/junta-local/"
+   },
+   "link_rotulo": "Página da feira",
+   "local_destaque": "CCBB, Centro"
+  },
+  {
+   "dia": "2026-12-17",
+   "categoria": "Música",
+   "hora": "19h30",
+   "hora_nota": "",
+   "retranca": "Música · MPB",
+   "gratis": false,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "Vidal Assis canta Emílio Santiago",
+   "onde": "Teatro Rival, Rua Álvaro Alvim 33, Cinelândia · hoje, 19h30 · preço: confirme",
+   "texto": "Show pelos 80 anos de Emílio Santiago, com participações de Theo Bial e Antônio Baldini. Repertório de quem fez a *Aquarela Brasileira* tocar em toda festa de família.",
+   "inicio": "19:30",
+   "fim": "21:00",
+   "local": "Teatro Rival, Cinelândia",
+   "fonte": {
+    "url": "https://bileto.sympla.com.br/event/129320"
+   },
+   "link_rotulo": "Ingressos"
+  },
+  {
+   "dia": "2026-12-17",
+   "categoria": "Música",
+   "hora": "20h",
+   "hora_nota": "",
+   "retranca": "Música · Sinfônica",
+   "gratis": false,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "OSB e OSB Jovem encerram a temporada",
+   "onde": "Cidade das Artes, Av. das Américas 5300, Barra · hoje e sexta, 20h · R$ 30 a R$ 60",
+   "texto": "Marcelo Lehninger rege as duas orquestras juntas: Brahms, a *Brasiliana nº 3* de Radamés Gnattali e a suíte de *O cavaleiro da rosa*, de Richard Strauss.",
+   "inicio": "20:00",
+   "fim": "22:00",
+   "local": "Cidade das Artes, Barra da Tijuca",
+   "fonte": {
+    "url": "https://www.concerto.com.br/roteiros/2026-12-17"
+   },
+   "link_rotulo": "Programa"
+  },
+  {
+   "dia": "2026-12-18",
+   "categoria": "Música",
+   "hora": "19h",
+   "hora_nota": "",
+   "retranca": "Música · Samba",
+   "gratis": false,
+   "crianca": false,
+   "destaque": true,
+   "titulo": "*Quando eu me chamar saudade*: 40 anos sem Nelson Cavaquinho",
+   "onde": "Caixa Cultural, Teatro Nelson Rodrigues, Centro · sexta e sábado, 19h; domingo, 18h · plateia R$ 40 (meia R$ 20); balcão R$ 30 (meia R$ 15)",
+   "texto": "Show em memória do compositor de *A flor e o espinho* e *Juízo final*, morto em 1986, que fez do cavaquinho e da voz rouca uma escola do samba da Mangueira.",
+   "inicio": "19:00",
+   "fim": "20:30",
+   "local": "Caixa Cultural, Centro",
+   "fonte": {
+    "url": "https://www.bilheteriadigital.com/quando-eu-me-chamar-saudade-40-anos-sem-nelson-cavaquinho-18-de-dezembro"
+   },
+   "link_rotulo": "Ingressos",
+   "local_destaque": "Caixa Cultural, Centro"
+  },
+  {
+   "dia": "2026-12-18",
+   "categoria": "Teatro",
+   "hora": "20h",
+   "hora_nota": "",
+   "retranca": "Teatro · Cabaré",
+   "gratis": false,
+   "crianca": false,
+   "destaque": true,
+   "titulo": "*Berlin Kabarett*, da Companhia Ensaio Aberto",
+   "onde": "Armazém da Utopia, Armazém 6, Av. Rodrigues Alves 299, Gamboa · sexta a domingo, 20h · R$ 60 (meia R$ 30) · 16 anos · 90 min",
+   "texto": "Luiz Fernando Lobo dirige um cabaré com textos de Bertolt Brecht e canções de Kurt Weill, na Berlim dos anos 1920. São só 80 lugares; o bar abre às 19h15 com música ao vivo.",
+   "inicio": "20:00",
+   "fim": "21:30",
+   "local": "Armazém da Utopia, Gamboa",
+   "fonte": {
+    "url": "https://www.sympla.com.br/evento/berlin-kabarett-da-companhia-ensaio-aberto-sexta-feira-18-de-dezembro/3642450"
+   },
+   "link_rotulo": "Ingressos",
+   "local_destaque": "Armazém da Utopia, Gamboa"
+  },
+  {
+   "dia": "2026-12-18",
+   "categoria": "Música",
+   "hora": "20h",
+   "hora_nota": "",
+   "retranca": "Música · MPB",
+   "gratis": false,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "Lenine: *EITA!*",
+   "onde": "Brava Arena Jockey, Praça Santos Dumont 31, Gávea · sexta, 20h (portões às 18h) · preço: confirme",
+   "texto": "O pernambucano traz ao Jockey a turnê *EITA!*.",
+   "inicio": "20:00",
+   "fim": "22:00",
+   "local": "Brava Arena Jockey, Gávea",
+   "fonte": {
+    "url": "https://riotur.rio/evento-calendario/lenine-na-brava-arena-jockey/"
+   },
+   "link_rotulo": "Página do show"
+  },
+  {
+   "dia": "2026-12-18",
+   "categoria": "Música",
+   "hora": "19h",
+   "hora_nota": "",
+   "retranca": "Música · Rock",
+   "gratis": false,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "Mombojó",
+   "onde": "Galpão Ladeira das Artes, Cosme Velho · sexta, 19h · a partir de R$ 50",
+   "texto": "A banda pernambucana toca num galpão no pé da ladeira do Cosme Velho.",
+   "inicio": "19:00",
+   "fim": "21:00",
+   "local": "Galpão Ladeira das Artes, Cosme Velho",
+   "fonte": {
+    "url": "https://tasendo.com.br/rio-de-janeiro/festas/mombojo-no-rio-de-janeiro"
+   },
+   "link_rotulo": "Ingressos"
+  },
+  {
+   "dia": "2026-12-18",
+   "categoria": "Música",
+   "hora": "19h",
+   "hora_nota": "",
+   "retranca": "Música · Samba",
+   "gratis": false,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "MulheRio do Samba, com Clarisse Grova",
+   "onde": "Glorioso Cultural, Rua do Catete 97, Catete · sexta, 19h · a partir de R$ 28,99",
+   "texto": "Roda comandada por mulheres, com a cantora Clarisse Grova à frente.",
+   "inicio": "19:00",
+   "fim": "22:00",
+   "local": "Glorioso Cultural, Catete",
+   "fonte": {
+    "url": "https://www.sympla.com.br/evento/mulherio-do-samba-comandado-por-clarisse-grova/3670041"
+   },
+   "link_rotulo": "Ingressos"
+  },
+  {
+   "dia": "2026-12-18",
+   "categoria": "Música",
+   "hora": "20h",
+   "hora_nota": "",
+   "retranca": "Música · Canção",
+   "gratis": false,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "Kay Lyra no Beco das Garrafas",
+   "onde": "Little Club, Beco das Garrafas, Rua Duvivier 37, Copacabana · sexta, 20h · R$ 80",
+   "texto": "A cantora no beco onde a bossa nova aprendeu a falar baixo. A sala é minúscula: quem chega cedo escolhe a mesa.",
+   "inicio": "20:00",
+   "fim": "21:30",
+   "local": "Beco das Garrafas, Copacabana",
+   "fonte": {
+    "url": "https://becodasgarrafas.com.br/principal/events/"
+   },
+   "link_rotulo": "Agenda da casa"
+  },
+  {
+   "dia": "2026-12-18",
+   "categoria": "Rua",
+   "hora": "19h",
+   "hora_nota": "",
+   "retranca": "Rua · Samba",
+   "gratis": false,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "Palma di Mão no Passeio Público",
+   "onde": "Passeio Público, Lapa · sexta, 19h · a partir de R$ 13,99",
+   "texto": "Ramon Ramos e convidados fazem roda no jardim mais antigo do Rio, debaixo das árvores. Sexta à noite, ao ar livre, é o que o calor pede.",
+   "inicio": "19:00",
+   "fim": "22:00",
+   "local": "Passeio Público, Lapa",
+   "fonte": {
+    "url": "https://www.sympla.com.br/evento/palma-di-mao-ramon-ramos-convidados-lapa/3675263"
+   },
+   "link_rotulo": "Ingressos"
+  },
+  {
+   "dia": "2026-12-19",
+   "categoria": "Infantil",
+   "hora": "15h50",
+   "hora_nota": "",
+   "retranca": "Infantil · Cinema mudo",
+   "gratis": false,
+   "crianca": true,
+   "destaque": true,
+   "titulo": "Buster Keaton no ringue: *Boxe por amor*",
+   "onde": "Cinemateca do MAM, Av. Infante Dom Henrique 85, Aterro do Flamengo · sábado, 15h50 · preço: confirme · livre · 77 min",
+   "texto": "Comédia muda de 1926 em que Keaton, rico e mimado, finge ser boxeador para impressionar a noiva. Bom jeito de estrear criança no cinema sem diálogo.",
+   "inicio": "15:50",
+   "fim": "17:10",
+   "local": "Cinemateca do MAM, Av. Infante Dom Henrique 85, Aterro do Flamengo",
+   "fonte": {
+    "url": "https://mam.rio/cinemateca/agenda/este-mes/"
+   },
+   "link_rotulo": "Programação",
+   "local_destaque": "Cinemateca do MAM"
+  },
+  {
+   "dia": "2026-12-19",
+   "categoria": "Música",
+   "hora": "19h",
+   "hora_nota": "",
+   "retranca": "Música · Samba",
+   "gratis": false,
+   "crianca": false,
+   "destaque": true,
+   "titulo": "Baile de Quintal do Moyseis Marques",
+   "onde": "Glorioso Cultural, Rua do Catete 97, Catete · sábado, 19h à 1h · R$ 20 a R$ 40",
+   "texto": "O sambista toca violão, cavaco, berimbau e tamborim, com quarteto, num repertório de ijexás, baiões, xotes e sambas, incluindo parcerias com Moacyr Luz, Nei Lopes e Luiz Antônio Simas.",
+   "inicio": "19:00",
+   "fim": "23:00",
+   "local": "Glorioso Cultural, Catete",
+   "fonte": {
+    "url": "https://www.sympla.com.br/evento/baile-de-quintal-do-moyseis-marques-no-glorioso-cultural-19-12/3675930"
+   },
+   "link_rotulo": "Ingressos",
+   "local_destaque": "Glorioso Cultural, Catete"
+  },
+  {
+   "dia": "2026-12-19",
+   "categoria": "Cinema",
+   "hora": "17h30",
+   "hora_nota": "",
+   "retranca": "Cinema · Centenário Jacques Rozier",
+   "gratis": false,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "*Os náufragos da Ilha da Tartaruga*, de Jacques Rozier",
+   "onde": "Cinemateca do MAM, Av. Infante Dom Henrique 85, Aterro do Flamengo · sábado, 17h30 · preço: confirme · 12 anos · 145 min",
+   "texto": "Comédia de 1976 sobre um pacote turístico de aventura que dá errado, com Pierre Richard e, no elenco, o percussionista Naná Vasconcelos.",
+   "inicio": "17:30",
+   "fim": "19:55",
+   "local": "Cinemateca do MAM, Av. Infante Dom Henrique 85, Aterro do Flamengo",
+   "fonte": {
+    "url": "https://mam.rio/cinemateca/agenda/este-mes/"
+   },
+   "link_rotulo": "Programação"
+  },
+  {
+   "dia": "2026-12-19",
+   "categoria": "Música",
+   "hora": "19h",
+   "hora_nota": "",
+   "retranca": "Música · Tributo",
+   "gratis": true,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "Flores Astrais: Secos & Molhados no MIS",
+   "onde": "Terraço do MIS, Av. Atlântica, Copacabana · sábado, 19h · grátis, sujeito à lotação",
+   "texto": "Espetáculo cênico-musical que revisita a fase clássica do trio de Ney Matogrosso, João Ricardo e Gerson Conrad.",
+   "inicio": "19:00",
+   "fim": "20:30",
+   "local": "Museu da Imagem e do Som, Copacabana",
+   "fonte": {
+    "url": "https://riotur.rio/evento-calendario/temporada-de-encontros-e-memorias-tem-com-flores-astrais-no-museu-da-imagem-e-do-som/"
+   },
+   "link_rotulo": "Página do show"
+  },
+  {
+   "dia": "2026-12-19",
+   "categoria": "Rua",
+   "hora": "13h",
+   "hora_nota": "",
+   "retranca": "Rua · Feira",
+   "gratis": true,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "Feira das Yabás no CCBB",
+   "onde": "Praça da Pira, CCBB, Rua Primeiro de Março 66, Centro · sábado, 13h às 20h · grátis · livre",
+   "texto": "A tradicional feira de comida e música volta à área externa do CCBB.",
+   "inicio": "13:00",
+   "fim": "20:00",
+   "local": "CCBB, Centro",
+   "fonte": {
+    "url": "https://ccbb.com.br/rio-de-janeiro/programacao/feira-das-yabas/"
+   },
+   "link_rotulo": "Página da feira"
+  },
+  {
+   "dia": "2026-12-19",
+   "categoria": "Rua",
+   "hora": "18h",
+   "hora_nota": "",
+   "retranca": "Rua · Concerto",
+   "gratis": true,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "Orquestra do Forte de Copacabana",
+   "onde": "Forte de Copacabana, Praça Coronel Eugênio Franco 1, Copacabana · sábado, 18h · grátis",
+   "texto": "Programa natalino ao ar livre, na ponta da praia, na hora em que o sol dá trégua.",
+   "inicio": "18:00",
+   "fim": "19:30",
+   "local": "Forte de Copacabana",
+   "fonte": {
+    "url": "https://www.concerto.com.br/roteiros/2026-12-19"
+   },
+   "link_rotulo": "Programa"
+  },
+  {
+   "dia": "2026-12-19",
+   "categoria": "Música",
+   "hora": "20h",
+   "hora_nota": "",
+   "retranca": "Música · Trilha sonora",
+   "gratis": false,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "Candlelight: o melhor de Hans Zimmer",
+   "onde": "Museu do Amanhã, Praça Mauá 1, Centro · sábado, 20h · a partir de R$ 62,50",
+   "texto": "Quarteto de cordas à luz de velas toca trilhas de Hans Zimmer.",
+   "inicio": "20:00",
+   "fim": "21:00",
+   "local": "Museu do Amanhã, Centro",
+   "fonte": {
+    "url": "https://feverup.com/m/141393"
+   },
+   "link_rotulo": "Ingressos"
+  },
+  {
+   "dia": "2026-12-20",
+   "categoria": "Infantil",
+   "hora": "17h",
+   "hora_nota": "",
+   "retranca": "Infantil · Música",
+   "gratis": true,
+   "crianca": true,
+   "destaque": true,
+   "titulo": "Grupo CRIA no terraço do MIS",
+   "onde": "Terraço do MIS, Av. Atlântica, Copacabana · domingo, 17h · grátis, sujeito à lotação",
+   "texto": "Show para crianças e famílias no terraço do MIS, com vista para Copacabana. Programa de fim de tarde para quem conseguiu tirar o filho da praia.",
+   "inicio": "17:00",
+   "fim": "18:00",
+   "local": "Museu da Imagem e do Som, Copacabana",
+   "fonte": {
+    "url": "https://cultura.rj.gov.br/governo-do-estado-promove-mes-de-shows-programacao-especial-e-outras-atividades-culturais-no-mis-copacabana/"
+   },
+   "link_rotulo": "Programação",
+   "local_destaque": "MIS, Copacabana"
+  },
+  {
+   "dia": "2026-12-20",
+   "categoria": "Música",
+   "hora": "12h30",
+   "hora_nota": "",
+   "retranca": "Música · Concerto",
+   "gratis": true,
+   "crianca": false,
+   "destaque": true,
+   "titulo": "Trio Laetare na Glória do Outeiro",
+   "onde": "Igreja de Nossa Senhora da Glória do Outeiro, Glória · domingo, 12h30 · grátis",
+   "texto": "Concerto de Natal numa das igrejas mais bonitas do Rio, no alto do morro da Glória.",
+   "inicio": "12:30",
+   "fim": "13:30",
+   "local": "Igreja da Glória do Outeiro",
+   "fonte": {
+    "url": "https://www.concerto.com.br/roteiros/2026-12-20"
+   },
+   "link_rotulo": "Programa",
+   "local_destaque": "Glória do Outeiro"
+  },
+  {
+   "dia": "2026-12-20",
+   "categoria": "Rua",
+   "hora": "13h",
+   "hora_nota": "",
+   "retranca": "Rua · Samba",
+   "gratis": true,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "Gloriosa Roda de Samba",
+   "onde": "Praça Edson Cortes, Glória · domingo, 13h · grátis",
+   "texto": "Roda na praça, de graça, para emendar com o concerto da Glória do Outeiro, ali em cima.",
+   "inicio": "13:00",
+   "fim": "17:00",
+   "local": "Praça Edson Cortes, Glória",
+   "fonte": {
+    "url": "https://tasendo.com.br/rio-de-janeiro/festas/gloriosa-roda-de-samba-20-12-26"
+   },
+   "link_rotulo": "Página da roda"
+  },
+  {
+   "dia": "2026-12-20",
+   "categoria": "Infantil",
+   "hora": "15h",
+   "hora_nota": "",
+   "retranca": "Infantil · Concerto",
+   "gratis": false,
+   "crianca": true,
+   "destaque": false,
+   "titulo": "*Natal do Bita*, com a Orquestra Petrobras Sinfônica",
+   "onde": "Vivo Rio, Av. Infante Dom Henrique 85, Aterro do Flamengo · domingo, 15h · R$ 99 a R$ 330",
+   "texto": "A orquestra toca as canções do Mundo Bita, os desenhos que embalam a primeira infância.",
+   "inicio": "15:00",
+   "fim": "16:30",
+   "local": "Vivo Rio, Aterro do Flamengo",
+   "fonte": {
+    "url": "https://www.concerto.com.br/roteiros/2026-12-20"
+   },
+   "link_rotulo": "Programa"
+  },
+  {
+   "dia": "2026-12-20",
+   "categoria": "Cinema",
+   "hora": "16h10",
+   "hora_nota": "",
+   "retranca": "Cinema · Inéditos",
+   "gratis": false,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "*Fúria estilhaçada*, de Takeshi Kitano",
+   "onde": "Cinemateca do MAM, Av. Infante Dom Henrique 85, Aterro do Flamengo · domingo, 16h10 · preço: confirme · 16 anos · 62 min",
+   "texto": "Filme de 2024 em que Kitano faz um matador de aluguel obrigado a virar informante da polícia; na segunda metade, o filme ri de si mesmo.",
+   "inicio": "16:10",
+   "fim": "17:15",
+   "local": "Cinemateca do MAM, Av. Infante Dom Henrique 85, Aterro do Flamengo",
+   "fonte": {
+    "url": "https://mam.rio/cinemateca/agenda/este-mes/"
+   },
+   "link_rotulo": "Programação"
+  },
+  {
+   "dia": "2026-12-20",
+   "categoria": "Cinema",
+   "hora": "17h40",
+   "hora_nota": "",
+   "retranca": "Cinema · Centenário Jacques Rozier",
+   "gratis": false,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "*O expresso Maine Ocean*, de Jacques Rozier",
+   "onde": "Cinemateca do MAM, Av. Infante Dom Henrique 85, Aterro do Flamengo · domingo, 17h40 · preço: confirme · 12 anos · 136 min",
+   "texto": "Comédia de 1986: dois fiscais de trem, uma passageira brasileira e uma advogada acabam numa ilha da Vendeia.",
+   "inicio": "17:40",
+   "fim": "20:00",
+   "local": "Cinemateca do MAM, Av. Infante Dom Henrique 85, Aterro do Flamengo",
+   "fonte": {
+    "url": "https://mam.rio/cinemateca/agenda/este-mes/"
+   },
+   "link_rotulo": "Programação"
+  },
+  {
+   "dia": "2026-12-20",
+   "categoria": "Música",
+   "hora": "21h",
+   "hora_nota": "",
+   "retranca": "Música · Jazz",
+   "gratis": false,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "Marvio Ciribelli toca Sérgio Mendes e Chico Buarque",
+   "onde": "Bottle's Bar, Beco das Garrafas, Rua Duvivier 37, Copacabana · domingo, 21h · R$ 80",
+   "texto": "O pianista e convidados num tributo duplo, no beco onde Sérgio Mendes começou.",
+   "inicio": "21:00",
+   "fim": "22:30",
+   "local": "Beco das Garrafas, Copacabana",
+   "fonte": {
+    "url": "https://becodasgarrafas.com.br/principal/events/"
+   },
+   "link_rotulo": "Agenda da casa"
+  },
+  {
+   "dia": null,
+   "categoria": "Cinema",
+   "hora": "Qui a dom",
+   "hora_nota": "",
+   "retranca": "Cinema · Estreia",
+   "gratis": false,
+   "crianca": false,
+   "destaque": true,
+   "titulo": "*Covarde*",
+   "onde": "Estação Rio (15h50 e 18h30), Estação Gávea (15h55 e 20h55), Belas Artes Botafogo (20h50) e CineCarioca José Wilker (20h) · qui a dom · R$ 41 a R$ 80 · 16 anos · 127 min",
+   "texto": "O novo de Lukas Dhont, diretor de *Close*: em 1916, um soldado belga se junta a uma trupe de teatro para não enlouquecer nas trincheiras.",
+   "inicio": "18:30",
+   "fim": "20:40",
+   "local": "Estação Claro Rio, Botafogo",
+   "fonte": {
+    "url": "https://www.ingresso.com/filme/covarde?city=rio-de-janeiro"
+   },
+   "link_rotulo": "Sessões"
+  },
+  {
+   "dia": null,
+   "categoria": "Cinema",
+   "hora": "Qui a dom",
+   "hora_nota": "",
+   "retranca": "Cinema · Estreia",
+   "gratis": false,
+   "crianca": false,
+   "destaque": true,
+   "titulo": "*Cavalo Selvagem Nove*",
+   "onde": "Estação Gávea (15h50; sáb e dom, também 11h) e Estação Rio (13h30; qui, também 21h10) · R$ 23 a R$ 80 · 16 anos · 116 min",
+   "texto": "O novo de Martin McDonagh, diretor de *Os Banshees de Inisherin* e *Três Anúncios para um Crime*.",
+   "inicio": "15:50",
+   "fim": "17:50",
+   "local": "Estação Claro Gávea",
+   "fonte": {
+    "url": "https://www.ingresso.com/filme/cavalo-selvagem-nove?city=rio-de-janeiro"
+   },
+   "link_rotulo": "Sessões"
+  },
+  {
+   "dia": null,
+   "categoria": "Cinema",
+   "hora": "Qui a dom",
+   "hora_nota": "",
+   "retranca": "Cinema · Mostra",
+   "gratis": false,
+   "crianca": false,
+   "destaque": true,
+   "titulo": "Mostra HoHoHo nos cinemas Estação",
+   "onde": "Estação Rio e Estação Gávea · até 27/12 · R$ 23 · *Minha noite com ela*: Rio sex 16h20, Gávea sáb 21h; *Brazil*: Gávea sex 21h, Rio sáb 11h; *A vida de Brian*: Rio qui 16h20 e dom 21h; *Milagre na Rua 34*: Rio qui 21h e sáb 16h20",
+   "texto": "Clássicos de fim de ano a preço de matinê, de Eric Rohmer a Terry Gilliam. *Minha noite com ela* se passa no Natal e ainda é o melhor argumento a favor de conversar sobre Pascal.",
+   "inicio": "16:20",
+   "fim": "18:10",
+   "local": "Estação Claro Rio, Botafogo",
+   "fonte": {
+    "url": "https://www.ingresso.com/filme/minha-noite-com-ela?city=rio-de-janeiro"
+   },
+   "link_rotulo": "Sessões"
+  },
+  {
+   "dia": null,
+   "categoria": "Exposição",
+   "hora": "Ter a dom",
+   "hora_nota": "",
+   "retranca": "Exposição · Coleção",
+   "gratis": false,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "*Pluralidades Insulares*, no MAR",
+   "onde": "Museu de Arte do Rio, Praça Mauá 5, Centro · preço e horário: confirme · até 28/2",
+   "texto": "Primeira vez no Brasil da coleção de arte do Banco Interamericano de Desenvolvimento: 115 obras de 28 países, de Diego Rivera a Olga de Amaral.",
+   "inicio": "10:00",
+   "fim": "12:00",
+   "local": "Museu de Arte do Rio, Centro",
+   "fonte": {
+    "url": "https://artequeacontece.com.br/evento/pluralidades-insulares-no-museu-de-arte-do-rio/"
+   },
+   "link_rotulo": "Página da exposição"
+  },
+  {
+   "dia": null,
+   "categoria": "Exposição",
+   "hora": "Qui a ter",
+   "hora_nota": "",
+   "retranca": "Exposição · Cidade",
+   "gratis": false,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "*Providência 130*, no Museu do Amanhã",
+   "onde": "Museu do Amanhã, Praça Mauá 1, Centro · quinta a terça, 10h às 18h (última entrada 17h) · R$ 20 a R$ 40",
+   "texto": "Feita com moradores do Morro da Providência, a primeira favela do Rio, a exposição reúne trajetórias e memórias de quem vive lá.",
+   "inicio": "10:00",
+   "fim": "12:00",
+   "local": "Museu do Amanhã, Centro",
+   "fonte": {
+    "url": "https://museudoamanha.org.br/exposicoes/agora"
+   },
+   "link_rotulo": "Página da exposição"
+  },
+  {
+   "dia": null,
+   "categoria": "Exposição",
+   "hora": "Qui a dom",
+   "hora_nota": "",
+   "retranca": "Exposição · Últimos dias do ano",
+   "gratis": true,
+   "crianca": true,
+   "destaque": false,
+   "titulo": "Museu do Pontal fecha para férias",
+   "onde": "Museu do Pontal, Barra da Tijuca · quinta a domingo, 10h às 18h · grátis · fecha de 21/12 a 6/1",
+   "texto": "Domingo é o último dia do ano para ver *Festas, sambas e outros carnavais* e o acervo de arte popular.",
+   "inicio": "10:00",
+   "fim": "12:00",
+   "local": "Museu do Pontal, Barra da Tijuca",
+   "fonte": {
+    "url": "https://museudopontal.org.br/exposicao/festas-sambas-e-outros-carnavais/"
+   },
+   "link_rotulo": "Página da exposição"
+  }
+ ]
+}

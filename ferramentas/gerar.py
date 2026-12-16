@@ -45,6 +45,11 @@ def rico(x):
     return re.sub(r"\*([^*]+)\*", r"<em>\1</em>", esc(x))
 
 
+def limpo(x):
+    """Tira os asteriscos de itálico (para agenda e WhatsApp, que não têm itálico)."""
+    return (x or "").replace("*", "")
+
+
 def attr(x):
     return html.escape(x or "", quote=True)
 
@@ -98,15 +103,15 @@ def link_agenda(e, d, site):
         h, m = map(int, e["inicio"].split(":"))
         b = f"{min(h + 2, 23):02d}{m:02d}00"
     ds = d.strftime("%Y%m%d")
-    det = f"{e['titulo']}\n{e['onde']}\n\nMais informações: {e['fonte']['url']}\n\nDo guia MigShow: {site}"
-    q = U.urlencode({"action": "TEMPLATE", "text": e["titulo"], "dates": f"{ds}T{a}/{ds}T{b}",
+    det = f"{limpo(e['titulo'])}\n{limpo(e['onde'])}\n\nMais informações: {e['fonte']['url']}\n\nDo guia MigShow: {site}"
+    q = U.urlencode({"action": "TEMPLATE", "text": limpo(e["titulo"]), "dates": f"{ds}T{a}/{ds}T{b}",
                      "ctz": "America/Sao_Paulo", "location": e["local"], "details": det}, safe="/:")
     return "https://calendar.google.com/calendar/render?" + q
 
 
 def link_whatsapp(e, d, site):
     quando = f"{d.day:02d}/{d.month:02d}, {e['hora']}" if e.get("dia") else "em cartaz"
-    txt = f"{e['titulo']} · {e['local']} · {quando} · {e['fonte']['url']} (do guia MigShow: {site})"
+    txt = f"{limpo(e['titulo'])} · {e['local']} · {quando} · {e['fonte']['url']} (do guia MigShow: {site})"
     return "https://wa.me/?text=" + U.quote(txt, safe="/:")
 
 
@@ -127,8 +132,8 @@ def card(e, n, ini, site):
     sm = f"<small>{esc(e['hora_nota'])}</small>" if e.get("hora_nota") else ""
     rot = e.get("link_rotulo") or ("Buscar informações" if e.get("sem_pagina") else "Página do evento")
     return (f'  <article class="{cls}"{idd}{at}><div class="t">{esc(e["hora"])}{sm}</div><div class="b">\n'
-            f'    <p class="k">{k}</p>\n    <h3>{esc(e["titulo"])}</h3>\n'
-            f'    <p class="w">{esc(e["onde"])}</p>\n    <p class="s">{rico(e["texto"])}</p>\n'
+            f'    <p class="k">{k}</p>\n    <h3>{rico(e["titulo"])}</h3>\n'
+            f'    <p class="w">{rico(e["onde"])}</p>\n    <p class="s">{rico(e["texto"])}</p>\n'
             f'    <a class="go" href="{attr(url)}" target="_blank" rel="noopener">{esc(rot)} ↗</a>\n'
             f'    <p class="acts"><a class="cal" href="{attr(link_agenda(e, d, site))}" target="_blank" rel="noopener">+ Agenda</a>'
             f'<a class="wa" href="{attr(link_whatsapp(e, d, site))}" target="_blank" rel="noopener">WhatsApp</a></p></div></article>')
@@ -165,7 +170,7 @@ def conteudo(ed, site):
             ult = g
         hv = f' <small class="hv">· {esc(e["local_destaque"])}</small>' if e.get("local_destaque") else ""
         hora = f'<span>{esc(e["hora"])}</span>' if g else ""
-        li += f'<li><a href="#dest-{n}">{hora}{esc(e["titulo"])}{hv}</a></li>'
+        li += f'<li><a href="#dest-{n}">{hora}{rico(e["titulo"])}{hv}</a></li>'
     secs = [(d.isoformat(), f"d-{d.day:02d}-{d.month:02d}") for d in dias] + [(None, "d-cartaz")]
     presentes = [s for s in secs if any(e.get("dia") == s[0] for e in evs)]
     nav = "".join(f'<a href="#{sid}">{DIAS_C[dia(k).weekday()] + " " + str(dia(k).day) if k else "Em cartaz"}</a>'
