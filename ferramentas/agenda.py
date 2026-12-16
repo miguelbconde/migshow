@@ -32,11 +32,11 @@ def main():
             dia = e["dia"]
             h, m = map(int, e["inicio"].split(":"))
             fim_h = e.get("fim") or f"{min(h + 2, 23):02d}:{m:02d}"
-            ev = {"summary": e["titulo"], "location": e["local"], "description": desc,
+            ev = {"summary": e["titulo"].replace("*", ""), "location": e["local"], "description": desc.replace("*", ""),
                   "startTime": f"{dia}T{e['inicio']}:00", "endTime": f"{dia}T{fim_h}:00", "allDay": False}
         else:
             d = sabado.isoformat()
-            ev = {"summary": e["titulo"], "location": e["local"], "description": "Em cartaz. " + desc,
+            ev = {"summary": e["titulo"].replace("*", ""), "location": e["local"], "description": "Em cartaz. " + desc.replace("*", ""),
                   "startTime": d, "endTime": (sabado + timedelta(1)).isoformat(), "allDay": True}
         out.append({**ev, "calendarId": CAL["tudo"]})
         if e.get("destaque"):
