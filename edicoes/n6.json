@@ -3,7 +3,7 @@
  "inicio": "2026-12-17",
  "fim": "2026-12-20",
  "semana": "Agenda de 17 a 20 de dezembro de 2026",
- "abertura": "Calor e chuva até domingo, diz a previsão do tempo, essa ficção científica carioca. Seja qual for o enredo climático dos próximos dias, o sofá estará lá, de ar ligado e persiana fechada, fazendo propostas. Antes de aceitar, veja as contraofertas. Hoje, a Junta Local monta sua feira de Natal no CCBB, catorze cantoras homenageiam a professora Amélia Rabello na Casa do Choro e a Orquestra Sinfônica da UFRJ toca Mozart de graça numa igreja do Centro. Sexta, um show lembra os 40 anos sem Nelson Cavaquinho, e a Companhia Ensaio Aberto apresenta *Berlin Kabarett*, espetáculo a partir de textos de Bertolt Brecht e canções de Kurt Weill. Sábado, a Cinemateca do MAM exibe Buster Keaton boxeando e no Museu do Amanhã um quarteto toca Hans Zimmer à luz de mil velinhas que, por misericórdia, são elétricas. Domingo, o Grupo CRIA canta para crianças no terraço do MIS, de graça.",
+ "abertura": "Calor e chuva até domingo, diz a previsão do tempo, essa ficção científica carioca. Seja qual for o enredo climático dos próximos dias, o sofá estará lá, de ar ligado e persiana fechada, fazendo propostas. Antes de aceitar, veja as contraofertas. Hoje, catorze cantoras homenageiam a professora Amélia Rabello na Casa do Choro, e a Orquestra Sinfônica da UFRJ toca Mozart de graça numa igreja do Centro. Sexta, o grupo Afrotelúricos canta vissungos e jongo em Santa Teresa, e a banda pernambucana Mombojó toca no Cosme Velho; até domingo, *O Natal da Gente* ocupa de graça a Praça Tiradentes. Sábado, a Cinemateca do MAM exibe Buster Keaton boxeando, e no Museu do Amanhã um quarteto toca Hans Zimmer à luz de mil velinhas que, por misericórdia, são elétricas. Domingo, o Grupo CRIA canta para crianças no terraço do MIS, de graça.",
  "frase": {
   "texto": "\"Ao vencedor, as velas de LED.\"",
   "autor": "Machado de Assis"
@@ -11,7 +11,7 @@
  "leitores": [],
  "para_conferir": [
   "Preço não confirmado: as sessões da Cinemateca do MAM, o show de Vidal Assis no Rival e Lenine no Jockey. Confirme antes de ir.",
-  "Sem página própria na internet: os Afrotelúricos, *O Natal da Gente*, *Baby Rei*, as oficinas no Museu Histórico da Cidade e a Feira Crespa. Os dados vêm da programação da Secretaria Municipal de Cultura; confira com a casa.",
+  "Sem página própria na internet: *O Natal da Gente*, as oficinas no Museu Histórico da Cidade e a Feira Crespa. Os dados vêm da programação da Secretaria Municipal de Cultura; confira com a casa.",
   "*Berlin Kabarett* tem só 80 lugares; parte dos ingressos sai no dia, por ordem de chegada. Os shows do MIS são grátis, mas sujeitos à lotação. O Museu do Pontal fecha de 21/12 a 6/1."
  ],
  "notas_dia": {
@@ -164,27 +164,6 @@
   },
   {
    "dia": "2026-12-18",
-   "categoria": "Teatro",
-   "hora": "20h",
-   "hora_nota": "",
-   "retranca": "Teatro · Cabaré",
-   "gratis": false,
-   "crianca": false,
-   "destaque": true,
-   "titulo": "*Berlin Kabarett*, da Companhia Ensaio Aberto",
-   "onde": "Armazém da Utopia, Armazém 6, Av. Rodrigues Alves 299, Gamboa · sexta a domingo, 20h · R$ 60 (meia R$ 30) · 16 anos · 90 min",
-   "texto": "Criação da companhia, com dramaturgia e direção de Luiz Fernando Lobo, sobre textos de Bertolt Brecht e canções de Kurt Weill, que revisita os palcos da Berlim dos anos 1920. Só 80 lugares.",
-   "inicio": "20:00",
-   "fim": "21:30",
-   "local": "Armazém da Utopia, Gamboa",
-   "fonte": {
-    "url": "https://www.sympla.com.br/evento/berlin-kabarett-da-companhia-ensaio-aberto-sexta-feira-18-de-dezembro/3642450"
-   },
-   "link_rotulo": "Ingressos",
-   "local_destaque": "Armazém da Utopia, Gamboa"
-  },
-  {
-   "dia": "2026-12-18",
    "categoria": "Música",
    "hora": "20h",
    "hora_nota": "",
@@ -279,10 +258,9 @@
    "fim": "20:30",
    "local": "Teatro Municipal Ruth de Souza, Santa Teresa",
    "fonte": {
-    "url": "https://cultura.prefeitura.rio/"
+    "url": "https://bileto.sympla.com.br/event/130026"
    },
-   "sem_pagina": true,
-   "link_rotulo": "Secretaria de Cultura",
+   "link_rotulo": "Ingressos",
    "local_destaque": "Teatro Ruth de Souza, Santa Teresa"
   },
   {
@@ -305,6 +283,27 @@
    },
    "sem_pagina": true,
    "link_rotulo": "Secretaria de Cultura"
+  },
+  {
+   "dia": "2026-12-18",
+   "categoria": "Música",
+   "hora": "20h30",
+   "hora_nota": "",
+   "retranca": "Música · Rock",
+   "gratis": false,
+   "crianca": false,
+   "destaque": true,
+   "titulo": "Mombojó no Cosme Velho",
+   "onde": "Galpão Ladeira das Artes, Rua Conselheiro Lampreia 225, Cosme Velho · sexta, bar às 19h, show às 20h30 · R$ 40 a R$ 100",
+   "texto": "A banda pernambucana festeja 25 anos de carreira com a turnê do álbum *Solar*: as faixas novas e as que marcaram época, num galpão no Cosme Velho.",
+   "inicio": "20:30",
+   "fim": "23:00",
+   "local": "Galpão Ladeira das Artes, Cosme Velho",
+   "fonte": {
+    "url": "https://shotgun.live/pt-br/events/mombojo-no-rio-de-janeiro"
+   },
+   "link_rotulo": "Ingressos",
+   "local_destaque": "Galpão Ladeira das Artes, Cosme Velho"
   },
   {
    "dia": "2026-12-19",
@@ -533,26 +532,6 @@
   },
   {
    "dia": "2026-12-20",
-   "categoria": "Infantil",
-   "hora": "15h",
-   "hora_nota": "",
-   "retranca": "Infantil · Concerto",
-   "gratis": false,
-   "crianca": true,
-   "destaque": false,
-   "titulo": "*Natal do Bita*, com a Orquestra Petrobras Sinfônica",
-   "onde": "Vivo Rio, Av. Infante Dom Henrique 85, Aterro do Flamengo · domingo, 15h · R$ 99 a R$ 330",
-   "texto": "A orquestra toca as canções do Mundo Bita, os desenhos que embalam a primeira infância.",
-   "inicio": "15:00",
-   "fim": "16:30",
-   "local": "Vivo Rio, Aterro do Flamengo",
-   "fonte": {
-    "url": "https://www.concerto.com.br/roteiros/2026-12-20"
-   },
-   "link_rotulo": "Programa"
-  },
-  {
-   "dia": "2026-12-20",
    "categoria": "Cinema",
    "hora": "16h10",
    "hora_nota": "",
@@ -673,6 +652,27 @@
   },
   {
    "dia": null,
+   "categoria": "Teatro",
+   "hora": "Sex a dom",
+   "hora_nota": "",
+   "retranca": "Teatro · Cabaré",
+   "gratis": false,
+   "crianca": false,
+   "destaque": true,
+   "titulo": "*Berlin Kabarett*, da Companhia Ensaio Aberto",
+   "onde": "Armazém da Utopia, Armazém 6, Av. Rodrigues Alves 299, Gamboa · sexta a domingo, 20h · R$ 60 (meia R$ 30) · 16 anos · 90 min",
+   "texto": "Criação da companhia, com dramaturgia e direção de Luiz Fernando Lobo, sobre textos de Bertolt Brecht e canções de Kurt Weill, que revisita os palcos da Berlim dos anos 1920. Só 80 lugares.",
+   "inicio": "20:00",
+   "fim": "21:30",
+   "local": "Armazém da Utopia, Gamboa",
+   "fonte": {
+    "url": "https://www.sympla.com.br/evento/berlin-kabarett-da-companhia-ensaio-aberto-sexta-feira-18-de-dezembro/3642450"
+   },
+   "link_rotulo": "Ingressos",
+   "local_destaque": "Armazém da Utopia, Gamboa"
+  },
+  {
+   "dia": null,
    "categoria": "Rua",
    "hora": "Sex a dom",
    "hora_nota": "",
@@ -704,15 +704,14 @@
    "destaque": false,
    "titulo": "*Baby Rei*",
    "onde": "Teatro Municipal Ipanema Rubens Corrêa, Rua Prudente de Morais 824-A, Ipanema · quinta a sábado, 20h; domingo, 19h · R$ 30 a R$ 60 · 14 anos · até 20/12",
-   "texto": "Morta a mãe, dois irmãos têm de deixar a casa tomada por cupins; ele, ex-cover mirim de Roberto Carlos, mora no porão. Com Arthur Braganti, Cacá Ottoni e Guilherme Prates.",
+   "texto": "Morta a mãe, dois irmãos têm de deixar a casa tomada por cupins; ele, ex-cover mirim de Roberto Carlos, mora no porão. Texto de Guilherme Prates e Sofia Badim, que dirige.",
    "inicio": "20:00",
    "fim": "21:30",
    "local": "Teatro Municipal Ipanema, Ipanema",
    "fonte": {
-    "url": "https://cultura.prefeitura.rio/"
+    "url": "https://bileto.sympla.com.br/event/125553"
    },
-   "sem_pagina": true,
-   "link_rotulo": "Secretaria de Cultura"
+   "link_rotulo": "Ingressos"
   },
   {
    "dia": null,
