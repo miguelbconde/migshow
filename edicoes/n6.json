@@ -11,7 +11,7 @@
  "leitores": [],
  "para_conferir": [
   "Preço não confirmado: as sessões da Cinemateca do MAM, o show de Vidal Assis no Rival, Lenine no Jockey, o Terreiro de Crioulo e a peça no Teatro Poeira. Confirme antes de ir.",
-  "Sem página própria na internet: *O Natal da Gente*, as oficinas no Museu Histórico da Cidade e a Feira Crespa. Os dados vêm da programação da Secretaria Municipal de Cultura; confira com a casa.",
+  "Sem página própria na internet: as oficinas no Museu Histórico da Cidade e a Feira Crespa. Os dados vêm da programação da Secretaria Municipal de Cultura; confira com a casa.",
   "*Berlin Kabarett* tem só 80 lugares; parte dos ingressos sai no dia, por ordem de chegada. Os shows do MIS são grátis, mas sujeitos à lotação. O Museu do Pontal fecha de 21/12 a 6/1."
  ],
  "notas_dia": {
@@ -751,28 +751,6 @@
    },
    "link_rotulo": "Ingressos",
    "local_destaque": "Armazém da Utopia, Gamboa"
-  },
-  {
-   "dia": null,
-   "categoria": "Rua",
-   "hora": "Sex a dom",
-   "hora_nota": "",
-   "retranca": "Rua · Natal",
-   "gratis": true,
-   "crianca": false,
-   "destaque": true,
-   "titulo": "Feira *O Natal da Gente* na Praça Tiradentes",
-   "onde": "Teatro Municipal Carlos Gomes e Praça Tiradentes, Centro · sexta a domingo, a partir das 14h · grátis · livre",
-   "texto": "Feira de Natal da Secretaria de Cultura na praça, acompanhada de cortejo, oficinas, concerto, instalações e uma ceia coletiva gratuita no Teatro Carlos Gomes.",
-   "inicio": "14:00",
-   "fim": "18:00",
-   "local": "Teatro Municipal Carlos Gomes, Praça Tiradentes",
-   "fonte": {
-    "url": "https://cultura.prefeitura.rio/"
-   },
-   "sem_pagina": true,
-   "link_rotulo": "Secretaria de Cultura",
-   "local_destaque": "Praça Tiradentes, Centro"
   },
   {
    "dia": null,
