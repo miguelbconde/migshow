@@ -3,7 +3,7 @@
  "inicio": "2026-12-17",
  "fim": "2026-12-20",
  "semana": "Agenda de 17 a 20 de dezembro de 2026",
- "abertura": "Calor e chuva até domingo, diz a previsão do tempo, essa ficção científica carioca. Seja qual for o enredo climático dos próximos dias, o sofá estará lá, de ar ligado e persiana fechada, fazendo propostas. Antes de aceitar, veja as contraofertas. Hoje, o Glorioso, no Catete, faz o último baile de forró de pife do ano, e o Fundo de Quintal sobe ao palco do Bar da Lapa à meia-noite. Sexta, o grupo Afrotelúricos canta vissungos e jongo em Santa Teresa, e a banda pernambucana Mombojó toca no Cosme Velho; até domingo, *O Natal da Gente* ocupa de graça a Praça Tiradentes. Sábado, a Cinemateca do MAM exibe Buster Keaton boxeando, e no Museu do Amanhã um quarteto toca Hans Zimmer à luz de mil velinhas que, por misericórdia, são elétricas. Domingo, o Grupo CRIA canta para crianças no terraço do MIS, de graça.",
+ "abertura": "Calor e chuva até domingo, diz a previsão do tempo, essa ficção científica carioca. Seja qual for o enredo climático dos próximos dias, o sofá estará lá, de ar ligado e persiana fechada, fazendo propostas. Antes de aceitar, veja as contraofertas. Hoje, o Glorioso, no Catete, faz o último baile de forró de pife do ano, e o Fundo de Quintal toca no Bar da Lapa. Sexta, os Afrotelúricos cantam vissungos e jongo em Santa Teresa, e o Mombojó festeja 25 anos no Cosme Velho. Sábado, a Cinemateca do MAM exibe Buster Keaton boxeando, e no Museu do Amanhã um quarteto toca Hans Zimmer à luz de mil velinhas que, por misericórdia, são elétricas. Domingo, o Grupo CRIA canta para crianças no MIS, e o grupo afro Awurê faz festa de branco na Fundição. No Poeira, últimos dias do solo de Luiza Mariani dirigido por Bia Lessa.",
  "frase": {
   "texto": "\"Ao vencedor, as velas de LED.\"",
   "autor": "Machado de Assis"
@@ -761,9 +761,9 @@
    "gratis": true,
    "crianca": false,
    "destaque": true,
-   "titulo": "*O Natal da Gente* na Praça Tiradentes",
+   "titulo": "Feira *O Natal da Gente* na Praça Tiradentes",
    "onde": "Teatro Municipal Carlos Gomes e Praça Tiradentes, Centro · sexta a domingo, a partir das 14h · grátis · livre",
-   "texto": "A Secretaria de Cultura ocupa o teatro e a praça com cortejo, oficinas, feira, concerto, instalações e uma ceia coletiva gratuita.",
+   "texto": "Feira de Natal da Secretaria de Cultura na praça, acompanhada de cortejo, oficinas, concerto, instalações e uma ceia coletiva gratuita no Teatro Carlos Gomes.",
    "inicio": "14:00",
    "fim": "18:00",
    "local": "Teatro Municipal Carlos Gomes, Praça Tiradentes",
