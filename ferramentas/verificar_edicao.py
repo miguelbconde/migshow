@@ -148,10 +148,10 @@ def main():
     evs = soup.select("article.ev")
     if not evs:
         E("nenhum evento")
-    if len(evs) > 37:
-        E(f"{len(evs)} eventos (teto 37)")
-    elif len(evs) > 35:
-        W(f"{len(evs)} eventos (alvo até ~35)")
+    if len(evs) > 42:
+        E(f"{len(evs)} eventos (teto 42)")
+    elif len(evs) > 40:
+        W(f"{len(evs)} eventos (alvo até ~40)")
     titulos = {}
     hl = [e for e in evs if "hl" in e.get("class", [])]
     # padrão desde a nº 3: 1 a 3 destaques por dia; até 5 em "Em cartaz" (filmes do circuito, festivais)

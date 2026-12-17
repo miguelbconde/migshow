@@ -3,14 +3,14 @@
  "inicio": "2026-12-17",
  "fim": "2026-12-20",
  "semana": "Agenda de 17 a 20 de dezembro de 2026",
- "abertura": "Calor e chuva até domingo, diz a previsão do tempo, essa ficção científica carioca. Seja qual for o enredo climático dos próximos dias, o sofá estará lá, de ar ligado e persiana fechada, fazendo propostas. Antes de aceitar, veja as contraofertas. Hoje, catorze cantoras homenageiam a professora Amélia Rabello na Casa do Choro, e a Orquestra Sinfônica da UFRJ toca Mozart de graça numa igreja do Centro. Sexta, o grupo Afrotelúricos canta vissungos e jongo em Santa Teresa, e a banda pernambucana Mombojó toca no Cosme Velho; até domingo, *O Natal da Gente* ocupa de graça a Praça Tiradentes. Sábado, a Cinemateca do MAM exibe Buster Keaton boxeando, e no Museu do Amanhã um quarteto toca Hans Zimmer à luz de mil velinhas que, por misericórdia, são elétricas. Domingo, o Grupo CRIA canta para crianças no terraço do MIS, de graça.",
+ "abertura": "Calor e chuva até domingo, diz a previsão do tempo, essa ficção científica carioca. Seja qual for o enredo climático dos próximos dias, o sofá estará lá, de ar ligado e persiana fechada, fazendo propostas. Antes de aceitar, veja as contraofertas. Hoje, o Glorioso, no Catete, faz o último baile de forró de pife do ano, e o Fundo de Quintal sobe ao palco do Bar da Lapa à meia-noite. Sexta, o grupo Afrotelúricos canta vissungos e jongo em Santa Teresa, e a banda pernambucana Mombojó toca no Cosme Velho; até domingo, *O Natal da Gente* ocupa de graça a Praça Tiradentes. Sábado, a Cinemateca do MAM exibe Buster Keaton boxeando, e no Museu do Amanhã um quarteto toca Hans Zimmer à luz de mil velinhas que, por misericórdia, são elétricas. Domingo, o Grupo CRIA canta para crianças no terraço do MIS, de graça.",
  "frase": {
   "texto": "\"Ao vencedor, as velas de LED.\"",
   "autor": "Machado de Assis"
  },
  "leitores": [],
  "para_conferir": [
-  "Preço não confirmado: as sessões da Cinemateca do MAM, o show de Vidal Assis no Rival e Lenine no Jockey. Confirme antes de ir.",
+  "Preço não confirmado: as sessões da Cinemateca do MAM, o show de Vidal Assis no Rival, Lenine no Jockey, o Terreiro de Crioulo e a peça no Teatro Poeira. Confirme antes de ir.",
   "Sem página própria na internet: *O Natal da Gente*, as oficinas no Museu Histórico da Cidade e a Feira Crespa. Os dados vêm da programação da Secretaria Municipal de Cultura; confira com a casa.",
   "*Berlin Kabarett* tem só 80 lugares; parte dos ingressos sai no dia, por ordem de chegada. Os shows do MIS são grátis, mas sujeitos à lotação. O Museu do Pontal fecha de 21/12 a 6/1."
  ],
@@ -26,7 +26,7 @@
    "retranca": "Música · Concerto",
    "gratis": true,
    "crianca": false,
-   "destaque": true,
+   "destaque": false,
    "titulo": "Orquestra da UFRJ: Mozart e Ernani Aguiar",
    "onde": "Igreja de São Francisco de Paula, Largo de São Francisco de Paula, Centro · hoje, 18h · grátis",
    "texto": "André Cardoso rege orquestra, coros e quatro solistas nas *Vésperas solenes de um confessor*, de Mozart, e numa cantata de Natal de Ernani Aguiar. Igreja barroca, entrada franca.",
@@ -36,8 +36,7 @@
    "fonte": {
     "url": "https://www.concerto.com.br/roteiros/2026-12-17"
    },
-   "link_rotulo": "Programa",
-   "local_destaque": "São Francisco de Paula, Centro"
+   "link_rotulo": "Programa"
   },
   {
    "dia": "2026-12-17",
@@ -47,7 +46,7 @@
    "retranca": "Música · Samba e choro",
    "gratis": false,
    "crianca": false,
-   "destaque": true,
+   "destaque": false,
    "titulo": "Homenagem a Amélia Rabello na Casa do Choro",
    "onde": "Casa do Choro, Rua da Carioca 38, Centro · hoje, 19h · R$ 80 (meia R$ 40), mais taxa",
    "texto": "Catorze cantoras da primeira turma de canto da Escola Portátil de Música, aberta em 2006, celebram os 20 anos do curso e a professora Amélia Rabello, com Miguel Rabello ao violão.",
@@ -57,8 +56,7 @@
    "fonte": {
     "url": "https://www.sympla.com.br/evento/20-anos-do-curso-de-canto-da-epm-homenagem-a-amelia-rabello-casa-do-choro/3661322"
    },
-   "link_rotulo": "Ingressos",
-   "local_destaque": "Casa do Choro, Centro"
+   "link_rotulo": "Ingressos"
   },
   {
    "dia": "2026-12-17",
@@ -140,6 +138,48 @@
     "url": "https://www.concerto.com.br/roteiros/2026-12-17"
    },
    "link_rotulo": "Programa"
+  },
+  {
+   "dia": "2026-12-17",
+   "categoria": "Música",
+   "hora": "19h",
+   "hora_nota": "",
+   "retranca": "Música · Samba",
+   "gratis": false,
+   "crianca": false,
+   "destaque": true,
+   "titulo": "Fundo de Quintal no Bar da Lapa",
+   "onde": "Bar da Lapa, Av. Mem de Sá 69, Lapa · hoje: portas às 19h, roda com Favelou; Fundo de Quintal à meia-noite · R$ 30 a R$ 50, por lote",
+   "texto": "O grupo que fez escola no samba de quintal fecha a noite na Lapa; antes, roda de samba com o Favelou e DJs nos intervalos. Programa para quem aguenta até tarde.",
+   "inicio": "19:00",
+   "fim": "23:59",
+   "local": "Bar da Lapa, Lapa",
+   "fonte": {
+    "url": "https://www.sympla.com.br/evento/fundo-de-quintal-no-bar-da-lapa/3668512"
+   },
+   "link_rotulo": "Ingressos",
+   "local_destaque": "Bar da Lapa"
+  },
+  {
+   "dia": "2026-12-17",
+   "categoria": "Música",
+   "hora": "18h",
+   "hora_nota": "",
+   "retranca": "Música · Forró",
+   "gratis": false,
+   "crianca": false,
+   "destaque": true,
+   "titulo": "Último baile de forró de pife do ano no Glorioso",
+   "onde": "Glorioso Cultural, Rua do Catete 97, Catete · hoje, das 18h à 1h · grátis até 19h; depois, a partir de R$ 34",
+   "texto": "O Trio Samburá toca até a meia-noite, com DJ nos intervalos; às 20h tem aula de forró para quem chega com dois pés esquerdos.",
+   "inicio": "18:00",
+   "fim": "23:59",
+   "local": "Glorioso Cultural, Catete",
+   "fonte": {
+    "url": "https://tasendo.com.br/rio-de-janeiro/festas/baile-do-forro-de-pife-no-glorioso-ultimo-do-ano"
+   },
+   "link_rotulo": "Página do baile",
+   "local_destaque": "Glorioso, Catete"
   },
   {
    "dia": "2026-12-18",
@@ -591,6 +631,47 @@
    "link_rotulo": "Agenda da casa"
   },
   {
+   "dia": "2026-12-20",
+   "categoria": "Música",
+   "hora": "16h",
+   "hora_nota": "",
+   "retranca": "Música · Afro",
+   "gratis": false,
+   "crianca": false,
+   "destaque": true,
+   "titulo": "Awurê Veste Branco na Fundição",
+   "onde": "Fundição Progresso, Rua dos Arcos 24, Lapa · domingo, das 16h às 21h · R$ 30 a R$ 60",
+   "texto": "A festa de fim de ano do grupo Awurê, patrimônio imaterial do Estado do Rio, reúne comunidades, casas religiosas e artistas desde 2021. O traje está no nome.",
+   "inicio": "16:00",
+   "fim": "21:00",
+   "local": "Fundição Progresso, Lapa",
+   "fonte": {
+    "url": "https://shotgun.live/pt-br/events/awure-veste-branco-na-fundicao"
+   },
+   "link_rotulo": "Ingressos",
+   "local_destaque": "Fundição Progresso"
+  },
+  {
+   "dia": "2026-12-20",
+   "categoria": "Música",
+   "hora": "18h",
+   "hora_nota": "",
+   "retranca": "Música · Samba",
+   "gratis": false,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "Terreiro de Crioulo na Casa Savana",
+   "onde": "Casa Savana, Rua Camerino 162, Centro · domingo, das 18h à 1h · preço: confirme",
+   "texto": "Roda de samba de fim de ano, para agradecer 2026 e chamar 2027 com samba de raiz.",
+   "inicio": "18:00",
+   "fim": "23:59",
+   "local": "Casa Savana, Centro",
+   "fonte": {
+    "url": "https://shotgun.live/pt-br/events/terreiro-de-crioulo-na-savana"
+   },
+   "link_rotulo": "Ingressos"
+  },
+  {
    "dia": null,
    "categoria": "Cinema",
    "hora": "Qui a dom",
@@ -692,6 +773,26 @@
    "sem_pagina": true,
    "link_rotulo": "Secretaria de Cultura",
    "local_destaque": "Praça Tiradentes, Centro"
+  },
+  {
+   "dia": null,
+   "categoria": "Teatro",
+   "hora": "Qui a dom",
+   "hora_nota": "",
+   "retranca": "Teatro · Últimos dias",
+   "gratis": false,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "*O Que Meu Peito Carrega Sobre Mim*",
+   "onde": "Teatro Poeira, Rua São João Batista 104, Botafogo · quinta a sábado, 20h; domingo, 19h · preço: confirme · até 20/12",
+   "texto": "Últimos dias do solo de Luiza Mariani com direção de Bia Lessa, sobre os sentidos dados ao peito feminino, das amas de leite do Brasil colonial à febre do silicone.",
+   "inicio": "20:00",
+   "fim": "21:30",
+   "local": "Teatro Poeira, Botafogo",
+   "fonte": {
+    "url": "https://bileto.sympla.com.br/event/129151"
+   },
+   "link_rotulo": "Ingressos"
   },
   {
    "dia": null,
