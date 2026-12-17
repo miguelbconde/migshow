@@ -3,7 +3,7 @@
  "inicio": "2026-12-17",
  "fim": "2026-12-20",
  "semana": "Agenda de 17 a 20 de dezembro de 2026",
- "abertura": "Calor e chuva até domingo, diz a previsão do tempo, essa ficção científica carioca. Seja qual for o enredo climático dos próximos dias, o sofá estará lá, de ar ligado e persiana fechada, fazendo propostas. Antes de aceitar, veja as contraofertas. Hoje, o Glorioso, no Catete, faz o último baile de forró de pife do ano, e o Fundo de Quintal toca no Bar da Lapa. Sexta, os Afrotelúricos cantam vissungos e jongo em Santa Teresa, e a Caixa Cultural lembra os 40 anos sem Nelson Cavaquinho. Sábado, a Cinemateca do MAM exibe Buster Keaton boxeando, e no Museu do Amanhã um quarteto toca Hans Zimmer à luz de mil velinhas que, por misericórdia, são elétricas. Domingo, o Grupo CRIA canta para crianças no MIS, e o grupo afro Awurê faz festa de branco na Fundição. No Poeira, últimos dias do solo de Luiza Mariani dirigido por Bia Lessa.",
+ "abertura": "Calor e chuva até domingo, diz a previsão do tempo, essa ficção científica carioca. Seja qual for o enredo climático dos próximos dias, o sofá estará lá, de ar ligado e persiana fechada, fazendo propostas. Antes de aceitar, veja as contraofertas. Hoje, a Junta Local faz feira de Natal no CCBB, e o Fundo de Quintal toca no Bar da Lapa. Sexta, os Afrotelúricos cantam vissungos e jongo em Santa Teresa, e a Caixa Cultural lembra os 40 anos sem Nelson Cavaquinho. Sábado, a Cinemateca do MAM exibe Buster Keaton boxeando, e no Museu do Amanhã um quarteto toca Hans Zimmer à luz de mil velinhas que, por misericórdia, são elétricas. Domingo, o Grupo CRIA canta para crianças no MIS, e o grupo afro Awurê faz festa de branco na Fundição. No Poeira, últimos dias do solo de Luiza Mariani dirigido por Bia Lessa.",
  "frase": {
   "texto": "\"Ao vencedor, as velas de LED.\"",
   "autor": "Machado de Assis"
@@ -168,7 +168,7 @@
    "retranca": "Música · Forró",
    "gratis": false,
    "crianca": false,
-   "destaque": true,
+   "destaque": false,
    "titulo": "Último baile de forró de pife do ano no Glorioso",
    "onde": "Glorioso Cultural, Rua do Catete 97, Catete · hoje, das 18h à 1h · grátis até 19h; depois, a partir de R$ 34",
    "texto": "O Trio Samburá toca até a meia-noite, com DJ nos intervalos; às 20h tem aula de forró para quem chega com dois pés esquerdos.",
@@ -178,8 +178,7 @@
    "fonte": {
     "url": "https://tasendo.com.br/rio-de-janeiro/festas/baile-do-forro-de-pife-no-glorioso-ultimo-do-ano"
    },
-   "link_rotulo": "Página do baile",
-   "local_destaque": "Glorioso, Catete"
+   "link_rotulo": "Página do baile"
   },
   {
    "dia": "2026-12-18",
@@ -374,7 +373,7 @@
    "retranca": "Música · Samba",
    "gratis": false,
    "crianca": false,
-   "destaque": false,
+   "destaque": true,
    "titulo": "Baile de Quintal do Moyseis Marques",
    "onde": "Glorioso Cultural, Rua do Catete 97, Catete · sábado, 19h à 1h · R$ 20 a R$ 40",
    "texto": "O sambista toca violão, cavaco, berimbau e tamborim, com quarteto, num repertório de ijexás, baiões, xotes e sambas, incluindo parcerias com Moacyr Luz, Nei Lopes e Luiz Antônio Simas.",
@@ -384,7 +383,8 @@
    "fonte": {
     "url": "https://www.sympla.com.br/evento/baile-de-quintal-do-moyseis-marques-no-glorioso-cultural-19-12/3675930"
    },
-   "link_rotulo": "Ingressos"
+   "link_rotulo": "Ingressos",
+   "local_destaque": "Glorioso Cultural, Catete"
   },
   {
    "dia": "2026-12-19",
