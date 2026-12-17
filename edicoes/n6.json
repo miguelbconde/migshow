@@ -10,7 +10,8 @@
  },
  "leitores": [],
  "para_conferir": [
-  "Preço não confirmado: as sessões da Cinemateca do MAM, o show de Vidal Assis no Rival, Lenine no Jockey e a exposição do MAR. Confirme antes de ir.",
+  "Preço não confirmado: as sessões da Cinemateca do MAM, o show de Vidal Assis no Rival e Lenine no Jockey. Confirme antes de ir.",
+  "Sem página própria na internet: os Afrotelúricos, *O Natal da Gente*, *Baby Rei*, as oficinas no Museu Histórico da Cidade e a Feira Crespa. Os dados vêm da programação da Secretaria Municipal de Cultura; confira com a casa.",
   "*Berlin Kabarett* tem só 80 lugares; parte dos ingressos sai no dia, por ordem de chegada. Os shows do MIS são grátis, mas sujeitos à lotação. O Museu do Pontal fecha de 21/12 a 6/1."
  ],
  "notas_dia": {
@@ -130,7 +131,7 @@
    "crianca": false,
    "destaque": false,
    "titulo": "OSB e OSB Jovem encerram a temporada",
-   "onde": "Cidade das Artes, Av. das Américas 5300, Barra · hoje e sexta, 20h · R$ 30 a R$ 60",
+   "onde": "Cidade das Artes, Av. das Américas 5300, Barra · hoje e sexta, 20h · R$ 15 a R$ 60",
    "texto": "Marcelo Lehninger rege as duas orquestras juntas: Brahms, a *Brasiliana nº 3* de Radamés Gnattali e a suíte de *O cavaleiro da rosa*, de Richard Strauss.",
    "inicio": "20:00",
    "fim": "22:00",
@@ -207,26 +208,6 @@
    "categoria": "Música",
    "hora": "19h",
    "hora_nota": "",
-   "retranca": "Música · Rock",
-   "gratis": false,
-   "crianca": false,
-   "destaque": false,
-   "titulo": "Mombojó",
-   "onde": "Galpão Ladeira das Artes, Cosme Velho · sexta, 19h · a partir de R$ 50",
-   "texto": "A banda pernambucana toca num galpão no pé da ladeira do Cosme Velho.",
-   "inicio": "19:00",
-   "fim": "21:00",
-   "local": "Galpão Ladeira das Artes, Cosme Velho",
-   "fonte": {
-    "url": "https://tasendo.com.br/rio-de-janeiro/festas/mombojo-no-rio-de-janeiro"
-   },
-   "link_rotulo": "Ingressos"
-  },
-  {
-   "dia": "2026-12-18",
-   "categoria": "Música",
-   "hora": "19h",
-   "hora_nota": "",
    "retranca": "Música · Samba",
    "gratis": false,
    "crianca": false,
@@ -281,6 +262,49 @@
     "url": "https://www.sympla.com.br/evento/palma-di-mao-ramon-ramos-convidados-lapa/3675263"
    },
    "link_rotulo": "Ingressos"
+  },
+  {
+   "dia": "2026-12-18",
+   "categoria": "Música",
+   "hora": "19h",
+   "hora_nota": "",
+   "retranca": "Música · Tradição",
+   "gratis": false,
+   "crianca": false,
+   "destaque": true,
+   "titulo": "*Cantos de Força*: 10 anos dos Afrotelúricos",
+   "onde": "Teatro Municipal Ruth de Souza, Parque Glória Maria, Rua Murtinho Nobre 169, Santa Teresa · sexta, 19h · R$ 30 a R$ 60 · livre",
+   "texto": "O grupo criado pela cantora e pesquisadora Ana Rosa canta vissungos, cantos de escravizados de Minas Gerais, além de jongo, samba de roda e marabaixo, em homenagem a Clementina de Jesus e Mateus Aleluia.",
+   "inicio": "19:00",
+   "fim": "20:30",
+   "local": "Teatro Municipal Ruth de Souza, Santa Teresa",
+   "fonte": {
+    "url": "https://cultura.prefeitura.rio/"
+   },
+   "sem_pagina": true,
+   "link_rotulo": "Secretaria de Cultura",
+   "local_destaque": "Teatro Ruth de Souza, Santa Teresa"
+  },
+  {
+   "dia": "2026-12-18",
+   "categoria": "Rua",
+   "hora": "10h",
+   "hora_nota": "",
+   "retranca": "Rua · Feira",
+   "gratis": true,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "Feira Crespa e *7 Ervas* no Muhcab",
+   "onde": "Museu da História e da Cultura Afro-Brasileira, Rua Pedro Ernesto 80, Gamboa · sexta e sábado, a partir das 10h · grátis · livre",
+   "texto": "A feira de cultura afro-brasileira e empreendedorismo negro faz dez anos, com música e fotos. No mesmo museu, *7 Ervas* reúne sete artistas mulheres, com curadoria de Marcelo Campos.",
+   "inicio": "10:00",
+   "fim": "13:00",
+   "local": "Muhcab, Rua Pedro Ernesto 80, Gamboa",
+   "fonte": {
+    "url": "https://cultura.prefeitura.rio/"
+   },
+   "sem_pagina": true,
+   "link_rotulo": "Secretaria de Cultura"
   },
   {
    "dia": "2026-12-19",
@@ -423,6 +447,27 @@
     "url": "https://feverup.com/m/141393"
    },
    "link_rotulo": "Ingressos"
+  },
+  {
+   "dia": "2026-12-19",
+   "categoria": "Infantil",
+   "hora": "10h30",
+   "hora_nota": "",
+   "retranca": "Infantil · Oficina",
+   "gratis": true,
+   "crianca": true,
+   "destaque": false,
+   "titulo": "Oficinas de Natal da Oficina de Desenho Daniel Azulay",
+   "onde": "Museu Histórico da Cidade, Estrada Santa Marinha s/nº, Gávea · sábado, 10h30, 11h30 e 12h30 · grátis · livre",
+   "texto": "Três oficinas para fazer desenhos, cartões e enfeites de Natal. Das 10h às 14h, os trabalhos dos alunos da oficina ficam expostos no museu.",
+   "inicio": "10:30",
+   "fim": "13:30",
+   "local": "Museu Histórico da Cidade, Gávea",
+   "fonte": {
+    "url": "https://cultura.prefeitura.rio/"
+   },
+   "sem_pagina": true,
+   "link_rotulo": "Secretaria de Cultura"
   },
   {
    "dia": "2026-12-20",
@@ -628,6 +673,49 @@
   },
   {
    "dia": null,
+   "categoria": "Rua",
+   "hora": "Sex a dom",
+   "hora_nota": "",
+   "retranca": "Rua · Natal",
+   "gratis": true,
+   "crianca": false,
+   "destaque": true,
+   "titulo": "*O Natal da Gente* na Praça Tiradentes",
+   "onde": "Teatro Municipal Carlos Gomes e Praça Tiradentes, Centro · sexta a domingo, a partir das 14h · grátis · livre",
+   "texto": "A Secretaria de Cultura ocupa o teatro e a praça com cortejo, oficinas, feira, concerto, instalações e uma ceia coletiva gratuita.",
+   "inicio": "14:00",
+   "fim": "18:00",
+   "local": "Teatro Municipal Carlos Gomes, Praça Tiradentes",
+   "fonte": {
+    "url": "https://cultura.prefeitura.rio/"
+   },
+   "sem_pagina": true,
+   "link_rotulo": "Secretaria de Cultura",
+   "local_destaque": "Praça Tiradentes, Centro"
+  },
+  {
+   "dia": null,
+   "categoria": "Teatro",
+   "hora": "Qui a dom",
+   "hora_nota": "",
+   "retranca": "Teatro · Últimos dias",
+   "gratis": false,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "*Baby Rei*",
+   "onde": "Teatro Municipal Ipanema Rubens Corrêa, Rua Prudente de Morais 824-A, Ipanema · quinta a sábado, 20h; domingo, 19h · R$ 30 a R$ 60 · 14 anos · até 20/12",
+   "texto": "Morta a mãe, dois irmãos têm de deixar a casa tomada por cupins; ele, ex-cover mirim de Roberto Carlos, mora no porão. Com Arthur Braganti, Cacá Ottoni e Guilherme Prates.",
+   "inicio": "20:00",
+   "fim": "21:30",
+   "local": "Teatro Municipal Ipanema, Ipanema",
+   "fonte": {
+    "url": "https://cultura.prefeitura.rio/"
+   },
+   "sem_pagina": true,
+   "link_rotulo": "Secretaria de Cultura"
+  },
+  {
+   "dia": null,
    "categoria": "Exposição",
    "hora": "Ter a dom",
    "hora_nota": "",
@@ -635,10 +723,10 @@
    "gratis": false,
    "crianca": false,
    "destaque": false,
-   "titulo": "*Pluralidades Insulares*, no MAR",
-   "onde": "Museu de Arte do Rio, Praça Mauá 5, Centro · preço e horário: confirme · até 28/2",
-   "texto": "Primeira vez no Brasil da coleção de arte do Banco Interamericano de Desenvolvimento: 115 obras de 28 países, de Diego Rivera a Olga de Amaral.",
-   "inicio": "10:00",
+   "titulo": "*Pluralidades Insulares* e Guilherme Kid, no MAR",
+   "onde": "Museu de Arte do Rio, Praça Mauá 5, Centro · quinta a terça, 11h às 18h (última entrada 17h) · R$ 20 (meia R$ 10); terça grátis · até 28/2",
+   "texto": "Primeira vez no Brasil da coleção do BID: 115 obras de 28 países, de Diego Rivera a Olga de Amaral. E *Quem me ensinou sabia*, de Guilherme Kid, sobre terreiros e rodas de samba.",
+   "inicio": "11:00",
    "fim": "12:00",
    "local": "Museu de Arte do Rio, Centro",
    "fonte": {
@@ -652,11 +740,11 @@
    "hora": "Qui a ter",
    "hora_nota": "",
    "retranca": "Exposição · Cidade",
-   "gratis": false,
+   "gratis": true,
    "crianca": false,
    "destaque": false,
    "titulo": "*Providência 130*, no Museu do Amanhã",
-   "onde": "Museu do Amanhã, Praça Mauá 1, Centro · quinta a terça, 10h às 18h (última entrada 17h) · R$ 20 a R$ 40",
+   "onde": "Museu do Amanhã, Praça Mauá 1, Centro · quinta a terça, 10h às 18h (última entrada 17h) · grátis",
    "texto": "Feita com moradores do Morro da Providência, a primeira favela do Rio, a exposição reúne trajetórias e memórias de quem vive lá.",
    "inicio": "10:00",
    "fim": "12:00",
