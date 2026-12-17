@@ -1,0 +1,52 @@
+# M09 | Casa do Choro: agenda
+# endereço: https://casadochoro.com.br/?s=agenda/
+# lida em 2026-12-17 05:38 UTC
+
+Casa do Choro
+DŇMCΛ
+The art side
+of business™
+1">
+|
+Home
+Downloads
+Downloads
+{{ infos.index[l] }} › {{ froala.login.crumbles[l] }}
+Clique aqui para começar a aula.
+{{ infos.index[l] }} › {{ froala.about.crumbles[l] }}
+{{ infos.index[l] }} › {{ froala.orchestra.crumbles[l] }}
+{{ infos.index[l] }} › {{ froala.heritage.about.crumbles[l] }}
+{{ infos.index[l] }} › {{ froala.heritage.about.crumbles[l] }}
+{{ infos.index[l] }} › {{ froala.heritage.search.crumbles[l] }}
+{{ infos.index[l] }} › {{ froala.heritage.admin.crumbles[l] }}
+{{ infos.index[l] }} › {{ froala.epm.about.crumbles[l] }}
+{{ infos.index[l] }} › {{ froala.epm.courses.crumbles[l] }}
+{{ u.ds_unidade }}
+{{ u.ds_local }}
+{{ g.nm_grupo }}
+{{ c.nm_curso }}
+{{ infos.index[l] }} › {{ froala.epm.workshop.crumbles[l] }}
+{{ u.ds_unidade }}
+{{ u.ds_local }}
+{{ g.nm_grupo }}
+{{ c.nm_curso.replace("(oficina)", "") }}
+{{ infos.index[l] }} › {{ froala.epm.teachers.crumbles[l] }}
+{{ infos.index[l] }} › {{ froala.epm.enrollment.crumbles[l] }}
+{{ infos.index[l] }} › {{ froala.epm.about.crumbles[l] }}
+{{ infos.index[l] }} › {{ froala.epm.courses.crumbles[l] }}
+{{ u.ds_unidade }}
+{{ u.ds_local }}
+{{ g.nm_grupo }}
+{{ c.nm_curso }}
+{{ infos.index[l] }} › {{ froala.epm.workshop.crumbles[l] }}
+{{ u.ds_unidade }}
+{{ u.ds_local }}
+{{ g.nm_grupo }}
+{{ c.nm_curso.replace("(oficina)", "") }}
+{{ infos.index[l] }} › {{ froala.epm.teachers.crumbles[l] }}
+{{ infos.index[l] }} › {{ froala.epm.enrollment.crumbles[l] }}
+{{ copyright(configs.buildYear) }} © {{ infos.dnmca[l] }} . {{ infos.copyright[l] }}
+{{ configs.ver[l] }} 1.2.0
+
+## LINKS DA PÁGINA
+- {{ app.name[l] || app.name['pt-BR'] }} | https://casadochoro.com.br/{{ app.path }}
