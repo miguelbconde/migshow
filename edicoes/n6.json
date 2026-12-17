@@ -374,7 +374,7 @@
    "retranca": "Música · Samba",
    "gratis": false,
    "crianca": false,
-   "destaque": true,
+   "destaque": false,
    "titulo": "Baile de Quintal do Moyseis Marques",
    "onde": "Glorioso Cultural, Rua do Catete 97, Catete · sábado, 19h à 1h · R$ 20 a R$ 40",
    "texto": "O sambista toca violão, cavaco, berimbau e tamborim, com quarteto, num repertório de ijexás, baiões, xotes e sambas, incluindo parcerias com Moacyr Luz, Nei Lopes e Luiz Antônio Simas.",
@@ -384,8 +384,7 @@
    "fonte": {
     "url": "https://www.sympla.com.br/evento/baile-de-quintal-do-moyseis-marques-no-glorioso-cultural-19-12/3675930"
    },
-   "link_rotulo": "Ingressos",
-   "local_destaque": "Glorioso Cultural, Catete"
+   "link_rotulo": "Ingressos"
   },
   {
    "dia": "2026-12-19",
@@ -455,7 +454,7 @@
    "retranca": "Rua · Concerto",
    "gratis": true,
    "crianca": false,
-   "destaque": false,
+   "destaque": true,
    "titulo": "Orquestra do Forte de Copacabana",
    "onde": "Forte de Copacabana, Praça Coronel Eugênio Franco 1, Copacabana · sábado, 18h · grátis",
    "texto": "Programa natalino ao ar livre, na ponta da praia, na hora em que o sol dá trégua.",
@@ -465,7 +464,8 @@
    "fonte": {
     "url": "https://www.concerto.com.br/roteiros/2026-12-19"
    },
-   "link_rotulo": "Programa"
+   "link_rotulo": "Programa",
+   "local_destaque": "Forte de Copacabana"
   },
   {
    "dia": "2026-12-19",
