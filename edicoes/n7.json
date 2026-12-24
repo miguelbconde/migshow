@@ -554,7 +554,7 @@
    "retranca": "Cinema · Estreia",
    "gratis": false,
    "crianca": false,
-   "destaque": true,
+   "destaque": false,
    "titulo": "*Victor, como Hugo*",
    "onde": "Estação Claro Gávea (16h25 e 18h45; sáb e dom, também 14h10; R$ 80), Estação Claro Rio (sáb e dom, 14h05, R$ 54) e CineCarioca José Wilker (sáb e dom, 15h30, R$ 41) · livre · 88 min",
    "texto": "Fabrice Luchini faz um ator que vive de recitar Victor Hugo e reencontra a filha que não viu crescer. Direção de Pascal Bonitzer. Pais ausentes também têm direito a matinê.",
@@ -564,8 +564,7 @@
    "fonte": {
     "url": "https://www.ingresso.com/filme/victor-como-hugo?city=rio-de-janeiro"
    },
-   "link_rotulo": "Sessões",
-   "local_destaque": "Estação e José Wilker"
+   "link_rotulo": "Sessões"
   },
   {
    "dia": null,
