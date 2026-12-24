@@ -596,7 +596,7 @@
    "retranca": "Teatro · Últimos dias",
    "gratis": false,
    "crianca": false,
-   "destaque": true,
+   "destaque": false,
    "titulo": "*A vida passou por aqui*",
    "onde": "Teatro Fashion Mall, Estrada da Gávea 899, São Conrado · sábado e domingo, 19h · R$ 130 (meia R$ 65), mais taxa · até 27/12",
    "texto": "Uma professora de 80 anos se recupera de um derrame na companhia de um velho amigo, faxineiro. Texto de Claudia Mauro, em cena com Édio Nunes; direção de Alice Borges.",
@@ -606,8 +606,7 @@
    "fonte": {
     "url": "https://bileto.sympla.com.br/event/101258"
    },
-   "link_rotulo": "Ingressos",
-   "local_destaque": "Teatro Fashion Mall, São Conrado"
+   "link_rotulo": "Ingressos"
   },
   {
    "dia": null,
