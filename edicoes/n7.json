@@ -551,6 +551,27 @@
    "categoria": "Cinema",
    "hora": "Sex a dom",
    "hora_nota": "",
+   "retranca": "Cinema · Documentário",
+   "gratis": false,
+   "crianca": false,
+   "destaque": true,
+   "titulo": "*Tudo pode ser visto*",
+   "onde": "Estação Claro Rio (17h45 e 20h40, R$ 54), Estação Claro Gávea (17h30 e 20h30, R$ 80), Belas Artes Botafogo (sex, 17h40; sáb e dom, 15h30 e 19h; R$ 55), CineCarioca José Wilker (sáb e dom, 19h45, R$ 41) e Cine Santa Teresa (sáb e dom, 15h, R$ 39) · 14 anos · 174 min",
+   "texto": "Nathan Fielder e Lance Oppenheim filmam Elizabeth Holmes, a fraudadora do Vale do Silício, às vésperas da prisão, e já não se sabe quem engana quem. São quase três horas de desconfiança e ar-condicionado.",
+   "inicio": "17:45",
+   "fim": "20:40",
+   "local": "Estação Claro Rio, Botafogo",
+   "fonte": {
+    "url": "https://www.ingresso.com/filme/tudo-pode-ser-visto?city=rio-de-janeiro"
+   },
+   "link_rotulo": "Sessões",
+   "local_destaque": "Estação, Belas Artes, José Wilker e Santa Teresa"
+  },
+  {
+   "dia": null,
+   "categoria": "Cinema",
+   "hora": "Sex a dom",
+   "hora_nota": "",
    "retranca": "Cinema · Estreia",
    "gratis": false,
    "crianca": false,
