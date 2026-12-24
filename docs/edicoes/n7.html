@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MigShow nº 7</title>
+<meta name="description" content="Guia cultural semanal do Rio de Janeiro, com curadoria e humor. Sai toda quinta.">
+<meta name="theme-color" content="#0f1b2d">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../icones/icone-192.png" type="image/png">
+<link rel="apple-touch-icon" href="../icones/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="MigShow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta property="og:title" content="MigShow nº 7">
+<meta property="og:description" content="Agenda de 24 a 27 de dezembro de 2026: o que vale a pena (e o que vale ficar em casa) no Rio.">
+<meta property="og:image" content="https://miguelbconde.github.io/migshow/icones/icone-512.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&family=Pacifico&family=Satisfy&display=swap">
+<style>
+/* Hub semanal para o celular: capa com onda do calçadão, texto de abertura, filtros por retranca e a semana dia a dia. */
+:root{
+  --paper:#f3f5f6; --card:#ffffff; --ink:#0f1b2d; --muted:#54627a; --line:#d8dee5;
+  --band:#0f1b2d; --band-fg:#f3f5f6; --sun:#ffc83d; --sun-ink:#0f1b2d;
+  --sea:#0a6c8f; --sea-soft:#dbeef5; --kid:#fff0c2; --kid-ink:#6b4a00; --link:#0a5f80;
+  --font-head:"Bricolage Grotesque","Inter",system-ui,sans-serif;
+  --font-body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#0c1522; --card:#142033; --ink:#eef2f6; --muted:#9fb0c6; --line:#243349;
+  --band:#08101b; --band-fg:#eef2f6; --sun:#ffc83d; --sun-ink:#0f1b2d;
+  --sea:#62c6e6; --sea-soft:#14384a; --kid:#3d3210; --kid-ink:#ffd668; --link:#7fd0ec; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --paper:#0c1522; --card:#142033; --ink:#eef2f6; --muted:#9fb0c6; --line:#243349;
+  --band:#08101b; --band-fg:#eef2f6; --sun:#ffc83d; --sun-ink:#0f1b2d;
+  --sea:#62c6e6; --sea-soft:#14384a; --kid:#3d3210; --kid-ink:#ffd668; --link:#7fd0ec; color-scheme:dark}
+body{background:var(--paper);color:var(--ink);font-family:var(--font-body);line-height:1.5;padding:0}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--paper);z-index:10}
+.wrap{max-width:640px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--font-head);margin:0;text-wrap:balance}
+.mast{background:var(--band);color:var(--band-fg);padding-block:28px 22px}
+.mast .kicker{font-size:.75rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;opacity:.75;margin:0 0 6px}
+.mast h1{font-size:clamp(3rem,16vw,4.6rem);font-weight:800;line-height:.95;letter-spacing:-.02em}
+.mast h1 span{color:var(--sun)}
+.mast .week{margin:12px 0 0;font-size:1.05rem;font-weight:500}
+/* onda do calçadão de Copacabana, em máscara para acompanhar o tema */
+.wave{height:16px;background:var(--band);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='16' viewBox='0 0 40 16'%3E%3Cpath d='M0 0H40V8Q30 16 20 8T0 8Z'/%3E%3C/svg%3E") repeat-x top/40px 16px;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='16' viewBox='0 0 40 16'%3E%3Cpath d='M0 0H40V8Q30 16 20 8T0 8Z'/%3E%3C/svg%3E") repeat-x top/40px 16px}
+.lede{font-size:1.06rem;line-height:1.6;margin:22px 0 0}
+.filters{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--paper);border-bottom:1px solid var(--line);margin-top:18px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-block:10px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;font:600 .8rem var(--font-body);color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 13px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.chip:focus-visible,.go:focus-visible{outline:2px solid var(--sea);outline-offset:2px}
+main{padding-block:12px 36px;display:flex;flex-direction:column;gap:30px}
+.day-sec{display:flex;flex-direction:column;min-width:0}
+.day-sec>h2{font-size:1.35rem;font-weight:800;padding-bottom:6px;border-bottom:3px solid var(--sun);margin-bottom:4px;letter-spacing:-.01em}
+.day-sec>h2 small{font-family:var(--font-body);font-weight:500;font-size:.8rem;color:var(--muted);letter-spacing:0;margin-left:8px}
+.ev{display:grid;grid-template-columns:4.2rem 1fr;gap:12px;padding:13px 0;border-bottom:1px solid var(--line);min-width:0}
+.ev.hl{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:13px 12px;margin-block:6px}
+.t{font-weight:700;font-size:.85rem;font-variant-numeric:tabular-nums;line-height:1.35}
+.t small{display:block;font-weight:500;color:var(--muted);font-size:.74rem}
+.b{min-width:0}
+.k{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 3px;font-size:.7rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--sea)}
+.k .hlt{background:var(--sun);color:var(--sun-ink);border-radius:4px;padding:1px 7px;letter-spacing:.06em}
+.k .free{background:var(--sea-soft);color:var(--sea);border-radius:4px;padding:1px 7px}
+.k .kid{background:var(--kid);color:var(--kid-ink);border-radius:4px;padding:1px 7px}
+.b h3{font-size:1.08rem;font-weight:800;line-height:1.22}
+.w{font-size:.88rem;color:var(--muted);margin:2px 0 0}
+.s{font-size:.9rem;font-style:italic;margin:5px 0 0}
+.apoc{margin:18px 0 0;padding:22px 16px 14px;color:#fff8c4;border:5px ridge #f2c94c;border-radius:6px;background:linear-gradient(160deg,#5b2a86 0%,#2b3a9e 52%,#14808c 100%);box-shadow:5px 5px 0 rgba(0,0,0,.35);position:relative}
+.apoc::before{content:"\2726 \2605 \2726 \2605 \2726";position:absolute;top:2px;left:0;right:0;text-align:center;font-size:.7rem;letter-spacing:.4em;color:#f2c94c;line-height:1}
+.apoc blockquote{margin:0;min-width:0}
+.apoc p{margin:0;font-family:"Satisfy","Pacifico","Brush Script MT",cursive;font-size:1.5rem;font-weight:400;line-height:1.35;text-wrap:balance}
+.apoc cite{display:block;margin-top:8px;font:normal 1rem "Pacifico","Brush Script MT",cursive;color:#f2c94c;text-align:right}
+.apoc cite::before{content:"\2014 "}
+.go{display:inline-block;margin-top:6px;font-size:.84rem;font-weight:600;color:var(--link);text-decoration:underline;text-underline-offset:3px}
+.days{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:18px 0 4px}
+.days span{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-right:4px}
+.days a{font-size:.85rem;font-weight:700;padding:6px 11px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none}
+.day-sec{scroll-margin-top:12px}
+.day-sec>h2 .up{float:right;font-family:var(--font-body);font-size:.75rem;font-weight:600;color:var(--link);text-decoration:none;margin-top:6px}
+.hls{margin:18px 0 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.hls-t{margin:0 0 6px;font-family:var(--font-head);font-weight:800;font-size:1rem}
+.hls ol{list-style:none;margin:0;padding:0}
+.hls li{border-top:1px solid var(--line)}
+.hls li:first-child{border-top:0}
+.hls a{display:block;padding:8px 0;color:var(--ink);text-decoration:none;font-weight:600;font-size:.92rem;line-height:1.35}
+.hls a span{display:block;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--sea,var(--link))}
+.ev{scroll-margin-top:12px}
+.subs{margin:18px 0 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.subs-t{margin:0;font-family:var(--font-head);font-weight:800;font-size:1rem}
+.subs .acts{margin-top:8px}
+.subs-n{margin:8px 0 0;font-size:.78rem;line-height:1.45;color:var(--muted)}
+.subs-n a{color:var(--link);font-weight:600}
+.subs-h{margin:14px 0 0;font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.acts a{display:inline-block;font-size:.8rem;font-weight:600;line-height:1.2;padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none}
+.acts a.cal{background:var(--sun);border-color:var(--sun);color:var(--sun-ink)}
+.empty{display:none;color:var(--muted);padding:20px 0}
+.src{font-size:.82rem;color:var(--muted);display:flex;flex-direction:column;gap:6px;padding-top:6px;border-top:1px solid var(--line)}
+.src h2{font-size:1.05rem;color:var(--ink)}
+.src p{margin:0}
+footer{padding-block:6px 30px;font-size:.8rem;color:var(--muted)}
+footer b{font-family:var(--font-head);color:var(--ink)}
+.hls li.gh{border-top:0;padding:10px 0 0;font-size:.74rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--sea,var(--link))}.hls li.gh:first-child{padding-top:2px}.hls li.gh+li a{padding-top:1px}.hls a{padding:3px 0;line-height:1.2;font-size:.9rem}.hls li.gh{padding:7px 0 0}.hls .hv{font-weight:500;color:var(--muted,#54617a);font-size:.8rem}.hls-t{margin-bottom:2px}.hls li:not(.gh){border-top:0}.hls li.gh~li.gh{border-top:1px solid var(--line);margin-top:6px}.hls a span{display:inline;margin-right:6px;text-transform:none;letter-spacing:0;font-size:.8rem}.zap{margin:18px 0 0}.zap-t{display:flex;align-items:center;gap:7px;margin:0 0 8px;font-family:var(--font-head);font-weight:800;font-size:1rem}.zap .zb{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--sea);border-radius:14px 14px 14px 4px;padding:10px 13px;margin:0 0 8px;font-size:.92rem;line-height:1.45}.zap .zb b{font-family:var(--font-head);font-weight:800}
+.inst{margin:18px 0 0;padding:12px 14px;border:1px dashed var(--sea);border-radius:14px;font-size:.9rem;line-height:1.45;background:var(--sea-soft)}
+.inst b{font-family:var(--font-head)}.inst[hidden]{display:none}.inst button{font:inherit;font-weight:600;margin-left:6px;border:0;background:var(--sea);color:#fff;border-radius:999px;padding:6px 12px;cursor:pointer}
+</style>
+</head>
+<body>
+<header class="mast">
+  <div class="wrap">
+    <p class="kicker">Guia cultural do Rio · Edição nº 7</p>
+    <h1><span>Mig</span>Show</h1>
+    <p class="week">Agenda de 24 a 27 de dezembro de 2026</p>
+  </div>
+</header>
+<div class="wave" aria-hidden="true"></div>
+
+<div class="wrap">
+  <p class="lede">A previsão é de 42 graus, o que simplifica a ceia: basta deixar o peru na janela. O único carioca com um plano sensato para o dia de hoje é o Papai Noel do AquaRio, que às 10h veste roupa de mergulho e dá comida aos peixes. Do lado de fora do tanque, resta esperar a noite e a árvore de Botafogo. Sexta, vencidas as sobras da farofa de hoje, Pretinho da Serrinha comanda o samba no Jockey, e o Estação, em Botafogo, passa uma sessão de curtas animados de Natal para as crianças. Sábado, a farofa muda de endereço: Zeca Pagodinho, Alcione e Jorge Aragão cantam de graça na Praia de Copacabana. No Centro, o Cordão da Bola Preta adianta o Carnaval. Domingo, o grupo Macatchula toca para crianças na Lagoa, e a Orquestra Republicana, dos antigos bailes do Clube dos Democráticos, se reencontra em baile.</p>
+  <figure class="apoc" style="margin-inline:0">
+    <blockquote>
+    <p>"Toda farofa será castigada."</p>
+    <cite>Nelson Rodrigues</cite>
+    </blockquote>
+  </figure>
+<aside class="inst" id="inst"><span id="inst-txt"><b>Tenha o MigShow como app.</b> No Android, abra no Chrome, toque no menu ⋮ e depois em “Instalar app” ou “Adicionar à tela inicial”. No iPhone, abra no Safari, toque em Compartilhar (o quadrado com a seta) e depois em “Adicionar à Tela de Início”.</span><button type="button" id="inst-btn" hidden>Instalar</button></aside>
+<section class="subs" aria-label="Assinar a agenda do MigShow"><p class="subs-t">Na sua agenda, toda semana</p><p class="subs-n">Assine uma vez e os eventos de cada nova edição entram sozinhos no seu Google Agenda, no computador e no celular. O Google só deixa assinar pelo computador: abra este guia no computador, clique num botão abaixo e depois em “Adicionar”. Se os eventos não aparecerem no celular, abra o menu ☰ do app e marque “MigShow”.</p><p class="acts"><a class="cal" href="https://calendar.google.com/calendar/u/0?cid=YjE4NTczYjAwYzUxYTJhMmI0ZDYzMGNjYTU5ZDZkNGY2MTQxZmI4ZWRkOGU2OGE3ZGNhMDlhYjVkYTYxOTQyMUBncm91cC5jYWxlbmRhci5nb29nbGUuY29t" target="_blank" rel="noopener">+ Destaques</a><a class="cal" href="https://calendar.google.com/calendar/u/0?cid=ODBlNDBiMTdjNjhhOTU4ODE3MTE5NWU0NTA2YjQxZjRlNzJiZWJkNjM4MTM0ZTMyZmIzYjhiMGI2OTdjN2NjZkBncm91cC5jYWxlbmRhci5nb29nbGUuY29t" target="_blank" rel="noopener">+ Tudo</a></p></section>
+  <nav class="hls" aria-label="Destaques da semana"><p class="hls-t">Destaques da semana</p><ol><li class="gh">Sexta 25</li><li><a href="#dest-1"><span>18h30</span>Curtas animados de Natal <small class="hv">· Estação Claro Rio, Botafogo</small></a></li><li><a href="#dest-2"><span>19h</span>Pretinho da Serrinha e convidados <small class="hv">· Brava Arena Jockey, Gávea</small></a></li><li class="gh">Sábado 26</li><li><a href="#dest-3"><span>15h</span>Pré-réveillon do Cordão da Bola Preta <small class="hv">· Alfa Bar e Cultura, Centro</small></a></li><li><a href="#dest-4"><span>17h</span>Zeca Pagodinho, Alcione e Jorge Aragão na praia <small class="hv">· Praia de Copacabana</small></a></li><li class="gh">Domingo 27</li><li><a href="#dest-5"><span>16h</span>Reencontro da Orquestra Republicana <small class="hv">· Alfa Bar e Cultura, Centro</small></a></li><li><a href="#dest-6"><span>17h30</span>Macatchula na Lagoa: show para crianças <small class="hv">· Lagoon, Lagoa</small></a></li><li><a href="#dest-7"><span>20h</span>Elba Ramalho e Geraldo Azevedo <small class="hv">· Brava Arena Jockey, Gávea</small></a></li><li class="gh">Em cartaz</li><li><a href="#dest-8"><em>Picasso: a construção de um gênio</em> <small class="hv">· Galeria VÃO, Centro</small></a></li><li><a href="#dest-9"><em>Alucinação</em> <small class="hv">· Belas Artes e José Wilker</small></a></li><li><a href="#dest-10"><em>Victor, como Hugo</em> <small class="hv">· Estação e José Wilker</small></a></li><li><a href="#dest-11"><em>Tigre de papel</em> <small class="hv">· Estação e José Wilker</small></a></li><li><a href="#dest-12"><em>A vida passou por aqui</em> <small class="hv">· Teatro Fashion Mall, São Conrado</small></a></li></ol></nav><nav class="days" id="dias" aria-label="Pular para o dia"><span>Pular para</span><a href="#d-24-12">Qui 24</a><a href="#d-25-12">Sex 25</a><a href="#d-26-12">Sáb 26</a><a href="#d-27-12">Dom 27</a><a href="#d-cartaz">Em cartaz</a></nav><div class="filters"><div class="chips" id="chips" role="group" aria-label="Filtrar por tipo de evento"></div></div>
+
+<main id="days">
+<section class="day-sec" id="d-24-12"><h2>Quinta 24/12<small>hoje</small><a class="up" href="#dias" aria-label="Voltar aos dias">↑ dias</a></h2>
+  <article class="ev" data-cat="Infantil" data-kid="1"><div class="t">10h</div><div class="b">
+    <p class="k">Infantil · Natal <span class="kid">com criança</span></p>
+    <h3>Papai Noel mergulhador no AquaRio</h3>
+    <p class="w">AquaRio, Praça Muhammad Ali, Gamboa · hoje, mergulho às 10h (visitação das 9h às 15h); sexta, mergulho às 14h (12h às 17h) · preço: confirme</p>
+    <p class="s">De roupa de mergulho, ele alimenta os peixes no tanque principal; fora da água, recebe as crianças hoje até as 14h. As renas, por prudência, ficaram em casa.</p>
+    <a class="go" href="https://sopacultural.com/natal-nas-profundezas-do-mar-aquario-tera-papai-noel-e-mergulho-tematico-em-dezembro/" target="_blank" rel="noopener">Horários ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Papai+Noel+mergulhador+no+AquaRio&amp;dates=20261224T100000/20261224T113000&amp;ctz=America/Sao_Paulo&amp;location=AquaRio%2C+Gamboa&amp;details=Papai+Noel+mergulhador+no+AquaRio%0AAquaRio%2C+Pra%C3%A7a+Muhammad+Ali%2C+Gamboa+%C2%B7+hoje%2C+mergulho+%C3%A0s+10h+%28visita%C3%A7%C3%A3o+das+9h+%C3%A0s+15h%29%3B+sexta%2C+mergulho+%C3%A0s+14h+%2812h+%C3%A0s+17h%29+%C2%B7+pre%C3%A7o:+confirme%0A%0AMais+informa%C3%A7%C3%B5es:+https://sopacultural.com/natal-nas-profundezas-do-mar-aquario-tera-papai-noel-e-mergulho-tematico-em-dezembro/%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Papai%20Noel%20mergulhador%20no%20AquaRio%20%C2%B7%20AquaRio%2C%20Gamboa%20%C2%B7%2024/12%2C%2010h%20%C2%B7%20https://sopacultural.com/natal-nas-profundezas-do-mar-aquario-tera-papai-noel-e-mergulho-tematico-em-dezembro/%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev" data-cat="Rua" data-free="1"><div class="t">18h</div><div class="b">
+    <p class="k">Rua · Natal <span class="free">grátis</span></p>
+    <h3>Árvore da Enseada de Botafogo</h3>
+    <p class="w">Praia de Botafogo · hoje e todos os dias, a partir das 18h; a árvore acende às 19h · grátis · até 6/1</p>
+    <p class="s">Oitenta metros de luzes, este ano com os pés na areia. Na sexta tem fogos. Serve de passeio antes da ceia e de álibi para quem precisa sair um instante no meio dela.</p>
+    <a class="go" href="https://riotur.rio/evento-calendario/natal-do-rio-arvore-enseada-de-botafogo/" target="_blank" rel="noopener">Página da árvore ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%C3%81rvore+da+Enseada+de+Botafogo&amp;dates=20261224T180000/20261224T200000&amp;ctz=America/Sao_Paulo&amp;location=Enseada+de+Botafogo%2C+Botafogo&amp;details=%C3%81rvore+da+Enseada+de+Botafogo%0APraia+de+Botafogo+%C2%B7+hoje+e+todos+os+dias%2C+a+partir+das+18h%3B+a+%C3%A1rvore+acende+%C3%A0s+19h+%C2%B7+gr%C3%A1tis+%C2%B7+at%C3%A9+6/1%0A%0AMais+informa%C3%A7%C3%B5es:+https://riotur.rio/evento-calendario/natal-do-rio-arvore-enseada-de-botafogo/%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=%C3%81rvore%20da%20Enseada%20de%20Botafogo%20%C2%B7%20Enseada%20de%20Botafogo%2C%20Botafogo%20%C2%B7%2024/12%2C%2018h%20%C2%B7%20https://riotur.rio/evento-calendario/natal-do-rio-arvore-enseada-de-botafogo/%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev" data-cat="Rua" data-free="1" data-kid="1"><div class="t">18h45</div><div class="b">
+    <p class="k">Rua · Projeção <span class="free">grátis</span> <span class="kid">com criança</span></p>
+    <h3><em>O Quebra-Nozes</em> na fachada do Municipal</h3>
+    <p class="w">Theatro Municipal, Cinelândia · hoje a domingo, das 18h45 às 21h45 · grátis</p>
+    <p class="s">Cenas do balé de Tchaikovsky projetadas no prédio, até domingo. Lá dentro, o espetáculo estava sem ingressos à venda na quarta; aqui fora, ninguém confere o traje.</p>
+    <a class="go" href="https://cultura.rj.gov.br/projecao-de-o-quebra-nozes-volta-a-iluminar-a-fachada-do-theatro-municipal-do-rio-neste-natal/" target="_blank" rel="noopener">Página da projeção ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=O+Quebra-Nozes+na+fachada+do+Municipal&amp;dates=20261224T184500/20261224T214500&amp;ctz=America/Sao_Paulo&amp;location=Theatro+Municipal%2C+Cinel%C3%A2ndia&amp;details=O+Quebra-Nozes+na+fachada+do+Municipal%0ATheatro+Municipal%2C+Cinel%C3%A2ndia+%C2%B7+hoje+a+domingo%2C+das+18h45+%C3%A0s+21h45+%C2%B7+gr%C3%A1tis%0A%0AMais+informa%C3%A7%C3%B5es:+https://cultura.rj.gov.br/projecao-de-o-quebra-nozes-volta-a-iluminar-a-fachada-do-theatro-municipal-do-rio-neste-natal/%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=O%20Quebra-Nozes%20na%20fachada%20do%20Municipal%20%C2%B7%20Theatro%20Municipal%2C%20Cinel%C3%A2ndia%20%C2%B7%2024/12%2C%2018h45%20%C2%B7%20https://cultura.rj.gov.br/projecao-de-o-quebra-nozes-volta-a-iluminar-a-fachada-do-theatro-municipal-do-rio-neste-natal/%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+</section>
+
+<section class="day-sec" id="d-25-12"><h2>Sexta 25/12<a class="up" href="#dias" aria-label="Voltar aos dias">↑ dias</a></h2>
+  <article class="ev" data-cat="Rua" data-free="1"><div class="t">15h</div><div class="b">
+    <p class="k">Rua · Samba <span class="free">grátis</span></p>
+    <h3>Samba do Pasmado, lado B de Natal</h3>
+    <p class="w">Praça Engenheiro Bernardo Saião, Botafogo · sexta, das 15h às 22h30 · grátis até as 18h, com ingresso; depois, contribuição a partir de R$ 15,99</p>
+    <p class="s">Roda ao ar livre com o grupo Lado B, DJ Carol Barros e convidados, para emendar no almoço. A contribuição paga banheiro, segurança e limpeza da praça.</p>
+    <a class="go" href="https://www.sympla.com.br/evento/samba-do-pasmado-lado-b-de-natal/3686034" target="_blank" rel="noopener">Ingressos ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Samba+do+Pasmado%2C+lado+B+de+Natal&amp;dates=20261225T150000/20261225T223000&amp;ctz=America/Sao_Paulo&amp;location=Pra%C3%A7a+Engenheiro+Bernardo+Sai%C3%A3o%2C+Botafogo&amp;details=Samba+do+Pasmado%2C+lado+B+de+Natal%0APra%C3%A7a+Engenheiro+Bernardo+Sai%C3%A3o%2C+Botafogo+%C2%B7+sexta%2C+das+15h+%C3%A0s+22h30+%C2%B7+gr%C3%A1tis+at%C3%A9+as+18h%2C+com+ingresso%3B+depois%2C+contribui%C3%A7%C3%A3o+a+partir+de+R%24+15%2C99%0A%0AMais+informa%C3%A7%C3%B5es:+https://www.sympla.com.br/evento/samba-do-pasmado-lado-b-de-natal/3686034%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Samba%20do%20Pasmado%2C%20lado%20B%20de%20Natal%20%C2%B7%20Pra%C3%A7a%20Engenheiro%20Bernardo%20Sai%C3%A3o%2C%20Botafogo%20%C2%B7%2025/12%2C%2015h%20%C2%B7%20https://www.sympla.com.br/evento/samba-do-pasmado-lado-b-de-natal/3686034%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev" data-cat="Rua" data-free="1"><div class="t">16h</div><div class="b">
+    <p class="k">Rua · Samba <span class="free">grátis</span></p>
+    <h3>Samba do Senado na Praça Tiradentes</h3>
+    <p class="w">Praça Tiradentes, Centro · sexta, das 16h às 3h · grátis, com ingresso, ou R$ 18,99 pelo acesso preferencial</p>
+    <p class="s">Edição de Natal com a Mangueira, o grupo Galocantô, o Samba do Xoxó, o Pagode da Garagem e o Samba de Ponta. São onze horas de roda; a rabanada aguenta esperar.</p>
+    <a class="go" href="https://www.sympla.com.br/evento/samba-do-senado-edicao-natal-mangueira-pagode-da-garagem-galocanto-xoxo-e-samba-de-ponta/3678152" target="_blank" rel="noopener">Ingressos ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Samba+do+Senado+na+Pra%C3%A7a+Tiradentes&amp;dates=20261225T160000/20261225T235900&amp;ctz=America/Sao_Paulo&amp;location=Pra%C3%A7a+Tiradentes%2C+Centro&amp;details=Samba+do+Senado+na+Pra%C3%A7a+Tiradentes%0APra%C3%A7a+Tiradentes%2C+Centro+%C2%B7+sexta%2C+das+16h+%C3%A0s+3h+%C2%B7+gr%C3%A1tis%2C+com+ingresso%2C+ou+R%24+18%2C99+pelo+acesso+preferencial%0A%0AMais+informa%C3%A7%C3%B5es:+https://www.sympla.com.br/evento/samba-do-senado-edicao-natal-mangueira-pagode-da-garagem-galocanto-xoxo-e-samba-de-ponta/3678152%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Samba%20do%20Senado%20na%20Pra%C3%A7a%20Tiradentes%20%C2%B7%20Pra%C3%A7a%20Tiradentes%2C%20Centro%20%C2%B7%2025/12%2C%2016h%20%C2%B7%20https://www.sympla.com.br/evento/samba-do-senado-edicao-natal-mangueira-pagode-da-garagem-galocanto-xoxo-e-samba-de-ponta/3678152%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev hl" id="dest-1" data-cat="Infantil" data-kid="1"><div class="t">18h30</div><div class="b">
+    <p class="k">Infantil · Cinema <span class="kid">com criança</span> <span class="hlt">Destaque</span></p>
+    <h3>Curtas animados de Natal</h3>
+    <p class="w">Estação Claro Rio, Rua Voluntários da Pátria 35, Botafogo · sexta, 18h30 · R$ 23 · livre · 132 min</p>
+    <p class="s">Sessão única de animações natalinas, na mostra HoHoHo. São mais de duas horas: vale combinar antes a política de pipoca.</p>
+    <a class="go" href="https://www.ingresso.com/filme/programa-de-curtas-animados-natalinos?city=rio-de-janeiro" target="_blank" rel="noopener">Sessões ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Curtas+animados+de+Natal&amp;dates=20261225T183000/20261225T204500&amp;ctz=America/Sao_Paulo&amp;location=Esta%C3%A7%C3%A3o+Claro+Rio%2C+Botafogo&amp;details=Curtas+animados+de+Natal%0AEsta%C3%A7%C3%A3o+Claro+Rio%2C+Rua+Volunt%C3%A1rios+da+P%C3%A1tria+35%2C+Botafogo+%C2%B7+sexta%2C+18h30+%C2%B7+R%24+23+%C2%B7+livre+%C2%B7+132+min%0A%0AMais+informa%C3%A7%C3%B5es:+https://www.ingresso.com/filme/programa-de-curtas-animados-natalinos%3Fcity%3Drio-de-janeiro%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Curtas%20animados%20de%20Natal%20%C2%B7%20Esta%C3%A7%C3%A3o%20Claro%20Rio%2C%20Botafogo%20%C2%B7%2025/12%2C%2018h30%20%C2%B7%20https://www.ingresso.com/filme/programa-de-curtas-animados-natalinos%3Fcity%3Drio-de-janeiro%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev hl" id="dest-2" data-cat="Música"><div class="t">19h</div><div class="b">
+    <p class="k">Música · Samba <span class="hlt">Destaque</span></p>
+    <h3>Pretinho da Serrinha e convidados</h3>
+    <p class="w">Brava Arena Jockey, Praça Santos Dumont 31, Gávea · sexta, 19h (portões às 18h) · R$ 170 (meia R$ 85) · 16 anos</p>
+    <p class="s">O percussionista e compositor, parceiro de Seu Jorge em <em>Burguesinha</em>, fecha a temporada de sua roda no Jockey. A lista de convidados não foi divulgada.</p>
+    <a class="go" href="https://www.ticketmaster.com.br/event/pretinho-da-serrinha-brava-arena-jockey" target="_blank" rel="noopener">Ingressos ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Pretinho+da+Serrinha+e+convidados&amp;dates=20261225T190000/20261225T230000&amp;ctz=America/Sao_Paulo&amp;location=Brava+Arena+Jockey%2C+G%C3%A1vea&amp;details=Pretinho+da+Serrinha+e+convidados%0ABrava+Arena+Jockey%2C+Pra%C3%A7a+Santos+Dumont+31%2C+G%C3%A1vea+%C2%B7+sexta%2C+19h+%28port%C3%B5es+%C3%A0s+18h%29+%C2%B7+R%24+170+%28meia+R%24+85%29+%C2%B7+16+anos%0A%0AMais+informa%C3%A7%C3%B5es:+https://www.ticketmaster.com.br/event/pretinho-da-serrinha-brava-arena-jockey%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Pretinho%20da%20Serrinha%20e%20convidados%20%C2%B7%20Brava%20Arena%20Jockey%2C%20G%C3%A1vea%20%C2%B7%2025/12%2C%2019h%20%C2%B7%20https://www.ticketmaster.com.br/event/pretinho-da-serrinha-brava-arena-jockey%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+</section>
+
+<section class="day-sec" id="d-26-12"><h2>Sábado 26/12<a class="up" href="#dias" aria-label="Voltar aos dias">↑ dias</a></h2>
+  <article class="ev" data-cat="Infantil" data-free="1" data-kid="1"><div class="t">11h</div><div class="b">
+    <p class="k">Infantil · Museu <span class="free">grátis</span> <span class="kid">com criança</span></p>
+    <h3>Caça ao tesouro e histórias no CCBB</h3>
+    <p class="w">CCBB, Rua Primeiro de Março 66, Centro · sábado, 11h (3 a 6 anos), 15h (3 a 7 anos) e 16h; domingo, 11h (bebês), 15h (2 a 3 anos) e 16h · grátis</p>
+    <p class="s">No sábado, as crianças procuram pistas pelo prédio e brincam com luz e sombra. Às 16h, nos dois dias, tem contação de histórias. Prédio com ar-condicionado, detalhe nada pequeno.</p>
+    <a class="go" href="https://abihrj.com.br/noticias/rio-ccbb-programacao-gratuita-ferias-dezembro-2026" target="_blank" rel="noopener">Atividades e horários ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Ca%C3%A7a+ao+tesouro+e+hist%C3%B3rias+no+CCBB&amp;dates=20261226T110000/20261226T120000&amp;ctz=America/Sao_Paulo&amp;location=CCBB%2C+Rua+Primeiro+de+Mar%C3%A7o+66%2C+Centro&amp;details=Ca%C3%A7a+ao+tesouro+e+hist%C3%B3rias+no+CCBB%0ACCBB%2C+Rua+Primeiro+de+Mar%C3%A7o+66%2C+Centro+%C2%B7+s%C3%A1bado%2C+11h+%283+a+6+anos%29%2C+15h+%283+a+7+anos%29+e+16h%3B+domingo%2C+11h+%28beb%C3%AAs%29%2C+15h+%282+a+3+anos%29+e+16h+%C2%B7+gr%C3%A1tis%0A%0AMais+informa%C3%A7%C3%B5es:+https://abihrj.com.br/noticias/rio-ccbb-programacao-gratuita-ferias-dezembro-2026%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Ca%C3%A7a%20ao%20tesouro%20e%20hist%C3%B3rias%20no%20CCBB%20%C2%B7%20CCBB%2C%20Rua%20Primeiro%20de%20Mar%C3%A7o%2066%2C%20Centro%20%C2%B7%2026/12%2C%2011h%20%C2%B7%20https://abihrj.com.br/noticias/rio-ccbb-programacao-gratuita-ferias-dezembro-2026%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev" data-cat="Infantil" data-kid="1"><div class="t">11h</div><div class="b">
+    <p class="k">Infantil · Cinema <span class="kid">com criança</span></p>
+    <h3><em>Anastasia</em>, dublado</h3>
+    <p class="w">Estação Claro Gávea, Shopping da Gávea · sábado e domingo, 11h · R$ 23 · livre · 94 min</p>
+    <p class="s">Na animação de 1997, uma órfã sem memória parte para Paris, perseguida por Rasputin. Muito pai na plateia vai fingir que não lembra das canções.</p>
+    <a class="go" href="https://www.ingresso.com/filme/anastasia?city=rio-de-janeiro" target="_blank" rel="noopener">Sessões ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Anastasia%2C+dublado&amp;dates=20261226T110000/20261226T124000&amp;ctz=America/Sao_Paulo&amp;location=Esta%C3%A7%C3%A3o+Claro+G%C3%A1vea%2C+G%C3%A1vea&amp;details=Anastasia%2C+dublado%0AEsta%C3%A7%C3%A3o+Claro+G%C3%A1vea%2C+Shopping+da+G%C3%A1vea+%C2%B7+s%C3%A1bado+e+domingo%2C+11h+%C2%B7+R%24+23+%C2%B7+livre+%C2%B7+94+min%0A%0AMais+informa%C3%A7%C3%B5es:+https://www.ingresso.com/filme/anastasia%3Fcity%3Drio-de-janeiro%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Anastasia%2C%20dublado%20%C2%B7%20Esta%C3%A7%C3%A3o%20Claro%20G%C3%A1vea%2C%20G%C3%A1vea%20%C2%B7%2026/12%2C%2011h%20%C2%B7%20https://www.ingresso.com/filme/anastasia%3Fcity%3Drio-de-janeiro%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev" data-cat="Cinema"><div class="t">11h</div><div class="b">
+    <p class="k">Cinema · Mostra HoHoHo</p>
+    <h3><em>A ceia dos acusados</em>, de W.S. Van Dyke</h3>
+    <p class="w">Estação Claro Rio, Botafogo · sábado, 11h · R$ 23 · livre · 91 min</p>
+    <p class="s">Comédia policial de 1934: um casal chique, um cachorro e um crime a resolver na época do Natal. Bebe-se em cena como em poucas ceias de família.</p>
+    <a class="go" href="https://www.ingresso.com/filme/a-ceia-dos-acusados?city=rio-de-janeiro" target="_blank" rel="noopener">Sessão ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=A+ceia+dos+acusados%2C+de+W.S.+Van+Dyke&amp;dates=20261226T110000/20261226T123500&amp;ctz=America/Sao_Paulo&amp;location=Esta%C3%A7%C3%A3o+Claro+Rio%2C+Botafogo&amp;details=A+ceia+dos+acusados%2C+de+W.S.+Van+Dyke%0AEsta%C3%A7%C3%A3o+Claro+Rio%2C+Botafogo+%C2%B7+s%C3%A1bado%2C+11h+%C2%B7+R%24+23+%C2%B7+livre+%C2%B7+91+min%0A%0AMais+informa%C3%A7%C3%B5es:+https://www.ingresso.com/filme/a-ceia-dos-acusados%3Fcity%3Drio-de-janeiro%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=A%20ceia%20dos%20acusados%2C%20de%20W.S.%20Van%20Dyke%20%C2%B7%20Esta%C3%A7%C3%A3o%20Claro%20Rio%2C%20Botafogo%20%C2%B7%2026/12%2C%2011h%20%C2%B7%20https://www.ingresso.com/filme/a-ceia-dos-acusados%3Fcity%3Drio-de-janeiro%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev" data-cat="Rua"><div class="t">12h</div><div class="b">
+    <p class="k">Rua · Festival</p>
+    <h3>Rock 80 Festival na Praça do Lido</h3>
+    <p class="w">Praça do Lido, Copacabana · sábado e domingo, das 12h às 22h · R$ 10 ou 2 kg de alimento</p>
+    <p class="s">Dez bandas, DJ, barracas de comida e espaço para crianças. Rock dos anos 80 ao ar livre, para quem decorou as letras antes de entender o inglês.</p>
+    <a class="go" href="https://tasendo.com.br/rio-de-janeiro/festas/rock-80-festival-copacabana-26-e-27-dezembro" target="_blank" rel="noopener">Página do festival ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Rock+80+Festival+na+Pra%C3%A7a+do+Lido&amp;dates=20261226T120000/20261226T220000&amp;ctz=America/Sao_Paulo&amp;location=Pra%C3%A7a+do+Lido%2C+Copacabana&amp;details=Rock+80+Festival+na+Pra%C3%A7a+do+Lido%0APra%C3%A7a+do+Lido%2C+Copacabana+%C2%B7+s%C3%A1bado+e+domingo%2C+das+12h+%C3%A0s+22h+%C2%B7+R%24+10+ou+2+kg+de+alimento%0A%0AMais+informa%C3%A7%C3%B5es:+https://tasendo.com.br/rio-de-janeiro/festas/rock-80-festival-copacabana-26-e-27-dezembro%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Rock%2080%20Festival%20na%20Pra%C3%A7a%20do%20Lido%20%C2%B7%20Pra%C3%A7a%20do%20Lido%2C%20Copacabana%20%C2%B7%2026/12%2C%2012h%20%C2%B7%20https://tasendo.com.br/rio-de-janeiro/festas/rock-80-festival-copacabana-26-e-27-dezembro%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev hl" id="dest-3" data-cat="Rua" data-free="1"><div class="t">15h</div><div class="b">
+    <p class="k">Rua · Carnaval <span class="free">grátis</span> <span class="hlt">Destaque</span></p>
+    <h3>Pré-réveillon do Cordão da Bola Preta</h3>
+    <p class="w">Alfa Bar e Cultura, Rua do Mercado 34, Centro · sábado, 15h · grátis</p>
+    <p class="s">A banda do bloco fundado em 1918 toca no bar e sebo do Boulevard Olímpico, com roda do sambista Mingo. O Natal foi ontem; o Carnaval não quis esperar.</p>
+    <a class="go" href="https://abihrj.com.br/noticias/rio-centro-cordao-da-bola-preta-pre-reveillon-mingo-26-dezembro-2026" target="_blank" rel="noopener">Página da festa ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Pr%C3%A9-r%C3%A9veillon+do+Cord%C3%A3o+da+Bola+Preta&amp;dates=20261226T150000/20261226T190000&amp;ctz=America/Sao_Paulo&amp;location=Alfa+Bar+e+Cultura%2C+Rua+do+Mercado+34%2C+Centro&amp;details=Pr%C3%A9-r%C3%A9veillon+do+Cord%C3%A3o+da+Bola+Preta%0AAlfa+Bar+e+Cultura%2C+Rua+do+Mercado+34%2C+Centro+%C2%B7+s%C3%A1bado%2C+15h+%C2%B7+gr%C3%A1tis%0A%0AMais+informa%C3%A7%C3%B5es:+https://abihrj.com.br/noticias/rio-centro-cordao-da-bola-preta-pre-reveillon-mingo-26-dezembro-2026%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Pr%C3%A9-r%C3%A9veillon%20do%20Cord%C3%A3o%20da%20Bola%20Preta%20%C2%B7%20Alfa%20Bar%20e%20Cultura%2C%20Rua%20do%20Mercado%2034%2C%20Centro%20%C2%B7%2026/12%2C%2015h%20%C2%B7%20https://abihrj.com.br/noticias/rio-centro-cordao-da-bola-preta-pre-reveillon-mingo-26-dezembro-2026%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev hl" id="dest-4" data-cat="Rua" data-free="1"><div class="t">17h</div><div class="b">
+    <p class="k">Rua · Samba <span class="free">grátis</span> <span class="hlt">Destaque</span></p>
+    <h3>Zeca Pagodinho, Alcione e Jorge Aragão na praia</h3>
+    <p class="w">Palco Rio, Praia de Copacabana · sábado, a partir das 17h; o trio entra às 19h30 · grátis</p>
+    <p class="s">Os três dividem o palco no show <em>O Maior Encontro do Samba</em>; às 18h tem Pretinho da Serrinha. A Avenida Atlântica fecha para carros o dia todo: vá de metrô.</p>
+    <a class="go" href="https://abihrj.com.br/noticias/rio-encontro-de-natal-copacabana-transito-interdicoes-26-dezembro-2026" target="_blank" rel="noopener">Horários e trânsito ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Zeca+Pagodinho%2C+Alcione+e+Jorge+Arag%C3%A3o+na+praia&amp;dates=20261226T170000/20261226T230000&amp;ctz=America/Sao_Paulo&amp;location=Palco+Rio%2C+Praia+de+Copacabana&amp;details=Zeca+Pagodinho%2C+Alcione+e+Jorge+Arag%C3%A3o+na+praia%0APalco+Rio%2C+Praia+de+Copacabana+%C2%B7+s%C3%A1bado%2C+a+partir+das+17h%3B+o+trio+entra+%C3%A0s+19h30+%C2%B7+gr%C3%A1tis%0A%0AMais+informa%C3%A7%C3%B5es:+https://abihrj.com.br/noticias/rio-encontro-de-natal-copacabana-transito-interdicoes-26-dezembro-2026%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Zeca%20Pagodinho%2C%20Alcione%20e%20Jorge%20Arag%C3%A3o%20na%20praia%20%C2%B7%20Palco%20Rio%2C%20Praia%20de%20Copacabana%20%C2%B7%2026/12%2C%2017h%20%C2%B7%20https://abihrj.com.br/noticias/rio-encontro-de-natal-copacabana-transito-interdicoes-26-dezembro-2026%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev" data-cat="Debate" data-free="1"><div class="t">17h</div><div class="b">
+    <p class="k">Debate · Cultura popular <span class="free">grátis</span></p>
+    <h3>Luiz Antonio Simas no MIS</h3>
+    <p class="w">Terraço do MIS, Av. Atlântica 3432, Copacabana · sábado, 17h (casa abre às 16h) · grátis · ingressos esgotados on-line · livre</p>
+    <p class="s">O historiador, autor de mais de 30 livros sobre samba, terreiros e botequins, fala da cultura como caminho de transformação social. Depois, conversa e autógrafos.</p>
+    <a class="go" href="https://www.sympla.com.br/evento/tem-temporada-de-encontros-e-memorias/3683152" target="_blank" rel="noopener">Página da palestra ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Luiz+Antonio+Simas+no+MIS&amp;dates=20261226T170000/20261226T183000&amp;ctz=America/Sao_Paulo&amp;location=Museu+da+Imagem+e+do+Som%2C+Copacabana&amp;details=Luiz+Antonio+Simas+no+MIS%0ATerra%C3%A7o+do+MIS%2C+Av.+Atl%C3%A2ntica+3432%2C+Copacabana+%C2%B7+s%C3%A1bado%2C+17h+%28casa+abre+%C3%A0s+16h%29+%C2%B7+gr%C3%A1tis+%C2%B7+ingressos+esgotados+on-line+%C2%B7+livre%0A%0AMais+informa%C3%A7%C3%B5es:+https://www.sympla.com.br/evento/tem-temporada-de-encontros-e-memorias/3683152%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Luiz%20Antonio%20Simas%20no%20MIS%20%C2%B7%20Museu%20da%20Imagem%20e%20do%20Som%2C%20Copacabana%20%C2%B7%2026/12%2C%2017h%20%C2%B7%20https://www.sympla.com.br/evento/tem-temporada-de-encontros-e-memorias/3683152%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev" data-cat="Música"><div class="t">17h30</div><div class="b">
+    <p class="k">Música · Forró</p>
+    <h3>Forró de Pife Descalço</h3>
+    <p class="w">Rampa, Lugar de Criação, Rua Sá Ferreira 202, Copacabana · sábado, das 17h30 às 22h · R$ 44, no último lote</p>
+    <p class="s">Último baile do ano, com aula das 18h às 19h e música ao vivo em seguida. Acaba às 22h, e sem sapato: um forró que respeita a coluna.</p>
+    <a class="go" href="https://www.sympla.com.br/evento/forro-de-pife-descalco-ultimo-do-ano/3688191" target="_blank" rel="noopener">Ingressos ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Forr%C3%B3+de+Pife+Descal%C3%A7o&amp;dates=20261226T173000/20261226T220000&amp;ctz=America/Sao_Paulo&amp;location=Rampa%2C+Lugar+de+Cria%C3%A7%C3%A3o%2C+Copacabana&amp;details=Forr%C3%B3+de+Pife+Descal%C3%A7o%0ARampa%2C+Lugar+de+Cria%C3%A7%C3%A3o%2C+Rua+S%C3%A1+Ferreira+202%2C+Copacabana+%C2%B7+s%C3%A1bado%2C+das+17h30+%C3%A0s+22h+%C2%B7+R%24+44%2C+no+%C3%BAltimo+lote%0A%0AMais+informa%C3%A7%C3%B5es:+https://www.sympla.com.br/evento/forro-de-pife-descalco-ultimo-do-ano/3688191%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Forr%C3%B3%20de%20Pife%20Descal%C3%A7o%20%C2%B7%20Rampa%2C%20Lugar%20de%20Cria%C3%A7%C3%A3o%2C%20Copacabana%20%C2%B7%2026/12%2C%2017h30%20%C2%B7%20https://www.sympla.com.br/evento/forro-de-pife-descalco-ultimo-do-ano/3688191%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev" data-cat="Música" data-free="1"><div class="t">18h</div><div class="b">
+    <p class="k">Música · Lagoa <span class="free">grátis</span></p>
+    <h3>Sergio Krakowski e Tambores de Aço na Lagoa</h3>
+    <p class="w">Lagoon, Lagoa Rodrigo de Freitas · sábado: Tambores de Aço, 18h; Sergio Krakowski, 19h30 · grátis, com ingresso no app GoDream ou no local</p>
+    <p class="s">O percussionista Sergio Krakowski mostra <em>Boca do Tempo</em>, e o grupo Tambores de Aço, <em>Reluz</em>. No intervalo, às 19h, acende a Árvore da Lagoa.</p>
+    <a class="go" href="https://abihrj.com.br/noticias/rio-arvore-da-lagoa-pedalinho-gratis-programacao-infantil-26-27-dezembro-2026" target="_blank" rel="noopener">Programação ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Sergio+Krakowski+e+Tambores+de+A%C3%A7o+na+Lagoa&amp;dates=20261226T180000/20261226T210000&amp;ctz=America/Sao_Paulo&amp;location=Lagoon%2C+Lagoa&amp;details=Sergio+Krakowski+e+Tambores+de+A%C3%A7o+na+Lagoa%0ALagoon%2C+Lagoa+Rodrigo+de+Freitas+%C2%B7+s%C3%A1bado:+Tambores+de+A%C3%A7o%2C+18h%3B+Sergio+Krakowski%2C+19h30+%C2%B7+gr%C3%A1tis%2C+com+ingresso+no+app+GoDream+ou+no+local%0A%0AMais+informa%C3%A7%C3%B5es:+https://abihrj.com.br/noticias/rio-arvore-da-lagoa-pedalinho-gratis-programacao-infantil-26-27-dezembro-2026%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Sergio%20Krakowski%20e%20Tambores%20de%20A%C3%A7o%20na%20Lagoa%20%C2%B7%20Lagoon%2C%20Lagoa%20%C2%B7%2026/12%2C%2018h%20%C2%B7%20https://abihrj.com.br/noticias/rio-arvore-da-lagoa-pedalinho-gratis-programacao-infantil-26-27-dezembro-2026%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev" data-cat="Música"><div class="t">19h</div><div class="b">
+    <p class="k">Música · Carnaval</p>
+    <h3>Ensaio da bateria do Monobloco</h3>
+    <p class="w">Brava Arena Jockey, Praça Santos Dumont 31, Gávea · sábado, 19h (portões às 17h) · pista R$ 140 (meia R$ 70) · 16 anos</p>
+    <p class="s">A bateria completa ensaia para 2027, com Celso Alvim na regência e Pedro Luís entre os músicos.</p>
+    <a class="go" href="https://www.ticketmaster.com.br/event/ensaio-de-bateria-do-monobloco-brava-arena-jockey" target="_blank" rel="noopener">Ingressos ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Ensaio+da+bateria+do+Monobloco&amp;dates=20261226T190000/20261226T220000&amp;ctz=America/Sao_Paulo&amp;location=Brava+Arena+Jockey%2C+G%C3%A1vea&amp;details=Ensaio+da+bateria+do+Monobloco%0ABrava+Arena+Jockey%2C+Pra%C3%A7a+Santos+Dumont+31%2C+G%C3%A1vea+%C2%B7+s%C3%A1bado%2C+19h+%28port%C3%B5es+%C3%A0s+17h%29+%C2%B7+pista+R%24+140+%28meia+R%24+70%29+%C2%B7+16+anos%0A%0AMais+informa%C3%A7%C3%B5es:+https://www.ticketmaster.com.br/event/ensaio-de-bateria-do-monobloco-brava-arena-jockey%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Ensaio%20da%20bateria%20do%20Monobloco%20%C2%B7%20Brava%20Arena%20Jockey%2C%20G%C3%A1vea%20%C2%B7%2026/12%2C%2019h%20%C2%B7%20https://www.ticketmaster.com.br/event/ensaio-de-bateria-do-monobloco-brava-arena-jockey%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev" data-cat="Música"><div class="t">20h</div><div class="b">
+    <p class="k">Música · MPB</p>
+    <h3>Carol Saboya: <em>Bossas e outros sons</em></h3>
+    <p class="w">Vinícius Show Bar, Rua Vinícius de Moraes 35, 2º andar, Ipanema · sábado, 20h · R$ 132 (meia R$ 66)</p>
+    <p class="s">Com piano, baixo e bateria, a cantora festeja 25 anos de carreira. No roteiro, Baden Powell, Tom Jobim e <em>Sá Marina</em>, parceria do pai dela, Antonio Adolfo, com Tibério Gaspar.</p>
+    <a class="go" href="https://www.sympla.com.br/evento/carol-saboya-no-show-bossas-e-outros-sons/3654884" target="_blank" rel="noopener">Ingressos ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Carol+Saboya:+Bossas+e+outros+sons&amp;dates=20261226T200000/20261226T211500&amp;ctz=America/Sao_Paulo&amp;location=Vin%C3%ADcius+Show+Bar%2C+Ipanema&amp;details=Carol+Saboya:+Bossas+e+outros+sons%0AVin%C3%ADcius+Show+Bar%2C+Rua+Vin%C3%ADcius+de+Moraes+35%2C+2%C2%BA+andar%2C+Ipanema+%C2%B7+s%C3%A1bado%2C+20h+%C2%B7+R%24+132+%28meia+R%24+66%29%0A%0AMais+informa%C3%A7%C3%B5es:+https://www.sympla.com.br/evento/carol-saboya-no-show-bossas-e-outros-sons/3654884%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Carol%20Saboya:%20Bossas%20e%20outros%20sons%20%C2%B7%20Vin%C3%ADcius%20Show%20Bar%2C%20Ipanema%20%C2%B7%2026/12%2C%2020h%20%C2%B7%20https://www.sympla.com.br/evento/carol-saboya-no-show-bossas-e-outros-sons/3654884%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev" data-cat="Cinema"><div class="t">21h</div><div class="b">
+    <p class="k">Cinema · Mostra HoHoHo</p>
+    <h3><em>Tudo o que o céu permite</em>, de Douglas Sirk</h3>
+    <p class="w">Estação Claro Rio, Botafogo · sábado, 21h · R$ 23 · livre · 89 min</p>
+    <p class="s">Melodrama de 1955 em que uma viúva se apaixona pelo jardineiro mais novo e escandaliza os filhos e a vizinhança.</p>
+    <a class="go" href="https://www.ingresso.com/filme/tudo-o-que-o-ceu-permite?city=rio-de-janeiro" target="_blank" rel="noopener">Sessão ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Tudo+o+que+o+c%C3%A9u+permite%2C+de+Douglas+Sirk&amp;dates=20261226T210000/20261226T223000&amp;ctz=America/Sao_Paulo&amp;location=Esta%C3%A7%C3%A3o+Claro+Rio%2C+Botafogo&amp;details=Tudo+o+que+o+c%C3%A9u+permite%2C+de+Douglas+Sirk%0AEsta%C3%A7%C3%A3o+Claro+Rio%2C+Botafogo+%C2%B7+s%C3%A1bado%2C+21h+%C2%B7+R%24+23+%C2%B7+livre+%C2%B7+89+min%0A%0AMais+informa%C3%A7%C3%B5es:+https://www.ingresso.com/filme/tudo-o-que-o-ceu-permite%3Fcity%3Drio-de-janeiro%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Tudo%20o%20que%20o%20c%C3%A9u%20permite%2C%20de%20Douglas%20Sirk%20%C2%B7%20Esta%C3%A7%C3%A3o%20Claro%20Rio%2C%20Botafogo%20%C2%B7%2026/12%2C%2021h%20%C2%B7%20https://www.ingresso.com/filme/tudo-o-que-o-ceu-permite%3Fcity%3Drio-de-janeiro%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev" data-cat="Música"><div class="t">21h</div><div class="b">
+    <p class="k">Música · Bossa nova</p>
+    <h3>Ithamara Koorax no Beco das Garrafas</h3>
+    <p class="w">Bottle's Bar, Rua Duvivier 37, Copacabana · sábado e domingo, 21h e 22h30 · R$ 100</p>
+    <p class="s">A cantora de voz larga e carreira internacional faz duas sessões por noite de bossa nova, na sala onde o gênero engatinhou. No sábado, conte com a multidão da praia ali ao lado.</p>
+    <a class="go" href="https://becodasgarrafas.com.br/principal/events/" target="_blank" rel="noopener">Agenda da casa ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Ithamara+Koorax+no+Beco+das+Garrafas&amp;dates=20261226T210000/20261226T221500&amp;ctz=America/Sao_Paulo&amp;location=Beco+das+Garrafas%2C+Copacabana&amp;details=Ithamara+Koorax+no+Beco+das+Garrafas%0ABottle%27s+Bar%2C+Rua+Duvivier+37%2C+Copacabana+%C2%B7+s%C3%A1bado+e+domingo%2C+21h+e+22h30+%C2%B7+R%24+100%0A%0AMais+informa%C3%A7%C3%B5es:+https://becodasgarrafas.com.br/principal/events/%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Ithamara%20Koorax%20no%20Beco%20das%20Garrafas%20%C2%B7%20Beco%20das%20Garrafas%2C%20Copacabana%20%C2%B7%2026/12%2C%2021h%20%C2%B7%20https://becodasgarrafas.com.br/principal/events/%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev" data-cat="Música"><div class="t">22h40</div><div class="b">
+    <p class="k">Música · Samba</p>
+    <h3>Casuarina no Beco do Rato</h3>
+    <p class="w">Beco do Rato, Rua Joaquim Silva 11, Lapa · sábado, 22h40 (casa abre às 18h) · a partir de R$ 38,99</p>
+    <p class="s">O grupo bate ponto ali no último sábado de cada mês; antes, às 19h, toca o Favelou. Quem pretende chegar inteiro às 22h40 deve considerar uma sesta.</p>
+    <a class="go" href="https://www.sympla.com.br/evento/casuarina-26-de-dezembro-sabado-no-beco-do-rato/3680721" target="_blank" rel="noopener">Ingressos ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Casuarina+no+Beco+do+Rato&amp;dates=20261226T224000/20261226T235900&amp;ctz=America/Sao_Paulo&amp;location=Beco+do+Rato%2C+Lapa&amp;details=Casuarina+no+Beco+do+Rato%0ABeco+do+Rato%2C+Rua+Joaquim+Silva+11%2C+Lapa+%C2%B7+s%C3%A1bado%2C+22h40+%28casa+abre+%C3%A0s+18h%29+%C2%B7+a+partir+de+R%24+38%2C99%0A%0AMais+informa%C3%A7%C3%B5es:+https://www.sympla.com.br/evento/casuarina-26-de-dezembro-sabado-no-beco-do-rato/3680721%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Casuarina%20no%20Beco%20do%20Rato%20%C2%B7%20Beco%20do%20Rato%2C%20Lapa%20%C2%B7%2026/12%2C%2022h40%20%C2%B7%20https://www.sympla.com.br/evento/casuarina-26-de-dezembro-sabado-no-beco-do-rato/3680721%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+</section>
+
+<section class="day-sec" id="d-27-12"><h2>Domingo 27/12<a class="up" href="#dias" aria-label="Voltar aos dias">↑ dias</a></h2>
+  <article class="ev hl" id="dest-5" data-cat="Música"><div class="t">16h</div><div class="b">
+    <p class="k">Música · Samba <span class="hlt">Destaque</span></p>
+    <h3>Reencontro da Orquestra Republicana</h3>
+    <p class="w">Alfa Bar e Cultura, Rua do Mercado 34, Centro · domingo, das 16h às 20h · a partir de R$ 17</p>
+    <p class="s">A orquestra dos bailes do Clube dos Democráticos volta a se juntar, ao ar livre e com crianças bem-vindas, em homenagem ao músico Eduardo Gallotti.</p>
+    <a class="go" href="https://tasendo.com.br/rio-de-janeiro/festas/orquestra-republicana-no-alfa-bar" target="_blank" rel="noopener">Página do baile ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Reencontro+da+Orquestra+Republicana&amp;dates=20261227T160000/20261227T200000&amp;ctz=America/Sao_Paulo&amp;location=Alfa+Bar+e+Cultura%2C+Centro&amp;details=Reencontro+da+Orquestra+Republicana%0AAlfa+Bar+e+Cultura%2C+Rua+do+Mercado+34%2C+Centro+%C2%B7+domingo%2C+das+16h+%C3%A0s+20h+%C2%B7+a+partir+de+R%24+17%0A%0AMais+informa%C3%A7%C3%B5es:+https://tasendo.com.br/rio-de-janeiro/festas/orquestra-republicana-no-alfa-bar%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Reencontro%20da%20Orquestra%20Republicana%20%C2%B7%20Alfa%20Bar%20e%20Cultura%2C%20Centro%20%C2%B7%2027/12%2C%2016h%20%C2%B7%20https://tasendo.com.br/rio-de-janeiro/festas/orquestra-republicana-no-alfa-bar%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev hl" id="dest-6" data-cat="Infantil" data-free="1" data-kid="1"><div class="t">17h30</div><div class="b">
+    <p class="k">Infantil · Música <span class="free">grátis</span> <span class="kid">com criança</span> <span class="hlt">Destaque</span></p>
+    <h3>Macatchula na Lagoa: show para crianças</h3>
+    <p class="w">Lagoon, Lagoa Rodrigo de Freitas · domingo, 17h30 (espaço aberto das 17h às 22h) · grátis, com ingresso no app GoDream ou no local</p>
+    <p class="s">Música e brincadeira antes de a árvore acender, às 19h. Às 19h30 toca a Orquestra de Ritmos Batuquebato. O pedalinho também é de graça, com agendamento pelo aplicativo.</p>
+    <a class="go" href="https://abihrj.com.br/noticias/rio-arvore-da-lagoa-pedalinho-gratis-programacao-infantil-26-27-dezembro-2026" target="_blank" rel="noopener">Programação ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Macatchula+na+Lagoa:+show+para+crian%C3%A7as&amp;dates=20261227T173000/20261227T190000&amp;ctz=America/Sao_Paulo&amp;location=Lagoon%2C+Lagoa&amp;details=Macatchula+na+Lagoa:+show+para+crian%C3%A7as%0ALagoon%2C+Lagoa+Rodrigo+de+Freitas+%C2%B7+domingo%2C+17h30+%28espa%C3%A7o+aberto+das+17h+%C3%A0s+22h%29+%C2%B7+gr%C3%A1tis%2C+com+ingresso+no+app+GoDream+ou+no+local%0A%0AMais+informa%C3%A7%C3%B5es:+https://abihrj.com.br/noticias/rio-arvore-da-lagoa-pedalinho-gratis-programacao-infantil-26-27-dezembro-2026%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Macatchula%20na%20Lagoa:%20show%20para%20crian%C3%A7as%20%C2%B7%20Lagoon%2C%20Lagoa%20%C2%B7%2027/12%2C%2017h30%20%C2%B7%20https://abihrj.com.br/noticias/rio-arvore-da-lagoa-pedalinho-gratis-programacao-infantil-26-27-dezembro-2026%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev" data-cat="Música" data-free="1"><div class="t">18h</div><div class="b">
+    <p class="k">Música · Samba <span class="free">grátis</span></p>
+    <h3>Samba du Black no terraço do MIS</h3>
+    <p class="w">Terraço do MIS, Av. Atlântica 3432, Copacabana · domingo, 18h (casa abre às 17h) · grátis · ingressos esgotados on-line · livre</p>
+    <p class="s">O cantor Sandro de Souza comanda samba de raiz, MPB e pagode dos anos 90 diante do mar. Não entra roupa de banho: leve a camisa na bolsa.</p>
+    <a class="go" href="https://www.sympla.com.br/evento/tem-temporada-de-encontros-e-memorias/3683169" target="_blank" rel="noopener">Ingressos ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Samba+du+Black+no+terra%C3%A7o+do+MIS&amp;dates=20261227T180000/20261227T200000&amp;ctz=America/Sao_Paulo&amp;location=Museu+da+Imagem+e+do+Som%2C+Copacabana&amp;details=Samba+du+Black+no+terra%C3%A7o+do+MIS%0ATerra%C3%A7o+do+MIS%2C+Av.+Atl%C3%A2ntica+3432%2C+Copacabana+%C2%B7+domingo%2C+18h+%28casa+abre+%C3%A0s+17h%29+%C2%B7+gr%C3%A1tis+%C2%B7+ingressos+esgotados+on-line+%C2%B7+livre%0A%0AMais+informa%C3%A7%C3%B5es:+https://www.sympla.com.br/evento/tem-temporada-de-encontros-e-memorias/3683169%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Samba%20du%20Black%20no%20terra%C3%A7o%20do%20MIS%20%C2%B7%20Museu%20da%20Imagem%20e%20do%20Som%2C%20Copacabana%20%C2%B7%2027/12%2C%2018h%20%C2%B7%20https://www.sympla.com.br/evento/tem-temporada-de-encontros-e-memorias/3683169%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev hl" id="dest-7" data-cat="Música"><div class="t">20h</div><div class="b">
+    <p class="k">Música · MPB <span class="hlt">Destaque</span></p>
+    <h3>Elba Ramalho e Geraldo Azevedo</h3>
+    <p class="w">Brava Arena Jockey, Praça Santos Dumont 31, Gávea · domingo, 20h (portões às 18h) · pista R$ 340 (meia R$ 170) · 16 anos</p>
+    <p class="s">A paraibana e o pernambucano, parceiros de palco desde os tempos de <em>O Grande Encontro</em>, dividem a última noite da temporada no Jockey.</p>
+    <a class="go" href="https://www.ticketmaster.com.br/event/geraldo-azevedo-e-elba-ramalho-brava-arena-jockey" target="_blank" rel="noopener">Ingressos ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Elba+Ramalho+e+Geraldo+Azevedo&amp;dates=20261227T200000/20261227T220000&amp;ctz=America/Sao_Paulo&amp;location=Brava+Arena+Jockey%2C+G%C3%A1vea&amp;details=Elba+Ramalho+e+Geraldo+Azevedo%0ABrava+Arena+Jockey%2C+Pra%C3%A7a+Santos+Dumont+31%2C+G%C3%A1vea+%C2%B7+domingo%2C+20h+%28port%C3%B5es+%C3%A0s+18h%29+%C2%B7+pista+R%24+340+%28meia+R%24+170%29+%C2%B7+16+anos%0A%0AMais+informa%C3%A7%C3%B5es:+https://www.ticketmaster.com.br/event/geraldo-azevedo-e-elba-ramalho-brava-arena-jockey%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Elba%20Ramalho%20e%20Geraldo%20Azevedo%20%C2%B7%20Brava%20Arena%20Jockey%2C%20G%C3%A1vea%20%C2%B7%2027/12%2C%2020h%20%C2%B7%20https://www.ticketmaster.com.br/event/geraldo-azevedo-e-elba-ramalho-brava-arena-jockey%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+</section>
+
+<section class="day-sec" id="d-cartaz"><h2>Em cartaz a semana toda<a class="up" href="#dias" aria-label="Voltar aos dias">↑ dias</a></h2>
+  <article class="ev hl" id="dest-8" data-cat="Exposição" data-free="1"><div class="t">Até sáb</div><div class="b">
+    <p class="k">Exposição · Abertura <span class="free">grátis</span> <span class="hlt">Destaque</span></p>
+    <h3><em>Picasso: a construção de um gênio</em></h3>
+    <p class="w">Galeria VÃO, Sesc RJ, Av. Presidente Vargas 62, Centro · até sábado, 10h às 17h; em dezembro, não abre domingo · grátis, com ingresso · livre · até 14/2</p>
+    <p class="s">São 120 obras, 80 delas de Picasso, com as gravuras da série <em>Tauromaquia</em>, e trabalhos de Dora Maar, Françoise Gilot e Robert Capa. O gênio também rende fila: retire o ingresso antes.</p>
+    <a class="go" href="https://abihrj.com.br/noticias/rio-exposicao-picasso-sesc-rj-abre-22-dezembro-2026" target="_blank" rel="noopener">Dias e ingressos ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Picasso:+a+constru%C3%A7%C3%A3o+de+um+g%C3%AAnio&amp;dates=20261224T100000/20261224T110000&amp;ctz=America/Sao_Paulo&amp;location=Galeria+V%C3%83O%2C+Sesc+RJ%2C+Centro&amp;details=Picasso:+a+constru%C3%A7%C3%A3o+de+um+g%C3%AAnio%0AGaleria+V%C3%83O%2C+Sesc+RJ%2C+Av.+Presidente+Vargas+62%2C+Centro+%C2%B7+at%C3%A9+s%C3%A1bado%2C+10h+%C3%A0s+17h%3B+em+dezembro%2C+n%C3%A3o+abre+domingo+%C2%B7+gr%C3%A1tis%2C+com+ingresso+%C2%B7+livre+%C2%B7+at%C3%A9+14/2%0A%0AMais+informa%C3%A7%C3%B5es:+https://abihrj.com.br/noticias/rio-exposicao-picasso-sesc-rj-abre-22-dezembro-2026%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Picasso:%20a%20constru%C3%A7%C3%A3o%20de%20um%20g%C3%AAnio%20%C2%B7%20Galeria%20V%C3%83O%2C%20Sesc%20RJ%2C%20Centro%20%C2%B7%20em%20cartaz%20%C2%B7%20https://abihrj.com.br/noticias/rio-exposicao-picasso-sesc-rj-abre-22-dezembro-2026%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev" data-cat="Exposição" data-kid="1"><div class="t">Sáb e dom</div><div class="b">
+    <p class="k">Exposição · Ciência <span class="kid">com criança</span></p>
+    <h3><em>País brasa, planeta fogo</em></h3>
+    <p class="w">Museu do Amanhã, Praça Mauá 1, Centro · sábado e domingo, 10h às 18h (última entrada 17h) · R$ 40 (meia R$ 20) · livre</p>
+    <p class="s">A mostra trata do fogo na cozinha, na festa, na técnica e na destruição. Para entender o assunto na prática, basta atravessar a Praça Mauá ao meio-dia.</p>
+    <a class="go" href="https://museudoamanha.org.br/exposicoes/agora" target="_blank" rel="noopener">Página da exposição ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Pa%C3%ADs+brasa%2C+planeta+fogo&amp;dates=20261224T100000/20261224T120000&amp;ctz=America/Sao_Paulo&amp;location=Museu+do+Amanh%C3%A3%2C+Centro&amp;details=Pa%C3%ADs+brasa%2C+planeta+fogo%0AMuseu+do+Amanh%C3%A3%2C+Pra%C3%A7a+Mau%C3%A1+1%2C+Centro+%C2%B7+s%C3%A1bado+e+domingo%2C+10h+%C3%A0s+18h+%28%C3%BAltima+entrada+17h%29+%C2%B7+R%24+40+%28meia+R%24+20%29+%C2%B7+livre%0A%0AMais+informa%C3%A7%C3%B5es:+https://museudoamanha.org.br/exposicoes/agora%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Pa%C3%ADs%20brasa%2C%20planeta%20fogo%20%C2%B7%20Museu%20do%20Amanh%C3%A3%2C%20Centro%20%C2%B7%20em%20cartaz%20%C2%B7%20https://museudoamanha.org.br/exposicoes/agora%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev" data-cat="Exposição" data-free="1"><div class="t">Sáb e dom</div><div class="b">
+    <p class="k">Exposição · Ilustração <span class="free">grátis</span></p>
+    <h3><em>Cidade Batucada</em></h3>
+    <p class="w">Palácio Gustavo Capanema, Rua da Imprensa 16, Centro · sábado e domingo, 10h às 18h · grátis, sujeito à lotação</p>
+    <p class="s">Ilustrações sobre samba, futebol e música, em homenagem à cantora Beth Carvalho. O edifício modernista já vale a visita.</p>
+    <a class="go" href="https://riotur.rio/evento-calendario/cidade-batucada-no-palacio-gustavo-capanema-10/" target="_blank" rel="noopener">Página da exposição ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Cidade+Batucada&amp;dates=20261224T100000/20261224T113000&amp;ctz=America/Sao_Paulo&amp;location=Pal%C3%A1cio+Gustavo+Capanema%2C+Centro&amp;details=Cidade+Batucada%0APal%C3%A1cio+Gustavo+Capanema%2C+Rua+da+Imprensa+16%2C+Centro+%C2%B7+s%C3%A1bado+e+domingo%2C+10h+%C3%A0s+18h+%C2%B7+gr%C3%A1tis%2C+sujeito+%C3%A0+lota%C3%A7%C3%A3o%0A%0AMais+informa%C3%A7%C3%B5es:+https://riotur.rio/evento-calendario/cidade-batucada-no-palacio-gustavo-capanema-10/%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Cidade%20Batucada%20%C2%B7%20Pal%C3%A1cio%20Gustavo%20Capanema%2C%20Centro%20%C2%B7%20em%20cartaz%20%C2%B7%20https://riotur.rio/evento-calendario/cidade-batucada-no-palacio-gustavo-capanema-10/%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev" data-cat="Exposição" data-free="1"><div class="t">Sáb e dom</div><div class="b">
+    <p class="k">Exposição · Pintura e gravura <span class="free">grátis</span></p>
+    <h3>Santídio Pereira no Paço Imperial</h3>
+    <p class="w">Paço Imperial, Praça XV de Novembro 48, Centro · sábado e domingo, 12h às 18h · grátis · até 28/2</p>
+    <p class="s"><em>A natureza do olhar</em> é a primeira individual do artista piauiense no Rio: 25 obras de coleções particulares, com curadoria de Vanda Klabin. Outras sete mostras ocupam o prédio.</p>
+    <a class="go" href="https://artequeacontece.com.br/evento/santidio-pereira-a-natureza-do-olhar-no-paco-imperial/" target="_blank" rel="noopener">Página da exposição ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Sant%C3%ADdio+Pereira+no+Pa%C3%A7o+Imperial&amp;dates=20261224T120000/20261224T133000&amp;ctz=America/Sao_Paulo&amp;location=Pa%C3%A7o+Imperial%2C+Centro&amp;details=Sant%C3%ADdio+Pereira+no+Pa%C3%A7o+Imperial%0APa%C3%A7o+Imperial%2C+Pra%C3%A7a+XV+de+Novembro+48%2C+Centro+%C2%B7+s%C3%A1bado+e+domingo%2C+12h+%C3%A0s+18h+%C2%B7+gr%C3%A1tis+%C2%B7+at%C3%A9+28/2%0A%0AMais+informa%C3%A7%C3%B5es:+https://artequeacontece.com.br/evento/santidio-pereira-a-natureza-do-olhar-no-paco-imperial/%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Sant%C3%ADdio%20Pereira%20no%20Pa%C3%A7o%20Imperial%20%C2%B7%20Pa%C3%A7o%20Imperial%2C%20Centro%20%C2%B7%20em%20cartaz%20%C2%B7%20https://artequeacontece.com.br/evento/santidio-pereira-a-natureza-do-olhar-no-paco-imperial/%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev hl" id="dest-9" data-cat="Cinema"><div class="t">Sáb e dom</div><div class="b">
+    <p class="k">Cinema · Documentário <span class="hlt">Destaque</span></p>
+    <h3><em>Alucinação</em></h3>
+    <p class="w">Belas Artes Botafogo (13h50, R$ 55) e CineCarioca José Wilker (14h, R$ 41) · sábado e domingo · 14 anos · 73 min</p>
+    <p class="s">O disco de Belchior, de 1976, serve de fio para uma crônica do Brasil da época e da geração que queria mudar o mundo. Direção de Renato Terra, Marcos Caetano e Leo Caetano.</p>
+    <a class="go" href="https://www.ingresso.com/filme/alucinacao?city=rio-de-janeiro" target="_blank" rel="noopener">Sessões ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Alucina%C3%A7%C3%A3o&amp;dates=20261224T135000/20261224T150500&amp;ctz=America/Sao_Paulo&amp;location=Belas+Artes+Botafogo&amp;details=Alucina%C3%A7%C3%A3o%0ABelas+Artes+Botafogo+%2813h50%2C+R%24+55%29+e+CineCarioca+Jos%C3%A9+Wilker+%2814h%2C+R%24+41%29+%C2%B7+s%C3%A1bado+e+domingo+%C2%B7+14+anos+%C2%B7+73+min%0A%0AMais+informa%C3%A7%C3%B5es:+https://www.ingresso.com/filme/alucinacao%3Fcity%3Drio-de-janeiro%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Alucina%C3%A7%C3%A3o%20%C2%B7%20Belas%20Artes%20Botafogo%20%C2%B7%20em%20cartaz%20%C2%B7%20https://www.ingresso.com/filme/alucinacao%3Fcity%3Drio-de-janeiro%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev" data-cat="Dança" data-kid="1"><div class="t">Sex a dom</div><div class="b">
+    <p class="k">Dança · Balé <span class="kid">com criança</span></p>
+    <h3><em>O Quebra-Nozes</em> de Thiago Soares</h3>
+    <p class="w">Teatro Multiplan, VillageMall, Barra da Tijuca · sexta, 20h; sábado, 16h e 20h; domingo, 16h e 19h · R$ 50 a R$ 360</p>
+    <p class="s">Versão nova do balé de Tchaikovsky, com direção e coreografia de Thiago Soares, que foi primeiro bailarino do Royal Ballet, em Londres.</p>
+    <a class="go" href="https://www.concerto.com.br/roteiros/2026-12-26" target="_blank" rel="noopener">Datas e ingressos ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=O+Quebra-Nozes+de+Thiago+Soares&amp;dates=20261224T160000/20261224T180000&amp;ctz=America/Sao_Paulo&amp;location=Teatro+Multiplan%2C+Barra+da+Tijuca&amp;details=O+Quebra-Nozes+de+Thiago+Soares%0ATeatro+Multiplan%2C+VillageMall%2C+Barra+da+Tijuca+%C2%B7+sexta%2C+20h%3B+s%C3%A1bado%2C+16h+e+20h%3B+domingo%2C+16h+e+19h+%C2%B7+R%24+50+a+R%24+360%0A%0AMais+informa%C3%A7%C3%B5es:+https://www.concerto.com.br/roteiros/2026-12-26%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=O%20Quebra-Nozes%20de%20Thiago%20Soares%20%C2%B7%20Teatro%20Multiplan%2C%20Barra%20da%20Tijuca%20%C2%B7%20em%20cartaz%20%C2%B7%20https://www.concerto.com.br/roteiros/2026-12-26%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev hl" id="dest-10" data-cat="Cinema"><div class="t">Sex a dom</div><div class="b">
+    <p class="k">Cinema · Estreia <span class="hlt">Destaque</span></p>
+    <h3><em>Victor, como Hugo</em></h3>
+    <p class="w">Estação Claro Gávea (16h25 e 18h45; sáb e dom, também 14h10; R$ 80), Estação Claro Rio (sáb e dom, 14h05, R$ 54) e CineCarioca José Wilker (sáb e dom, 15h30, R$ 41) · livre · 88 min</p>
+    <p class="s">Fabrice Luchini faz um ator que vive de recitar Victor Hugo e reencontra a filha que não viu crescer. Direção de Pascal Bonitzer. Pais ausentes também têm direito a matinê.</p>
+    <a class="go" href="https://www.ingresso.com/filme/victor-como-hugo?city=rio-de-janeiro" target="_blank" rel="noopener">Sessões ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Victor%2C+como+Hugo&amp;dates=20261224T162500/20261224T175500&amp;ctz=America/Sao_Paulo&amp;location=Esta%C3%A7%C3%A3o+Claro+G%C3%A1vea%2C+G%C3%A1vea&amp;details=Victor%2C+como+Hugo%0AEsta%C3%A7%C3%A3o+Claro+G%C3%A1vea+%2816h25+e+18h45%3B+s%C3%A1b+e+dom%2C+tamb%C3%A9m+14h10%3B+R%24+80%29%2C+Esta%C3%A7%C3%A3o+Claro+Rio+%28s%C3%A1b+e+dom%2C+14h05%2C+R%24+54%29+e+CineCarioca+Jos%C3%A9+Wilker+%28s%C3%A1b+e+dom%2C+15h30%2C+R%24+41%29+%C2%B7+livre+%C2%B7+88+min%0A%0AMais+informa%C3%A7%C3%B5es:+https://www.ingresso.com/filme/victor-como-hugo%3Fcity%3Drio-de-janeiro%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Victor%2C%20como%20Hugo%20%C2%B7%20Esta%C3%A7%C3%A3o%20Claro%20G%C3%A1vea%2C%20G%C3%A1vea%20%C2%B7%20em%20cartaz%20%C2%B7%20https://www.ingresso.com/filme/victor-como-hugo%3Fcity%3Drio-de-janeiro%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev hl" id="dest-11" data-cat="Cinema"><div class="t">Sex a dom</div><div class="b">
+    <p class="k">Cinema · Estreia <span class="hlt">Destaque</span></p>
+    <h3><em>Tigre de papel</em></h3>
+    <p class="w">Estação Claro Rio (18h45, R$ 54), Estação Claro Gávea (18h40, R$ 80) e CineCarioca José Wilker (sáb e dom, 20h, R$ 41) · sexta a domingo · 14 anos · 115 min</p>
+    <p class="s">O novo de James Gray, diretor de <em>Era uma vez em Nova York</em>: dois irmãos atrás do sonho americano esbarram na máfia russa. Com Adam Driver, Scarlett Johansson e Miles Teller.</p>
+    <a class="go" href="https://www.ingresso.com/filme/tigre-de-papel?city=rio-de-janeiro" target="_blank" rel="noopener">Sessões ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Tigre+de+papel&amp;dates=20261224T184500/20261224T204500&amp;ctz=America/Sao_Paulo&amp;location=Esta%C3%A7%C3%A3o+Claro+Rio%2C+Botafogo&amp;details=Tigre+de+papel%0AEsta%C3%A7%C3%A3o+Claro+Rio+%2818h45%2C+R%24+54%29%2C+Esta%C3%A7%C3%A3o+Claro+G%C3%A1vea+%2818h40%2C+R%24+80%29+e+CineCarioca+Jos%C3%A9+Wilker+%28s%C3%A1b+e+dom%2C+20h%2C+R%24+41%29+%C2%B7+sexta+a+domingo+%C2%B7+14+anos+%C2%B7+115+min%0A%0AMais+informa%C3%A7%C3%B5es:+https://www.ingresso.com/filme/tigre-de-papel%3Fcity%3Drio-de-janeiro%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=Tigre%20de%20papel%20%C2%B7%20Esta%C3%A7%C3%A3o%20Claro%20Rio%2C%20Botafogo%20%C2%B7%20em%20cartaz%20%C2%B7%20https://www.ingresso.com/filme/tigre-de-papel%3Fcity%3Drio-de-janeiro%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+  <article class="ev hl" id="dest-12" data-cat="Teatro"><div class="t">Sáb e dom</div><div class="b">
+    <p class="k">Teatro · Últimos dias <span class="hlt">Destaque</span></p>
+    <h3><em>A vida passou por aqui</em></h3>
+    <p class="w">Teatro Fashion Mall, Estrada da Gávea 899, São Conrado · sábado e domingo, 19h · R$ 130 (meia R$ 65), mais taxa · até 27/12</p>
+    <p class="s">Uma professora de 80 anos se recupera de um derrame na companhia de um velho amigo, faxineiro. Texto de Claudia Mauro, em cena com Édio Nunes; direção de Alice Borges.</p>
+    <a class="go" href="https://bileto.sympla.com.br/event/101258" target="_blank" rel="noopener">Ingressos ↗</a>
+    <p class="acts"><a class="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=A+vida+passou+por+aqui&amp;dates=20261224T190000/20261224T203000&amp;ctz=America/Sao_Paulo&amp;location=Teatro+Fashion+Mall%2C+S%C3%A3o+Conrado&amp;details=A+vida+passou+por+aqui%0ATeatro+Fashion+Mall%2C+Estrada+da+G%C3%A1vea+899%2C+S%C3%A3o+Conrado+%C2%B7+s%C3%A1bado+e+domingo%2C+19h+%C2%B7+R%24+130+%28meia+R%24+65%29%2C+mais+taxa+%C2%B7+at%C3%A9+27/12%0A%0AMais+informa%C3%A7%C3%B5es:+https://bileto.sympla.com.br/event/101258%0A%0ADo+guia+MigShow:+https://is.gd/migshow" target="_blank" rel="noopener">+ Agenda</a><a class="wa" href="https://wa.me/?text=A%20vida%20passou%20por%20aqui%20%C2%B7%20Teatro%20Fashion%20Mall%2C%20S%C3%A3o%20Conrado%20%C2%B7%20em%20cartaz%20%C2%B7%20https://bileto.sympla.com.br/event/101258%20%28do%20guia%20MigShow:%20https://is.gd/migshow%29" target="_blank" rel="noopener">WhatsApp</a></p></div></article>
+</section>
+
+<p class="empty" id="empty">Nenhum evento com esse filtro nesta semana.</p>
+
+<section class="src">
+  <h2>Para conferir</h2>
+  <p>O Rio está no nível 5 de calor, o mais alto da escala da Prefeitura, que prevê adiar eventos ao ar livre se for preciso. O show de sábado em Copacabana está mantido, com pontos de água na praia. Antes de sair para qualquer programa de rua, veja se ele continua de pé, leve água e poupe crianças e idosos do sol forte.</p>
+  <p>O CCBB não abre hoje nem na sexta. O MAM e a Cinemateca só voltam em 6 de janeiro, e os teatros da Prefeitura, em 4 de janeiro. O Museu do Amanhã, o Paço Imperial e o Capanema não informam se abrem hoje e na sexta; por isso, aqui só constam no sábado e no domingo.</p>
+  <p>A galeria do Sesc anuncia a exposição de Picasso também para hoje e sexta: em dia de Natal, confirme ao retirar o ingresso. *O Quebra-Nozes* do Municipal estava sem ingressos na bilheteria on-line na manhã de quarta; restam sessões no sábado, 19h, e no domingo, 17h, para quem quiser tentar desistências. Os dois programas do MIS estão com os ingressos on-line esgotados: pergunte à casa sobre desistências. Não achamos o preço do AquaRio para esta semana. Os preços do Jockey são de primeiro lote, sem a taxa.</p>
+</section>
+
+</main>
+</div>
+<footer>
+  <div class="wrap"><b>MigShow</b> é um guia pessoal de programação cultural do Rio, montado toda quinta-feira. Confira horários e preços com cada casa antes de sair. E lembre: ficar em casa segue em cartaz o ano inteiro, com entrada franca e estacionamento garantido.<p style="margin:10px 0 0"><a class="go" href="../edicoes.html">Edições anteriores</a></p></div>
+</footer>
+
+<script>
+(function(){
+  var evs=[].slice.call(document.querySelectorAll('.ev'));
+  var days=[].slice.call(document.querySelectorAll('.day-sec'));
+  var chips=document.getElementById('chips');
+  var empty=document.getElementById('empty');
+  if(!chips)return;
+  var cats=[];
+  evs.forEach(function(e){var c=e.getAttribute('data-cat');if(c&&cats.indexOf(c)<0)cats.push(c)});
+  var opts=[{l:'Tudo',f:function(){return true}},
+             {l:'Destaques',f:function(e){return e.classList.contains('hl')}}]
+    .concat(cats.map(function(c){return {l:c,f:function(e){return e.getAttribute('data-cat')===c}}}))
+    .concat([{l:'Grátis',f:function(e){return e.getAttribute('data-free')==='1'}},
+             {l:'Com criança',f:function(e){return e.getAttribute('data-kid')==='1'}}]);
+  var btns=opts.map(function(o,i){
+    var b=document.createElement('button');b.type='button';b.className='chip';b.textContent=o.l;
+    b.setAttribute('aria-pressed',i===0?'true':'false');
+    b.addEventListener('click',function(){apply(i)});
+    chips.appendChild(b);return b;
+  });
+  function apply(i){
+    btns.forEach(function(b,j){b.setAttribute('aria-pressed',j===i?'true':'false')});
+    var shown=0;
+    evs.forEach(function(e){var ok=opts[i].f(e);e.hidden=!ok;if(ok)shown++});
+    days.forEach(function(d){d.hidden=!d.querySelector('.ev:not([hidden])')});
+    empty.style.display=shown?'none':'block';
+  }
+})();
+</script>
+<script>
+(function(){
+  if('serviceWorker' in navigator){navigator.serviceWorker.register('../sw.js').catch(function(){});}
+  var box=document.getElementById('inst');if(!box)return;
+  var standalone=window.matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+  if(standalone){box.hidden=true;return;}
+  var ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+  var txt=document.getElementById('inst-txt');var btn=document.getElementById('inst-btn');var ev=null;
+  window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();ev=e;btn.hidden=false;});
+  btn.addEventListener('click',function(){if(!ev)return;ev.prompt();ev.userChoice.then(function(){btn.hidden=true;ev=null;});});
+})();
+</script>
+</body>
+</html>

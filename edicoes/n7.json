@@ -1,0 +1,714 @@
+{
+ "numero": 7,
+ "inicio": "2026-12-24",
+ "fim": "2026-12-27",
+ "semana": "Agenda de 24 a 27 de dezembro de 2026",
+ "abertura": "A previsão é de 42 graus, o que simplifica a ceia: basta deixar o peru na janela. O único carioca com um plano sensato para o dia de hoje é o Papai Noel do AquaRio, que às 10h veste roupa de mergulho e dá comida aos peixes. Do lado de fora do tanque, resta esperar a noite e a árvore de Botafogo. Sexta, vencidas as sobras da farofa de hoje, Pretinho da Serrinha comanda o samba no Jockey, e o Estação, em Botafogo, passa uma sessão de curtas animados de Natal para as crianças. Sábado, a farofa muda de endereço: Zeca Pagodinho, Alcione e Jorge Aragão cantam de graça na Praia de Copacabana. No Centro, o Cordão da Bola Preta adianta o Carnaval. Domingo, o grupo Macatchula toca para crianças na Lagoa, e a Orquestra Republicana, dos antigos bailes do Clube dos Democráticos, se reencontra em baile.",
+ "frase": {
+  "texto": "\"Toda farofa será castigada.\"",
+  "autor": "Nelson Rodrigues"
+ },
+ "leitores": [],
+ "para_conferir": [
+  "O Rio está no nível 5 de calor, o mais alto da escala da Prefeitura, que prevê adiar eventos ao ar livre se for preciso. O show de sábado em Copacabana está mantido, com pontos de água na praia. Antes de sair para qualquer programa de rua, veja se ele continua de pé, leve água e poupe crianças e idosos do sol forte.",
+  "O CCBB não abre hoje nem na sexta. O MAM e a Cinemateca só voltam em 6 de janeiro, e os teatros da Prefeitura, em 4 de janeiro. O Museu do Amanhã, o Paço Imperial e o Capanema não informam se abrem hoje e na sexta; por isso, aqui só constam no sábado e no domingo.",
+  "A galeria do Sesc anuncia a exposição de Picasso também para hoje e sexta: em dia de Natal, confirme ao retirar o ingresso. *O Quebra-Nozes* do Municipal estava sem ingressos na bilheteria on-line na manhã de quarta; restam sessões no sábado, 19h, e no domingo, 17h, para quem quiser tentar desistências. Os dois programas do MIS estão com os ingressos on-line esgotados: pergunte à casa sobre desistências. Não achamos o preço do AquaRio para esta semana. Os preços do Jockey são de primeiro lote, sem a taxa."
+ ],
+ "notas_dia": {
+  "2026-12-24": "hoje"
+ },
+ "eventos": [
+  {
+   "dia": "2026-12-24",
+   "categoria": "Infantil",
+   "hora": "10h",
+   "hora_nota": "",
+   "retranca": "Infantil · Natal",
+   "gratis": false,
+   "crianca": true,
+   "destaque": false,
+   "titulo": "Papai Noel mergulhador no AquaRio",
+   "onde": "AquaRio, Praça Muhammad Ali, Gamboa · hoje, mergulho às 10h (visitação das 9h às 15h); sexta, mergulho às 14h (12h às 17h) · preço: confirme",
+   "texto": "De roupa de mergulho, ele alimenta os peixes no tanque principal; fora da água, recebe as crianças hoje até as 14h. As renas, por prudência, ficaram em casa.",
+   "inicio": "10:00",
+   "fim": "11:30",
+   "local": "AquaRio, Gamboa",
+   "fonte": {
+    "url": "https://sopacultural.com/natal-nas-profundezas-do-mar-aquario-tera-papai-noel-e-mergulho-tematico-em-dezembro/"
+   },
+   "link_rotulo": "Horários"
+  },
+  {
+   "dia": "2026-12-24",
+   "categoria": "Rua",
+   "hora": "18h",
+   "hora_nota": "",
+   "retranca": "Rua · Natal",
+   "gratis": true,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "Árvore da Enseada de Botafogo",
+   "onde": "Praia de Botafogo · hoje e todos os dias, a partir das 18h; a árvore acende às 19h · grátis · até 6/1",
+   "texto": "Oitenta metros de luzes, este ano com os pés na areia. Na sexta tem fogos. Serve de passeio antes da ceia e de álibi para quem precisa sair um instante no meio dela.",
+   "inicio": "18:00",
+   "fim": "20:00",
+   "local": "Enseada de Botafogo, Botafogo",
+   "fonte": {
+    "url": "https://riotur.rio/evento-calendario/natal-do-rio-arvore-enseada-de-botafogo/"
+   },
+   "link_rotulo": "Página da árvore"
+  },
+  {
+   "dia": "2026-12-24",
+   "categoria": "Rua",
+   "hora": "18h45",
+   "hora_nota": "",
+   "retranca": "Rua · Projeção",
+   "gratis": true,
+   "crianca": true,
+   "destaque": false,
+   "titulo": "*O Quebra-Nozes* na fachada do Municipal",
+   "onde": "Theatro Municipal, Cinelândia · hoje a domingo, das 18h45 às 21h45 · grátis",
+   "texto": "Cenas do balé de Tchaikovsky projetadas no prédio, até domingo. Lá dentro, o espetáculo estava sem ingressos à venda na quarta; aqui fora, ninguém confere o traje.",
+   "inicio": "18:45",
+   "fim": "21:45",
+   "local": "Theatro Municipal, Cinelândia",
+   "fonte": {
+    "url": "https://cultura.rj.gov.br/projecao-de-o-quebra-nozes-volta-a-iluminar-a-fachada-do-theatro-municipal-do-rio-neste-natal/"
+   },
+   "link_rotulo": "Página da projeção"
+  },
+  {
+   "dia": "2026-12-25",
+   "categoria": "Rua",
+   "hora": "15h",
+   "hora_nota": "",
+   "retranca": "Rua · Samba",
+   "gratis": true,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "Samba do Pasmado, lado B de Natal",
+   "onde": "Praça Engenheiro Bernardo Saião, Botafogo · sexta, das 15h às 22h30 · grátis até as 18h, com ingresso; depois, contribuição a partir de R$ 15,99",
+   "texto": "Roda ao ar livre com o grupo Lado B, DJ Carol Barros e convidados, para emendar no almoço. A contribuição paga banheiro, segurança e limpeza da praça.",
+   "inicio": "15:00",
+   "fim": "22:30",
+   "local": "Praça Engenheiro Bernardo Saião, Botafogo",
+   "fonte": {
+    "url": "https://www.sympla.com.br/evento/samba-do-pasmado-lado-b-de-natal/3686034"
+   },
+   "link_rotulo": "Ingressos"
+  },
+  {
+   "dia": "2026-12-25",
+   "categoria": "Rua",
+   "hora": "16h",
+   "hora_nota": "",
+   "retranca": "Rua · Samba",
+   "gratis": true,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "Samba do Senado na Praça Tiradentes",
+   "onde": "Praça Tiradentes, Centro · sexta, das 16h às 3h · grátis, com ingresso, ou R$ 18,99 pelo acesso preferencial",
+   "texto": "Edição de Natal com a Mangueira, o grupo Galocantô, o Samba do Xoxó, o Pagode da Garagem e o Samba de Ponta. São onze horas de roda; a rabanada aguenta esperar.",
+   "inicio": "16:00",
+   "fim": "23:59",
+   "local": "Praça Tiradentes, Centro",
+   "fonte": {
+    "url": "https://www.sympla.com.br/evento/samba-do-senado-edicao-natal-mangueira-pagode-da-garagem-galocanto-xoxo-e-samba-de-ponta/3678152"
+   },
+   "link_rotulo": "Ingressos"
+  },
+  {
+   "dia": "2026-12-25",
+   "categoria": "Infantil",
+   "hora": "18h30",
+   "hora_nota": "",
+   "retranca": "Infantil · Cinema",
+   "gratis": false,
+   "crianca": true,
+   "destaque": true,
+   "titulo": "Curtas animados de Natal",
+   "onde": "Estação Claro Rio, Rua Voluntários da Pátria 35, Botafogo · sexta, 18h30 · R$ 23 · livre · 132 min",
+   "texto": "Sessão única de animações natalinas, na mostra HoHoHo. São mais de duas horas: vale combinar antes a política de pipoca.",
+   "inicio": "18:30",
+   "fim": "20:45",
+   "local": "Estação Claro Rio, Botafogo",
+   "fonte": {
+    "url": "https://www.ingresso.com/filme/programa-de-curtas-animados-natalinos?city=rio-de-janeiro"
+   },
+   "link_rotulo": "Sessões",
+   "local_destaque": "Estação Claro Rio, Botafogo"
+  },
+  {
+   "dia": "2026-12-25",
+   "categoria": "Música",
+   "hora": "19h",
+   "hora_nota": "",
+   "retranca": "Música · Samba",
+   "gratis": false,
+   "crianca": false,
+   "destaque": true,
+   "titulo": "Pretinho da Serrinha e convidados",
+   "onde": "Brava Arena Jockey, Praça Santos Dumont 31, Gávea · sexta, 19h (portões às 18h) · R$ 170 (meia R$ 85) · 16 anos",
+   "texto": "O percussionista e compositor, parceiro de Seu Jorge em *Burguesinha*, fecha a temporada de sua roda no Jockey. A lista de convidados não foi divulgada.",
+   "inicio": "19:00",
+   "fim": "23:00",
+   "local": "Brava Arena Jockey, Gávea",
+   "fonte": {
+    "url": "https://www.ticketmaster.com.br/event/pretinho-da-serrinha-brava-arena-jockey"
+   },
+   "link_rotulo": "Ingressos",
+   "local_destaque": "Brava Arena Jockey, Gávea"
+  },
+  {
+   "dia": "2026-12-26",
+   "categoria": "Infantil",
+   "hora": "11h",
+   "hora_nota": "",
+   "retranca": "Infantil · Museu",
+   "gratis": true,
+   "crianca": true,
+   "destaque": false,
+   "titulo": "Caça ao tesouro e histórias no CCBB",
+   "onde": "CCBB, Rua Primeiro de Março 66, Centro · sábado, 11h (3 a 6 anos), 15h (3 a 7 anos) e 16h; domingo, 11h (bebês), 15h (2 a 3 anos) e 16h · grátis",
+   "texto": "No sábado, as crianças procuram pistas pelo prédio e brincam com luz e sombra. Às 16h, nos dois dias, tem contação de histórias. Prédio com ar-condicionado, detalhe nada pequeno.",
+   "inicio": "11:00",
+   "fim": "12:00",
+   "local": "CCBB, Rua Primeiro de Março 66, Centro",
+   "fonte": {
+    "url": "https://abihrj.com.br/noticias/rio-ccbb-programacao-gratuita-ferias-dezembro-2026"
+   },
+   "link_rotulo": "Atividades e horários"
+  },
+  {
+   "dia": "2026-12-26",
+   "categoria": "Infantil",
+   "hora": "11h",
+   "hora_nota": "",
+   "retranca": "Infantil · Cinema",
+   "gratis": false,
+   "crianca": true,
+   "destaque": false,
+   "titulo": "*Anastasia*, dublado",
+   "onde": "Estação Claro Gávea, Shopping da Gávea · sábado e domingo, 11h · R$ 23 · livre · 94 min",
+   "texto": "Na animação de 1997, uma órfã sem memória parte para Paris, perseguida por Rasputin. Muito pai na plateia vai fingir que não lembra das canções.",
+   "inicio": "11:00",
+   "fim": "12:40",
+   "local": "Estação Claro Gávea, Gávea",
+   "fonte": {
+    "url": "https://www.ingresso.com/filme/anastasia?city=rio-de-janeiro"
+   },
+   "link_rotulo": "Sessões"
+  },
+  {
+   "dia": "2026-12-26",
+   "categoria": "Cinema",
+   "hora": "11h",
+   "hora_nota": "",
+   "retranca": "Cinema · Mostra HoHoHo",
+   "gratis": false,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "*A ceia dos acusados*, de W.S. Van Dyke",
+   "onde": "Estação Claro Rio, Botafogo · sábado, 11h · R$ 23 · livre · 91 min",
+   "texto": "Comédia policial de 1934: um casal chique, um cachorro e um crime a resolver na época do Natal. Bebe-se em cena como em poucas ceias de família.",
+   "inicio": "11:00",
+   "fim": "12:35",
+   "local": "Estação Claro Rio, Botafogo",
+   "fonte": {
+    "url": "https://www.ingresso.com/filme/a-ceia-dos-acusados?city=rio-de-janeiro"
+   },
+   "link_rotulo": "Sessão"
+  },
+  {
+   "dia": "2026-12-26",
+   "categoria": "Rua",
+   "hora": "12h",
+   "hora_nota": "",
+   "retranca": "Rua · Festival",
+   "gratis": false,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "Rock 80 Festival na Praça do Lido",
+   "onde": "Praça do Lido, Copacabana · sábado e domingo, das 12h às 22h · R$ 10 ou 2 kg de alimento",
+   "texto": "Dez bandas, DJ, barracas de comida e espaço para crianças. Rock dos anos 80 ao ar livre, para quem decorou as letras antes de entender o inglês.",
+   "inicio": "12:00",
+   "fim": "22:00",
+   "local": "Praça do Lido, Copacabana",
+   "fonte": {
+    "url": "https://tasendo.com.br/rio-de-janeiro/festas/rock-80-festival-copacabana-26-e-27-dezembro"
+   },
+   "link_rotulo": "Página do festival"
+  },
+  {
+   "dia": "2026-12-26",
+   "categoria": "Rua",
+   "hora": "15h",
+   "hora_nota": "",
+   "retranca": "Rua · Carnaval",
+   "gratis": true,
+   "crianca": false,
+   "destaque": true,
+   "titulo": "Pré-réveillon do Cordão da Bola Preta",
+   "onde": "Alfa Bar e Cultura, Rua do Mercado 34, Centro · sábado, 15h · grátis",
+   "texto": "A banda do bloco fundado em 1918 toca no bar e sebo do Boulevard Olímpico, com roda do sambista Mingo. O Natal foi ontem; o Carnaval não quis esperar.",
+   "inicio": "15:00",
+   "fim": "19:00",
+   "local": "Alfa Bar e Cultura, Rua do Mercado 34, Centro",
+   "fonte": {
+    "url": "https://abihrj.com.br/noticias/rio-centro-cordao-da-bola-preta-pre-reveillon-mingo-26-dezembro-2026"
+   },
+   "link_rotulo": "Página da festa",
+   "local_destaque": "Alfa Bar e Cultura, Centro"
+  },
+  {
+   "dia": "2026-12-26",
+   "categoria": "Rua",
+   "hora": "17h",
+   "hora_nota": "",
+   "retranca": "Rua · Samba",
+   "gratis": true,
+   "crianca": false,
+   "destaque": true,
+   "titulo": "Zeca Pagodinho, Alcione e Jorge Aragão na praia",
+   "onde": "Palco Rio, Praia de Copacabana · sábado, a partir das 17h; o trio entra às 19h30 · grátis",
+   "texto": "Os três dividem o palco no show *O Maior Encontro do Samba*; às 18h tem Pretinho da Serrinha. A Avenida Atlântica fecha para carros o dia todo: vá de metrô.",
+   "inicio": "17:00",
+   "fim": "23:00",
+   "local": "Palco Rio, Praia de Copacabana",
+   "fonte": {
+    "url": "https://abihrj.com.br/noticias/rio-encontro-de-natal-copacabana-transito-interdicoes-26-dezembro-2026"
+   },
+   "link_rotulo": "Horários e trânsito",
+   "local_destaque": "Praia de Copacabana"
+  },
+  {
+   "dia": "2026-12-26",
+   "categoria": "Debate",
+   "hora": "17h",
+   "hora_nota": "",
+   "retranca": "Debate · Cultura popular",
+   "gratis": true,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "Luiz Antonio Simas no MIS",
+   "onde": "Terraço do MIS, Av. Atlântica 3432, Copacabana · sábado, 17h (casa abre às 16h) · grátis · ingressos esgotados on-line · livre",
+   "texto": "O historiador, autor de mais de 30 livros sobre samba, terreiros e botequins, fala da cultura como caminho de transformação social. Depois, conversa e autógrafos.",
+   "inicio": "17:00",
+   "fim": "18:30",
+   "local": "Museu da Imagem e do Som, Copacabana",
+   "fonte": {
+    "url": "https://www.sympla.com.br/evento/tem-temporada-de-encontros-e-memorias/3683152"
+   },
+   "link_rotulo": "Página da palestra"
+  },
+  {
+   "dia": "2026-12-26",
+   "categoria": "Música",
+   "hora": "17h30",
+   "hora_nota": "",
+   "retranca": "Música · Forró",
+   "gratis": false,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "Forró de Pife Descalço",
+   "onde": "Rampa, Lugar de Criação, Rua Sá Ferreira 202, Copacabana · sábado, das 17h30 às 22h · R$ 44, no último lote",
+   "texto": "Último baile do ano, com aula das 18h às 19h e música ao vivo em seguida. Acaba às 22h, e sem sapato: um forró que respeita a coluna.",
+   "inicio": "17:30",
+   "fim": "22:00",
+   "local": "Rampa, Lugar de Criação, Copacabana",
+   "fonte": {
+    "url": "https://www.sympla.com.br/evento/forro-de-pife-descalco-ultimo-do-ano/3688191"
+   },
+   "link_rotulo": "Ingressos"
+  },
+  {
+   "dia": "2026-12-26",
+   "categoria": "Música",
+   "hora": "18h",
+   "hora_nota": "",
+   "retranca": "Música · Lagoa",
+   "gratis": true,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "Sergio Krakowski e Tambores de Aço na Lagoa",
+   "onde": "Lagoon, Lagoa Rodrigo de Freitas · sábado: Tambores de Aço, 18h; Sergio Krakowski, 19h30 · grátis, com ingresso no app GoDream ou no local",
+   "texto": "O percussionista Sergio Krakowski mostra *Boca do Tempo*, e o grupo Tambores de Aço, *Reluz*. No intervalo, às 19h, acende a Árvore da Lagoa.",
+   "inicio": "18:00",
+   "fim": "21:00",
+   "local": "Lagoon, Lagoa",
+   "fonte": {
+    "url": "https://abihrj.com.br/noticias/rio-arvore-da-lagoa-pedalinho-gratis-programacao-infantil-26-27-dezembro-2026"
+   },
+   "link_rotulo": "Programação"
+  },
+  {
+   "dia": "2026-12-26",
+   "categoria": "Música",
+   "hora": "19h",
+   "hora_nota": "",
+   "retranca": "Música · Carnaval",
+   "gratis": false,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "Ensaio da bateria do Monobloco",
+   "onde": "Brava Arena Jockey, Praça Santos Dumont 31, Gávea · sábado, 19h (portões às 17h) · pista R$ 140 (meia R$ 70) · 16 anos",
+   "texto": "A bateria completa ensaia para 2027, com Celso Alvim na regência e Pedro Luís entre os músicos.",
+   "inicio": "19:00",
+   "fim": "22:00",
+   "local": "Brava Arena Jockey, Gávea",
+   "fonte": {
+    "url": "https://www.ticketmaster.com.br/event/ensaio-de-bateria-do-monobloco-brava-arena-jockey"
+   },
+   "link_rotulo": "Ingressos"
+  },
+  {
+   "dia": "2026-12-26",
+   "categoria": "Música",
+   "hora": "20h",
+   "hora_nota": "",
+   "retranca": "Música · MPB",
+   "gratis": false,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "Carol Saboya: *Bossas e outros sons*",
+   "onde": "Vinícius Show Bar, Rua Vinícius de Moraes 35, 2º andar, Ipanema · sábado, 20h · R$ 132 (meia R$ 66)",
+   "texto": "Com piano, baixo e bateria, a cantora festeja 25 anos de carreira. No roteiro, Baden Powell, Tom Jobim e *Sá Marina*, parceria do pai dela, Antonio Adolfo, com Tibério Gaspar.",
+   "inicio": "20:00",
+   "fim": "21:15",
+   "local": "Vinícius Show Bar, Ipanema",
+   "fonte": {
+    "url": "https://www.sympla.com.br/evento/carol-saboya-no-show-bossas-e-outros-sons/3654884"
+   },
+   "link_rotulo": "Ingressos"
+  },
+  {
+   "dia": "2026-12-26",
+   "categoria": "Cinema",
+   "hora": "21h",
+   "hora_nota": "",
+   "retranca": "Cinema · Mostra HoHoHo",
+   "gratis": false,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "*Tudo o que o céu permite*, de Douglas Sirk",
+   "onde": "Estação Claro Rio, Botafogo · sábado, 21h · R$ 23 · livre · 89 min",
+   "texto": "Melodrama de 1955 em que uma viúva se apaixona pelo jardineiro mais novo e escandaliza os filhos e a vizinhança.",
+   "inicio": "21:00",
+   "fim": "22:30",
+   "local": "Estação Claro Rio, Botafogo",
+   "fonte": {
+    "url": "https://www.ingresso.com/filme/tudo-o-que-o-ceu-permite?city=rio-de-janeiro"
+   },
+   "link_rotulo": "Sessão"
+  },
+  {
+   "dia": "2026-12-26",
+   "categoria": "Música",
+   "hora": "21h",
+   "hora_nota": "",
+   "retranca": "Música · Bossa nova",
+   "gratis": false,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "Ithamara Koorax no Beco das Garrafas",
+   "onde": "Bottle's Bar, Rua Duvivier 37, Copacabana · sábado e domingo, 21h e 22h30 · R$ 100",
+   "texto": "A cantora de voz larga e carreira internacional faz duas sessões por noite de bossa nova, na sala onde o gênero engatinhou. No sábado, conte com a multidão da praia ali ao lado.",
+   "inicio": "21:00",
+   "fim": "22:15",
+   "local": "Beco das Garrafas, Copacabana",
+   "fonte": {
+    "url": "https://becodasgarrafas.com.br/principal/events/"
+   },
+   "link_rotulo": "Agenda da casa"
+  },
+  {
+   "dia": "2026-12-26",
+   "categoria": "Música",
+   "hora": "22h40",
+   "hora_nota": "",
+   "retranca": "Música · Samba",
+   "gratis": false,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "Casuarina no Beco do Rato",
+   "onde": "Beco do Rato, Rua Joaquim Silva 11, Lapa · sábado, 22h40 (casa abre às 18h) · a partir de R$ 38,99",
+   "texto": "O grupo bate ponto ali no último sábado de cada mês; antes, às 19h, toca o Favelou. Quem pretende chegar inteiro às 22h40 deve considerar uma sesta.",
+   "inicio": "22:40",
+   "fim": "23:59",
+   "local": "Beco do Rato, Lapa",
+   "fonte": {
+    "url": "https://www.sympla.com.br/evento/casuarina-26-de-dezembro-sabado-no-beco-do-rato/3680721"
+   },
+   "link_rotulo": "Ingressos"
+  },
+  {
+   "dia": "2026-12-27",
+   "categoria": "Música",
+   "hora": "16h",
+   "hora_nota": "",
+   "retranca": "Música · Samba",
+   "gratis": false,
+   "crianca": false,
+   "destaque": true,
+   "titulo": "Reencontro da Orquestra Republicana",
+   "onde": "Alfa Bar e Cultura, Rua do Mercado 34, Centro · domingo, das 16h às 20h · a partir de R$ 17",
+   "texto": "A orquestra dos bailes do Clube dos Democráticos volta a se juntar, ao ar livre e com crianças bem-vindas, em homenagem ao músico Eduardo Gallotti.",
+   "inicio": "16:00",
+   "fim": "20:00",
+   "local": "Alfa Bar e Cultura, Centro",
+   "fonte": {
+    "url": "https://tasendo.com.br/rio-de-janeiro/festas/orquestra-republicana-no-alfa-bar"
+   },
+   "link_rotulo": "Página do baile",
+   "local_destaque": "Alfa Bar e Cultura, Centro"
+  },
+  {
+   "dia": "2026-12-27",
+   "categoria": "Infantil",
+   "hora": "17h30",
+   "hora_nota": "",
+   "retranca": "Infantil · Música",
+   "gratis": true,
+   "crianca": true,
+   "destaque": true,
+   "titulo": "Macatchula na Lagoa: show para crianças",
+   "onde": "Lagoon, Lagoa Rodrigo de Freitas · domingo, 17h30 (espaço aberto das 17h às 22h) · grátis, com ingresso no app GoDream ou no local",
+   "texto": "Música e brincadeira antes de a árvore acender, às 19h. Às 19h30 toca a Orquestra de Ritmos Batuquebato. O pedalinho também é de graça, com agendamento pelo aplicativo.",
+   "inicio": "17:30",
+   "fim": "19:00",
+   "local": "Lagoon, Lagoa",
+   "fonte": {
+    "url": "https://abihrj.com.br/noticias/rio-arvore-da-lagoa-pedalinho-gratis-programacao-infantil-26-27-dezembro-2026"
+   },
+   "link_rotulo": "Programação",
+   "local_destaque": "Lagoon, Lagoa"
+  },
+  {
+   "dia": "2026-12-27",
+   "categoria": "Música",
+   "hora": "18h",
+   "hora_nota": "",
+   "retranca": "Música · Samba",
+   "gratis": true,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "Samba du Black no terraço do MIS",
+   "onde": "Terraço do MIS, Av. Atlântica 3432, Copacabana · domingo, 18h (casa abre às 17h) · grátis · ingressos esgotados on-line · livre",
+   "texto": "O cantor Sandro de Souza comanda samba de raiz, MPB e pagode dos anos 90 diante do mar. Não entra roupa de banho: leve a camisa na bolsa.",
+   "inicio": "18:00",
+   "fim": "20:00",
+   "local": "Museu da Imagem e do Som, Copacabana",
+   "fonte": {
+    "url": "https://www.sympla.com.br/evento/tem-temporada-de-encontros-e-memorias/3683169"
+   },
+   "link_rotulo": "Ingressos"
+  },
+  {
+   "dia": "2026-12-27",
+   "categoria": "Música",
+   "hora": "20h",
+   "hora_nota": "",
+   "retranca": "Música · MPB",
+   "gratis": false,
+   "crianca": false,
+   "destaque": true,
+   "titulo": "Elba Ramalho e Geraldo Azevedo",
+   "onde": "Brava Arena Jockey, Praça Santos Dumont 31, Gávea · domingo, 20h (portões às 18h) · pista R$ 340 (meia R$ 170) · 16 anos",
+   "texto": "A paraibana e o pernambucano, parceiros de palco desde os tempos de *O Grande Encontro*, dividem a última noite da temporada no Jockey.",
+   "inicio": "20:00",
+   "fim": "22:00",
+   "local": "Brava Arena Jockey, Gávea",
+   "fonte": {
+    "url": "https://www.ticketmaster.com.br/event/geraldo-azevedo-e-elba-ramalho-brava-arena-jockey"
+   },
+   "link_rotulo": "Ingressos",
+   "local_destaque": "Brava Arena Jockey, Gávea"
+  },
+  {
+   "dia": null,
+   "categoria": "Cinema",
+   "hora": "Sex a dom",
+   "hora_nota": "",
+   "retranca": "Cinema · Estreia",
+   "gratis": false,
+   "crianca": false,
+   "destaque": true,
+   "titulo": "*Tigre de papel*",
+   "onde": "Estação Claro Rio (18h45, R$ 54), Estação Claro Gávea (18h40, R$ 80) e CineCarioca José Wilker (sáb e dom, 20h, R$ 41) · sexta a domingo · 14 anos · 115 min",
+   "texto": "O novo de James Gray, diretor de *Era uma vez em Nova York*: dois irmãos atrás do sonho americano esbarram na máfia russa. Com Adam Driver, Scarlett Johansson e Miles Teller.",
+   "inicio": "18:45",
+   "fim": "20:45",
+   "local": "Estação Claro Rio, Botafogo",
+   "fonte": {
+    "url": "https://www.ingresso.com/filme/tigre-de-papel?city=rio-de-janeiro"
+   },
+   "link_rotulo": "Sessões",
+   "local_destaque": "Estação e José Wilker"
+  },
+  {
+   "dia": null,
+   "categoria": "Cinema",
+   "hora": "Sex a dom",
+   "hora_nota": "",
+   "retranca": "Cinema · Estreia",
+   "gratis": false,
+   "crianca": false,
+   "destaque": true,
+   "titulo": "*Victor, como Hugo*",
+   "onde": "Estação Claro Gávea (16h25 e 18h45; sáb e dom, também 14h10; R$ 80), Estação Claro Rio (sáb e dom, 14h05, R$ 54) e CineCarioca José Wilker (sáb e dom, 15h30, R$ 41) · livre · 88 min",
+   "texto": "Fabrice Luchini faz um ator que vive de recitar Victor Hugo e reencontra a filha que não viu crescer. Direção de Pascal Bonitzer. Pais ausentes também têm direito a matinê.",
+   "inicio": "16:25",
+   "fim": "17:55",
+   "local": "Estação Claro Gávea, Gávea",
+   "fonte": {
+    "url": "https://www.ingresso.com/filme/victor-como-hugo?city=rio-de-janeiro"
+   },
+   "link_rotulo": "Sessões",
+   "local_destaque": "Estação e José Wilker"
+  },
+  {
+   "dia": null,
+   "categoria": "Cinema",
+   "hora": "Sáb e dom",
+   "hora_nota": "",
+   "retranca": "Cinema · Documentário",
+   "gratis": false,
+   "crianca": false,
+   "destaque": true,
+   "titulo": "*Alucinação*",
+   "onde": "Belas Artes Botafogo (13h50, R$ 55) e CineCarioca José Wilker (14h, R$ 41) · sábado e domingo · 14 anos · 73 min",
+   "texto": "O disco de Belchior, de 1976, serve de fio para uma crônica do Brasil da época e da geração que queria mudar o mundo. Direção de Renato Terra, Marcos Caetano e Leo Caetano.",
+   "inicio": "13:50",
+   "fim": "15:05",
+   "local": "Belas Artes Botafogo",
+   "fonte": {
+    "url": "https://www.ingresso.com/filme/alucinacao?city=rio-de-janeiro"
+   },
+   "link_rotulo": "Sessões",
+   "local_destaque": "Belas Artes e José Wilker"
+  },
+  {
+   "dia": null,
+   "categoria": "Teatro",
+   "hora": "Sáb e dom",
+   "hora_nota": "",
+   "retranca": "Teatro · Últimos dias",
+   "gratis": false,
+   "crianca": false,
+   "destaque": true,
+   "titulo": "*A vida passou por aqui*",
+   "onde": "Teatro Fashion Mall, Estrada da Gávea 899, São Conrado · sábado e domingo, 19h · R$ 130 (meia R$ 65), mais taxa · até 27/12",
+   "texto": "Uma professora de 80 anos se recupera de um derrame na companhia de um velho amigo, faxineiro. Texto de Claudia Mauro, em cena com Édio Nunes; direção de Alice Borges.",
+   "inicio": "19:00",
+   "fim": "20:30",
+   "local": "Teatro Fashion Mall, São Conrado",
+   "fonte": {
+    "url": "https://bileto.sympla.com.br/event/101258"
+   },
+   "link_rotulo": "Ingressos",
+   "local_destaque": "Teatro Fashion Mall, São Conrado"
+  },
+  {
+   "dia": null,
+   "categoria": "Dança",
+   "hora": "Sex a dom",
+   "hora_nota": "",
+   "retranca": "Dança · Balé",
+   "gratis": false,
+   "crianca": true,
+   "destaque": false,
+   "titulo": "*O Quebra-Nozes* de Thiago Soares",
+   "onde": "Teatro Multiplan, VillageMall, Barra da Tijuca · sexta, 20h; sábado, 16h e 20h; domingo, 16h e 19h · R$ 50 a R$ 360",
+   "texto": "Versão nova do balé de Tchaikovsky, com direção e coreografia de Thiago Soares, que foi primeiro bailarino do Royal Ballet, em Londres.",
+   "inicio": "16:00",
+   "fim": "18:00",
+   "local": "Teatro Multiplan, Barra da Tijuca",
+   "fonte": {
+    "url": "https://www.concerto.com.br/roteiros/2026-12-26"
+   },
+   "link_rotulo": "Datas e ingressos"
+  },
+  {
+   "dia": null,
+   "categoria": "Exposição",
+   "hora": "Até sáb",
+   "hora_nota": "",
+   "retranca": "Exposição · Abertura",
+   "gratis": true,
+   "crianca": false,
+   "destaque": true,
+   "titulo": "*Picasso: a construção de um gênio*",
+   "onde": "Galeria VÃO, Sesc RJ, Av. Presidente Vargas 62, Centro · até sábado, 10h às 17h; em dezembro, não abre domingo · grátis, com ingresso · livre · até 14/2",
+   "texto": "São 120 obras, 80 delas de Picasso, com as gravuras da série *Tauromaquia*, e trabalhos de Dora Maar, Françoise Gilot e Robert Capa. O gênio também rende fila: retire o ingresso antes.",
+   "inicio": "10:00",
+   "fim": "11:00",
+   "local": "Galeria VÃO, Sesc RJ, Centro",
+   "fonte": {
+    "url": "https://abihrj.com.br/noticias/rio-exposicao-picasso-sesc-rj-abre-22-dezembro-2026"
+   },
+   "link_rotulo": "Dias e ingressos",
+   "local_destaque": "Galeria VÃO, Centro"
+  },
+  {
+   "dia": null,
+   "categoria": "Exposição",
+   "hora": "Sáb e dom",
+   "hora_nota": "",
+   "retranca": "Exposição · Ciência",
+   "gratis": false,
+   "crianca": true,
+   "destaque": false,
+   "titulo": "*País brasa, planeta fogo*",
+   "onde": "Museu do Amanhã, Praça Mauá 1, Centro · sábado e domingo, 10h às 18h (última entrada 17h) · R$ 40 (meia R$ 20) · livre",
+   "texto": "A mostra trata do fogo na cozinha, na festa, na técnica e na destruição. Para entender o assunto na prática, basta atravessar a Praça Mauá ao meio-dia.",
+   "inicio": "10:00",
+   "fim": "12:00",
+   "local": "Museu do Amanhã, Centro",
+   "fonte": {
+    "url": "https://museudoamanha.org.br/exposicoes/agora"
+   },
+   "link_rotulo": "Página da exposição"
+  },
+  {
+   "dia": null,
+   "categoria": "Exposição",
+   "hora": "Sáb e dom",
+   "hora_nota": "",
+   "retranca": "Exposição · Pintura e gravura",
+   "gratis": true,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "Santídio Pereira no Paço Imperial",
+   "onde": "Paço Imperial, Praça XV de Novembro 48, Centro · sábado e domingo, 12h às 18h · grátis · até 28/2",
+   "texto": "*A natureza do olhar* é a primeira individual do artista piauiense no Rio: 25 obras de coleções particulares, com curadoria de Vanda Klabin. Outras sete mostras ocupam o prédio.",
+   "inicio": "12:00",
+   "fim": "13:30",
+   "local": "Paço Imperial, Centro",
+   "fonte": {
+    "url": "https://artequeacontece.com.br/evento/santidio-pereira-a-natureza-do-olhar-no-paco-imperial/"
+   },
+   "link_rotulo": "Página da exposição"
+  },
+  {
+   "dia": null,
+   "categoria": "Exposição",
+   "hora": "Sáb e dom",
+   "hora_nota": "",
+   "retranca": "Exposição · Ilustração",
+   "gratis": true,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "*Cidade Batucada*",
+   "onde": "Palácio Gustavo Capanema, Rua da Imprensa 16, Centro · sábado e domingo, 10h às 18h · grátis, sujeito à lotação",
+   "texto": "Ilustrações sobre samba, futebol e música, em homenagem à cantora Beth Carvalho. O edifício modernista já vale a visita.",
+   "inicio": "10:00",
+   "fim": "11:30",
+   "local": "Palácio Gustavo Capanema, Centro",
+   "fonte": {
+    "url": "https://riotur.rio/evento-calendario/cidade-batucada-no-palacio-gustavo-capanema-10/"
+   },
+   "link_rotulo": "Página da exposição"
+  }
+ ]
+}
