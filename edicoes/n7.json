@@ -714,6 +714,26 @@
    "categoria": "Exposição",
    "hora": "Sáb e dom",
    "hora_nota": "",
+   "retranca": "Exposição · Arte",
+   "gratis": false,
+   "crianca": false,
+   "destaque": false,
+   "titulo": "*Guardar*, na Casa Roberto Marinho",
+   "onde": "Casa Roberto Marinho, Rua Cosme Velho 1105, Cosme Velho · sábado e domingo, 12h às 18h (entrada até 17h15) · R$ 10 (meia R$ 5), só na bilheteria · até 14/3",
+   "texto": "Trezentas obras de uma coleção particular, de Man Ray a Lygia Clark, Volpi e Iberê Camargo. O título vem de um poema de Antonio Cicero. Na saída, o jardim de Burle Marx.",
+   "inicio": "12:00",
+   "fim": "18:00",
+   "local": "Casa Roberto Marinho, Cosme Velho",
+   "fonte": {
+    "url": "https://artrio.com/noticias/colecao-de-marcia-e-luiz-chrysostomo-na-casa-roberto-marinho"
+   },
+   "link_rotulo": "Mais informações"
+  },
+  {
+   "dia": null,
+   "categoria": "Exposição",
+   "hora": "Sáb e dom",
+   "hora_nota": "",
    "retranca": "Exposição · Ilustração",
    "gratis": true,
    "crianca": false,
